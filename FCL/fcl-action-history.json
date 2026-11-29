@@ -1,5 +1,69 @@
 [
   {
+    "id": 46263001756,
+    "sha": "970b2568499ff4b58ffdc61c9e17dc9e7ec99a1f",
+    "short_sha": "970b256",
+    "message": "fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
+    "created_at": "2026-11-29T12:33:39Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46263001756"
+  },
+  {
+    "id": 46263001685,
+    "sha": "970b2568499ff4b58ffdc61c9e17dc9e7ec99a1f",
+    "short_sha": "970b256",
+    "message": "fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
+    "created_at": "2026-11-29T12:33:39Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46263001685"
+  },
+  {
+    "id": 46262971507,
+    "sha": "970b2568499ff4b58ffdc61c9e17dc9e7ec99a1f",
+    "short_sha": "970b256",
+    "message": "fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
+    "created_at": "2026-11-29T12:33:39Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46262971507"
+  },
+  {
+    "id": 46262971445,
+    "sha": "970b2568499ff4b58ffdc61c9e17dc9e7ec99a1f",
+    "short_sha": "970b256",
+    "message": "fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
+    "created_at": "2026-11-29T12:33:39Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46262971445"
+  },
+  {
+    "id": 46254644905,
+    "sha": "83bad611babd405f0a1e8aebe0010b0281bb53c7",
+    "short_sha": "83bad61",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
+    "created_at": "2026-11-29T09:19:11Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46254644905"
+  },
+  {
+    "id": 46254644807,
+    "sha": "83bad611babd405f0a1e8aebe0010b0281bb53c7",
+    "short_sha": "83bad61",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
+    "created_at": "2026-11-29T09:19:11Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46254644807"
+  },
+  {
+    "id": 46254626870,
+    "sha": "83bad611babd405f0a1e8aebe0010b0281bb53c7",
+    "short_sha": "83bad61",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
+    "created_at": "2026-11-29T09:19:11Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46254626870"
+  },
+  {
+    "id": 46254626874,
+    "sha": "83bad611babd405f0a1e8aebe0010b0281bb53c7",
+    "short_sha": "83bad61",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
+    "created_at": "2026-11-29T09:19:11Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46254626874"
+  },
+  {
     "id": 46240270895,
     "sha": "6ab23bd33444ea87a650292ec5e1695984ed861a",
     "short_sha": "6ab23bd",
@@ -48,20 +112,20 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46239282933"
   },
   {
-    "id": 46237830591,
-    "sha": "881ec9a108236d6e9fd2c1ed88c1a8ee3635bed6",
-    "short_sha": "881ec9a",
-    "message": "fix: 修复控件下载页截图被拉伸裁剪的问题 (#2044)\n\n- 新增 item_controller_screenshot.xml（match_parent 宽、wrap_content 高、adjustViewBounds + fitCenter），ListView item 不再被原图撑开\n- ControllerScreenshotAdapter 改为 inflate 该布局并经 tag 复用\n- Glide 解码封顶 1280 并显式 FIT_CENTER 降采样：默认 CENTER_OUTSIDE 策略对 2400x1080 截图 scale=1.185>1 不降采样、反而放大到 ~2844x1280，补 .downsample(DownsampleStrategy.FIT_CENTER) 后解码 1280x576，解码上限与内存优化真正生效",
-    "created_at": "2026-11-29T07:24:07Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46237830591"
-  },
-  {
     "id": 46237830517,
     "sha": "881ec9a108236d6e9fd2c1ed88c1a8ee3635bed6",
     "short_sha": "881ec9a",
     "message": "fix: 修复控件下载页截图被拉伸裁剪的问题 (#2044)\n\n- 新增 item_controller_screenshot.xml（match_parent 宽、wrap_content 高、adjustViewBounds + fitCenter），ListView item 不再被原图撑开\n- ControllerScreenshotAdapter 改为 inflate 该布局并经 tag 复用\n- Glide 解码封顶 1280 并显式 FIT_CENTER 降采样：默认 CENTER_OUTSIDE 策略对 2400x1080 截图 scale=1.185>1 不降采样、反而放大到 ~2844x1280，补 .downsample(DownsampleStrategy.FIT_CENTER) 后解码 1280x576，解码上限与内存优化真正生效",
     "created_at": "2026-11-29T07:24:07Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46237830517"
+  },
+  {
+    "id": 46237830591,
+    "sha": "881ec9a108236d6e9fd2c1ed88c1a8ee3635bed6",
+    "short_sha": "881ec9a",
+    "message": "fix: 修复控件下载页截图被拉伸裁剪的问题 (#2044)\n\n- 新增 item_controller_screenshot.xml（match_parent 宽、wrap_content 高、adjustViewBounds + fitCenter），ListView item 不再被原图撑开\n- ControllerScreenshotAdapter 改为 inflate 该布局并经 tag 复用\n- Glide 解码封顶 1280 并显式 FIT_CENTER 降采样：默认 CENTER_OUTSIDE 策略对 2400x1080 截图 scale=1.185>1 不降采样、反而放大到 ~2844x1280，补 .downsample(DownsampleStrategy.FIT_CENTER) 后解码 1280x576，解码上限与内存优化真正生效",
+    "created_at": "2026-11-29T07:24:07Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46237830591"
   },
   {
     "id": 46132379680,
@@ -312,91 +376,27 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45089486070"
   },
   {
-    "id": 45023487944,
-    "sha": "d79ecdc9dfe50d63a757c5e7fef3dc6b165fbd6d",
-    "short_sha": "d79ecdc",
-    "message": "fix: 按等待时长自适应自旋窗口，降低低帧率占用\n\n等待超过 3ms（120 帧及以下）时自旋余量降到 1.5ms，减少低帧率下的空转；高帧率等待短，保持 2ms 余量以保证 240 帧贴住上限。",
-    "created_at": "2026-11-22T12:34:47Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45023487944"
+    "id": 41082818872,
+    "sha": "5e4d584cc205655be77415820945bb7b712929c6",
+    "short_sha": "5e4d584",
+    "message": "fix: 键盘开关状态随输入法真实显隐自动同步，修复经输入法内按键收起后再次呼出需点两次\n\n- API 30+ 按系统 insets 真值判断键盘可见性；旧版本用可视区域高度估算（与 JVMActivity 平推同源同阈，adjustResize 下必然收缩）\n- 布局回调轮询同步：键盘真实出现过之后又消失且有焦点时，认定输入法自行收起，走统一清理（清空、隐藏、焦点与指针捕获还给游戏视图）\n- imeSeenVisible 闩锁防呼出动画期间误判，呼出请求时重置",
+    "created_at": "2026-10-30T15:38:16Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41082818872"
   },
   {
-    "id": 45023487957,
-    "sha": "d79ecdc9dfe50d63a757c5e7fef3dc6b165fbd6d",
-    "short_sha": "d79ecdc",
-    "message": "fix: 按等待时长自适应自旋窗口，降低低帧率占用\n\n等待超过 3ms（120 帧及以下）时自旋余量降到 1.5ms，减少低帧率下的空转；高帧率等待短，保持 2ms 余量以保证 240 帧贴住上限。",
-    "created_at": "2026-11-22T12:34:47Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45023487957"
+    "id": 41082818889,
+    "sha": "5e4d584cc205655be77415820945bb7b712929c6",
+    "short_sha": "5e4d584",
+    "message": "fix: 键盘开关状态随输入法真实显隐自动同步，修复经输入法内按键收起后再次呼出需点两次\n\n- API 30+ 按系统 insets 真值判断键盘可见性；旧版本用可视区域高度估算（与 JVMActivity 平推同源同阈，adjustResize 下必然收缩）\n- 布局回调轮询同步：键盘真实出现过之后又消失且有焦点时，认定输入法自行收起，走统一清理（清空、隐藏、焦点与指针捕获还给游戏视图）\n- imeSeenVisible 闩锁防呼出动画期间误判，呼出请求时重置",
+    "created_at": "2026-10-30T15:38:16Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41082818889"
   },
   {
-    "id": 45023483971,
-    "sha": "d79ecdc9dfe50d63a757c5e7fef3dc6b165fbd6d",
-    "short_sha": "d79ecdc",
-    "message": "fix: 按等待时长自适应自旋窗口，降低低帧率占用\n\n等待超过 3ms（120 帧及以下）时自旋余量降到 1.5ms，减少低帧率下的空转；高帧率等待短，保持 2ms 余量以保证 240 帧贴住上限。",
-    "created_at": "2026-11-22T12:34:47Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45023483971"
-  },
-  {
-    "id": 45023483958,
-    "sha": "d79ecdc9dfe50d63a757c5e7fef3dc6b165fbd6d",
-    "short_sha": "d79ecdc",
-    "message": "fix: 按等待时长自适应自旋窗口，降低低帧率占用\n\n等待超过 3ms（120 帧及以下）时自旋余量降到 1.5ms，减少低帧率下的空转；高帧率等待短，保持 2ms 余量以保证 240 帧贴住上限。",
-    "created_at": "2026-11-22T12:34:47Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45023483958"
-  },
-  {
-    "id": 45022246260,
-    "sha": "57b811fb909a52c926145591ccedcc3b5db4da8f",
-    "short_sha": "57b811f",
-    "message": "fix: 限帧等待改为先睡后自旋，保证高帧率精度\n\nglfwWaitEventsTimeout 在 parkNanos 之外增加末尾自旋窗口，吸收线程从 park 唤醒到实际被调度的延迟。剩余时间不足自旋余量时不再 park，高帧率场景退化为纯自旋以保证退出时刻精确。",
-    "created_at": "2026-11-22T11:57:18Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45022246260"
-  },
-  {
-    "id": 45022246254,
-    "sha": "57b811fb909a52c926145591ccedcc3b5db4da8f",
-    "short_sha": "57b811f",
-    "message": "fix: 限帧等待改为先睡后自旋，保证高帧率精度\n\nglfwWaitEventsTimeout 在 parkNanos 之外增加末尾自旋窗口，吸收线程从 park 唤醒到实际被调度的延迟。剩余时间不足自旋余量时不再 park，高帧率场景退化为纯自旋以保证退出时刻精确。",
-    "created_at": "2026-11-22T11:57:18Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45022246254"
-  },
-  {
-    "id": 45022242173,
-    "sha": "57b811fb909a52c926145591ccedcc3b5db4da8f",
-    "short_sha": "57b811f",
-    "message": "fix: 限帧等待改为先睡后自旋，保证高帧率精度\n\nglfwWaitEventsTimeout 在 parkNanos 之外增加末尾自旋窗口，吸收线程从 park 唤醒到实际被调度的延迟。剩余时间不足自旋余量时不再 park，高帧率场景退化为纯自旋以保证退出时刻精确。",
-    "created_at": "2026-11-22T11:57:18Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45022242173"
-  },
-  {
-    "id": 45022242127,
-    "sha": "57b811fb909a52c926145591ccedcc3b5db4da8f",
-    "short_sha": "57b811f",
-    "message": "fix: 限帧等待改为先睡后自旋，保证高帧率精度\n\nglfwWaitEventsTimeout 在 parkNanos 之外增加末尾自旋窗口，吸收线程从 park 唤醒到实际被调度的延迟。剩余时间不足自旋余量时不再 park，高帧率场景退化为纯自旋以保证退出时刻精确。",
-    "created_at": "2026-11-22T11:57:18Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45022242127"
-  },
-  {
-    "id": 45003096415,
-    "sha": "b8014e340083cc933aadccbdc1fef0ca5e71e85a",
-    "short_sha": "b8014e3",
-    "message": "fix: 消除 GLFW 限帧等待中的忙等\n\nMinecraft 的 RenderSystem.limitDisplayFPS 在每帧末尾调用 glfwWaitEventsTimeout 等待到下一帧截止时间；原实现为空，渲染线程在 while 循环里反复读取时钟，造成忙等。\n\n改为 LockSupport.parkNanos 睡到截止时间，不处理事件（事件仍由主循环的 glfwPollEvents 处理），保持原有行为语义，timeout 为 0/NaN/Inf 时立即返回。同步重建 3.3.3 与 3.4.1 的 merged-modules 组件并更新资源 version 文件，使设备端重新解压新 jar。",
-    "created_at": "2026-11-22T08:08:55Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45003096415"
-  },
-  {
-    "id": 45003096511,
-    "sha": "b8014e340083cc933aadccbdc1fef0ca5e71e85a",
-    "short_sha": "b8014e3",
-    "message": "fix: 消除 GLFW 限帧等待中的忙等\n\nMinecraft 的 RenderSystem.limitDisplayFPS 在每帧末尾调用 glfwWaitEventsTimeout 等待到下一帧截止时间；原实现为空，渲染线程在 while 循环里反复读取时钟，造成忙等。\n\n改为 LockSupport.parkNanos 睡到截止时间，不处理事件（事件仍由主循环的 glfwPollEvents 处理），保持原有行为语义，timeout 为 0/NaN/Inf 时立即返回。同步重建 3.3.3 与 3.4.1 的 merged-modules 组件并更新资源 version 文件，使设备端重新解压新 jar。",
-    "created_at": "2026-11-22T08:08:55Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45003096511"
-  },
-  {
-    "id": 45003079500,
-    "sha": "b8014e340083cc933aadccbdc1fef0ca5e71e85a",
-    "short_sha": "b8014e3",
-    "message": "fix: 消除 GLFW 限帧等待中的忙等\n\nMinecraft 的 RenderSystem.limitDisplayFPS 在每帧末尾调用 glfwWaitEventsTimeout 等待到下一帧截止时间；原实现为空，渲染线程在 while 循环里反复读取时钟，造成忙等。\n\n改为 LockSupport.parkNanos 睡到截止时间，不处理事件（事件仍由主循环的 glfwPollEvents 处理），保持原有行为语义，timeout 为 0/NaN/Inf 时立即返回。同步重建 3.3.3 与 3.4.1 的 merged-modules 组件并更新资源 version 文件，使设备端重新解压新 jar。",
-    "created_at": "2026-11-22T08:08:55Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45003079500"
+    "id": 41073341163,
+    "sha": "20b79c9acbfb558fe7c763e2bf9d32c8760be1a0",
+    "short_sha": "20b79c9",
+    "message": "fix: 绑定控件组显隐对话框在小屏横屏下按钮被挤出屏幕、亮色模式下拉文字看不清（#1982）\n\n- 列表区由固定 320dp 改为 0dp + layout_weight，内容少时收紧、超出屏幕时由 LinearLayout 收缩列表区，确认/取消按钮始终可见\n- 允许返回键关闭对话框，避免被困\n- 条目 FCLSpinner 关闭 auto_text_tint，与同类 FCLDialog 一致继承默认文字色，修复亮色模式下文字与白底对比不足",
+    "created_at": "2026-10-30T14:36:48Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41073341163"
   }
 ]
