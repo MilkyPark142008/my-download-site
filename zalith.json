@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 184771868,
         "digest": "sha256:532503adeb3a9a5b7236ba027f2c9473fd3fb19a1cf0e1970262dca52294fca8",
-        "download_count": 144115,
+        "download_count": 145272,
         "created_at": "2026-11-06T09:35:08Z",
         "updated_at": "2026-11-06T09:35:17Z",
         "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2-arm64-v8a.apk"
@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 176325597,
         "digest": "sha256:839f0a4f8a2f9861238d18602dbd8497debdf9a83a4cbc17aeabe107d8c97b7e",
-        "download_count": 32227,
+        "download_count": 32542,
         "created_at": "2026-11-06T09:35:08Z",
         "updated_at": "2026-11-06T09:35:16Z",
         "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2-armeabi-v7a.apk"
@@ -140,7 +140,7 @@
         "state": "uploaded",
         "size": 165669255,
         "digest": "sha256:860e973e55d464bfec91c14e852fa8c4415b2eba6d22b78b0cb9553d2a4f96ec",
-        "download_count": 2206,
+        "download_count": 2223,
         "created_at": "2026-11-06T09:35:08Z",
         "updated_at": "2026-11-06T09:35:16Z",
         "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2-x86.apk"
@@ -176,7 +176,7 @@
         "state": "uploaded",
         "size": 190899104,
         "digest": "sha256:9284e5a1bc8661e03c9a34b88da0ed647dfb1880faefec70e98fe8412e17c6b9",
-        "download_count": 1891,
+        "download_count": 1903,
         "created_at": "2026-11-06T09:35:08Z",
         "updated_at": "2026-11-06T09:35:18Z",
         "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2-x86_64.apk"
@@ -212,7 +212,7 @@
         "state": "uploaded",
         "size": 372798571,
         "digest": "sha256:230d60a3576a20b60a3205a42412b4da9d9f073ca17b08f350b919f39c00d905",
-        "download_count": 20806,
+        "download_count": 20956,
         "created_at": "2026-11-06T09:35:08Z",
         "updated_at": "2026-11-06T09:35:23Z",
         "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2.apk"
@@ -248,7 +248,7 @@
         "state": "uploaded",
         "size": 171197546,
         "digest": "sha256:b151399da07a6e4599eee1e6ce6ed89f3416eccf6b44d1e7690bd509db979c9f",
-        "download_count": 2651,
+        "download_count": 2674,
         "created_at": "2026-11-06T09:35:08Z",
         "updated_at": "2026-11-06T09:35:17Z",
         "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-mapping-2.8.2-arm64-v8a.txt"
@@ -320,7 +320,7 @@
         "state": "uploaded",
         "size": 171197546,
         "digest": "sha256:b151399da07a6e4599eee1e6ce6ed89f3416eccf6b44d1e7690bd509db979c9f",
-        "download_count": 416,
+        "download_count": 417,
         "created_at": "2026-11-06T09:35:08Z",
         "updated_at": "2026-11-06T09:35:16Z",
         "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-mapping-2.8.2-x86.txt"
@@ -356,7 +356,7 @@
         "state": "uploaded",
         "size": 171197546,
         "digest": "sha256:b151399da07a6e4599eee1e6ce6ed89f3416eccf6b44d1e7690bd509db979c9f",
-        "download_count": 575,
+        "download_count": 577,
         "created_at": "2026-11-06T09:35:08Z",
         "updated_at": "2026-11-06T09:35:17Z",
         "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-mapping-2.8.2-x86_64.txt"
@@ -392,7 +392,7 @@
         "state": "uploaded",
         "size": 171197546,
         "digest": "sha256:b151399da07a6e4599eee1e6ce6ed89f3416eccf6b44d1e7690bd509db979c9f",
-        "download_count": 1083,
+        "download_count": 1086,
         "created_at": "2026-11-06T09:35:07Z",
         "updated_at": "2026-11-06T09:35:16Z",
         "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-mapping-2.8.2.txt"
@@ -417,49 +417,25 @@
   },
   "action": {
     "run": {
-      "id": 45767672243,
+      "id": 46190472324,
       "name": "Build CI",
-      "node_id": "WFR_kwLOON0GPs8AAAAKp_dBsw",
-      "head_branch": "refactor/refresh-rate-request",
-      "head_sha": "84863f21b7a1380d71aec190e05b2df5d7f81991",
+      "node_id": "WFR_kwLOON0GPs8AAAAKwSqshA",
+      "head_branch": "weblate_main",
+      "head_sha": "79da46a8f5437ddfdf12901b7a3bb6a512036219",
       "path": ".github/workflows/push_ci.yml",
-      "display_title": "refactor: 移除无效的 surface 级刷新率投票",
-      "run_number": 1607,
+      "display_title": "Merge branch 'main' into weblate_main",
+      "run_number": 1608,
       "event": "push",
       "status": "completed",
       "conclusion": "success",
       "workflow_id": 253303842,
-      "check_suite_id": 123827853064,
-      "check_suite_node_id": "CS_kwDOON0GPs8AAAAc1LcXCA",
-      "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/45767672243",
-      "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/45767672243",
-      "pull_requests": [
-        {
-          "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/pulls/2309",
-          "id": 5505109222,
-          "number": 2309,
-          "head": {
-            "ref": "refactor/refresh-rate-request",
-            "sha": "84863f21b7a1380d71aec190e05b2df5d7f81991",
-            "repo": {
-              "id": 954009150,
-              "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2",
-              "name": "ZalithLauncher2"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "b8275403823239f6a3d6ee1b93e9db5be68d2a2b",
-            "repo": {
-              "id": 954009150,
-              "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2",
-              "name": "ZalithLauncher2"
-            }
-          }
-        }
-      ],
-      "created_at": "2026-11-26T06:21:52Z",
-      "updated_at": "2026-11-26T06:28:09Z",
+      "check_suite_id": 124952935125,
+      "check_suite_node_id": "CS_kwDOON0GPs8AAAAdF8Z61Q",
+      "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/46190472324",
+      "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46190472324",
+      "pull_requests": [],
+      "created_at": "2026-11-28T21:13:23Z",
+      "updated_at": "2026-11-28T21:21:15Z",
       "actor": {
         "login": "MovTery",
         "id": 123115192,
@@ -484,12 +460,12 @@
       "run_attempt": 1,
       "referenced_workflows": [
         {
-          "path": "ZalithLauncher/ZalithLauncher2/.github/workflows/build.yml@84863f21b7a1380d71aec190e05b2df5d7f81991",
-          "sha": "84863f21b7a1380d71aec190e05b2df5d7f81991",
-          "ref": "refs/heads/refactor/refresh-rate-request"
+          "path": "ZalithLauncher/ZalithLauncher2/.github/workflows/build.yml@79da46a8f5437ddfdf12901b7a3bb6a512036219",
+          "sha": "79da46a8f5437ddfdf12901b7a3bb6a512036219",
+          "ref": "refs/heads/weblate_main"
         }
       ],
-      "run_started_at": "2026-11-26T06:21:52Z",
+      "run_started_at": "2026-11-28T21:13:23Z",
       "triggering_actor": {
         "login": "MovTery",
         "id": 123115192,
@@ -511,19 +487,19 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "jobs_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/45767672243/jobs",
-      "logs_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/45767672243/logs",
-      "check_suite_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/check-suites/123827853064",
-      "artifacts_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/45767672243/artifacts",
-      "cancel_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/45767672243/cancel",
-      "rerun_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/45767672243/rerun",
+      "jobs_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/46190472324/jobs",
+      "logs_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/46190472324/logs",
+      "check_suite_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/check-suites/124952935125",
+      "artifacts_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/46190472324/artifacts",
+      "cancel_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/46190472324/cancel",
+      "rerun_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/runs/46190472324/rerun",
       "previous_attempt_url": null,
       "workflow_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/workflows/253303842",
       "head_commit": {
-        "id": "84863f21b7a1380d71aec190e05b2df5d7f81991",
-        "tree_id": "224ac6a58ad7a74fdd2a200fcf399c25e60b4258",
-        "message": "refactor: 移除无效的 surface 级刷新率投票",
-        "timestamp": "2026-11-26T06:21:43Z",
+        "id": "79da46a8f5437ddfdf12901b7a3bb6a512036219",
+        "tree_id": "cc930684732cf8fdb10d838b4fe1e245dccf43a9",
+        "message": "Merge branch 'main' into weblate_main",
+        "timestamp": "2026-11-28T20:45:52Z",
         "author": {
           "name": "MovTery",
           "email": "movtery228@qq.com"
@@ -672,103 +648,103 @@
     },
     "artifacts": [
       {
-        "id": 15093500169,
-        "node_id": "MDg6QXJ0aWZhY3QxNTA5MzUwMDE2OQ==",
-        "name": "debug apk (x86)",
-        "size_in_bytes": 195463804,
-        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15093500169",
-        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15093500169/zip",
-        "expired": false,
-        "digest": "sha256:7d57c82ad9fe2935f70453073cca6ea605ef83deba3490027de84d7e0bdb8620",
-        "created_at": "2026-11-26T06:27:12Z",
-        "updated_at": "2026-11-26T06:27:12Z",
-        "expires_at": "2026-12-03T06:21:52Z",
-        "workflow_run": {
-          "id": 45767672243,
-          "repository_id": 954009150,
-          "head_repository_id": 954009150,
-          "head_branch": "refactor/refresh-rate-request",
-          "head_sha": "84863f21b7a1380d71aec190e05b2df5d7f81991"
-        }
-      },
-      {
-        "id": 15093440350,
-        "node_id": "MDg6QXJ0aWZhY3QxNTA5MzQ0MDM1MA==",
-        "name": "debug apk (arm64)",
-        "size_in_bytes": 215190303,
-        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15093440350",
-        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15093440350/zip",
-        "expired": false,
-        "digest": "sha256:4e89af0b33b537507bf4c761558a53bc8dc056e10d3e0780da8856f065ddcbda",
-        "created_at": "2026-11-26T06:26:59Z",
-        "updated_at": "2026-11-26T06:26:59Z",
-        "expires_at": "2026-12-03T06:21:52Z",
-        "workflow_run": {
-          "id": 45767672243,
-          "repository_id": 954009150,
-          "head_repository_id": 954009150,
-          "head_branch": "refactor/refresh-rate-request",
-          "head_sha": "84863f21b7a1380d71aec190e05b2df5d7f81991"
-        }
-      },
-      {
-        "id": 15093006274,
-        "node_id": "MDg6QXJ0aWZhY3QxNTA5MzAwNjI3NA==",
-        "name": "debug apk (x86_64)",
-        "size_in_bytes": 221594091,
-        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15093006274",
-        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15093006274/zip",
-        "expired": false,
-        "digest": "sha256:9644ffba7f3389c7ed84dd1824ae4dec28bed1100aecd6471f8e820748606018",
-        "created_at": "2026-11-26T06:27:39Z",
-        "updated_at": "2026-11-26T06:27:39Z",
-        "expires_at": "2026-12-03T06:21:52Z",
-        "workflow_run": {
-          "id": 45767672243,
-          "repository_id": 954009150,
-          "head_repository_id": 954009150,
-          "head_branch": "refactor/refresh-rate-request",
-          "head_sha": "84863f21b7a1380d71aec190e05b2df5d7f81991"
-        }
-      },
-      {
-        "id": 15092717312,
-        "node_id": "MDg6QXJ0aWZhY3QxNTA5MjcxNzMxMg==",
-        "name": "debug apk (arm)",
-        "size_in_bytes": 206219620,
-        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15092717312",
-        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15092717312/zip",
-        "expired": false,
-        "digest": "sha256:b3201aa264c6bfb1d5041822e24284fdb545f7124833d0431abf5ac5e4662355",
-        "created_at": "2026-11-26T06:27:49Z",
-        "updated_at": "2026-11-26T06:27:49Z",
-        "expires_at": "2026-12-03T06:21:52Z",
-        "workflow_run": {
-          "id": 45767672243,
-          "repository_id": 954009150,
-          "head_repository_id": 954009150,
-          "head_branch": "refactor/refresh-rate-request",
-          "head_sha": "84863f21b7a1380d71aec190e05b2df5d7f81991"
-        }
-      },
-      {
-        "id": 15092383936,
-        "node_id": "MDg6QXJ0aWZhY3QxNTA5MjM4MzkzNg==",
+        "id": 15282250243,
+        "node_id": "MDg6QXJ0aWZhY3QxNTI4MjI1MDI0Mw==",
         "name": "debug apk (all)",
-        "size_in_bytes": 410224271,
-        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15092383936",
-        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15092383936/zip",
+        "size_in_bytes": 410231046,
+        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15282250243",
+        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15282250243/zip",
         "expired": false,
-        "digest": "sha256:547516975e274285ded7f5e0833955705aced077255391bbe74cc838f5a98600",
-        "created_at": "2026-11-26T06:28:04Z",
-        "updated_at": "2026-11-26T06:28:04Z",
-        "expires_at": "2026-12-03T06:21:52Z",
+        "digest": "sha256:ea53368a9723bfe7e4213f6d0cb33590cdc47429aa522e2206c04fe1793725be",
+        "created_at": "2026-11-28T21:20:07Z",
+        "updated_at": "2026-11-28T21:20:07Z",
+        "expires_at": "2026-12-05T21:13:23Z",
         "workflow_run": {
-          "id": 45767672243,
+          "id": 46190472324,
           "repository_id": 954009150,
           "head_repository_id": 954009150,
-          "head_branch": "refactor/refresh-rate-request",
-          "head_sha": "84863f21b7a1380d71aec190e05b2df5d7f81991"
+          "head_branch": "weblate_main",
+          "head_sha": "79da46a8f5437ddfdf12901b7a3bb6a512036219"
+        }
+      },
+      {
+        "id": 15282175677,
+        "node_id": "MDg6QXJ0aWZhY3QxNTI4MjE3NTY3Nw==",
+        "name": "debug apk (arm64)",
+        "size_in_bytes": 215198519,
+        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15282175677",
+        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15282175677/zip",
+        "expired": false,
+        "digest": "sha256:2ed7a427f19e24cf3ce7996333e9de03b790ad2f400932631aafa508b2790f61",
+        "created_at": "2026-11-28T21:21:09Z",
+        "updated_at": "2026-11-28T21:21:09Z",
+        "expires_at": "2026-12-05T21:13:23Z",
+        "workflow_run": {
+          "id": 46190472324,
+          "repository_id": 954009150,
+          "head_repository_id": 954009150,
+          "head_branch": "weblate_main",
+          "head_sha": "79da46a8f5437ddfdf12901b7a3bb6a512036219"
+        }
+      },
+      {
+        "id": 15281791226,
+        "node_id": "MDg6QXJ0aWZhY3QxNTI4MTc5MTIyNg==",
+        "name": "debug apk (x86_64)",
+        "size_in_bytes": 221599902,
+        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15281791226",
+        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15281791226/zip",
+        "expired": false,
+        "digest": "sha256:4f823442730109bc9fa5ec92bdd9094d34391a42d698a04e8d28df9ab002f3f4",
+        "created_at": "2026-11-28T21:19:46Z",
+        "updated_at": "2026-11-28T21:19:46Z",
+        "expires_at": "2026-12-05T21:13:23Z",
+        "workflow_run": {
+          "id": 46190472324,
+          "repository_id": 954009150,
+          "head_repository_id": 954009150,
+          "head_branch": "weblate_main",
+          "head_sha": "79da46a8f5437ddfdf12901b7a3bb6a512036219"
+        }
+      },
+      {
+        "id": 15281552007,
+        "node_id": "MDg6QXJ0aWZhY3QxNTI4MTU1MjAwNw==",
+        "name": "debug apk (x86)",
+        "size_in_bytes": 195470319,
+        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15281552007",
+        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15281552007/zip",
+        "expired": false,
+        "digest": "sha256:d33d7e269702d04529f6c8493655ea01473f7e528faa5e7162ab8d7ae4661215",
+        "created_at": "2026-11-28T21:20:54Z",
+        "updated_at": "2026-11-28T21:20:54Z",
+        "expires_at": "2026-12-05T21:13:23Z",
+        "workflow_run": {
+          "id": 46190472324,
+          "repository_id": 954009150,
+          "head_repository_id": 954009150,
+          "head_branch": "weblate_main",
+          "head_sha": "79da46a8f5437ddfdf12901b7a3bb6a512036219"
+        }
+      },
+      {
+        "id": 15281521246,
+        "node_id": "MDg6QXJ0aWZhY3QxNTI4MTUyMTI0Ng==",
+        "name": "debug apk (arm)",
+        "size_in_bytes": 206226662,
+        "url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15281521246",
+        "archive_download_url": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/actions/artifacts/15281521246/zip",
+        "expired": false,
+        "digest": "sha256:892e961e545b339f52497ddd10e98405f06fa78bbf4a00f0ed1d1bd9e55ef212",
+        "created_at": "2026-11-28T21:21:04Z",
+        "updated_at": "2026-11-28T21:21:04Z",
+        "expires_at": "2026-12-05T21:13:23Z",
+        "workflow_run": {
+          "id": 46190472324,
+          "repository_id": 954009150,
+          "head_repository_id": 954009150,
+          "head_branch": "weblate_main",
+          "head_sha": "79da46a8f5437ddfdf12901b7a3bb6a512036219"
         }
       }
     ]
