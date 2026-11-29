@@ -1,5 +1,69 @@
 [
   {
+    "id": 46240270895,
+    "sha": "6ab23bd33444ea87a650292ec5e1695984ed861a",
+    "short_sha": "6ab23bd",
+    "message": "optimize: 优化控制布局加载与启动扫描速度 (#2031)\n\n- 布局列表移除元素监听：加载/编辑任意布局不再触发保存全部布局，原先会把列表内其余未加载的复杂布局完整解析后写盘\n- 新增 LayoutMetadataScanner 按字节扫描布局文件，跳过按键数据，parseLightweight 与 loadViewGroupData 不再逐 token 解析整份文件\n- 组复制/新建/改名/删除补充显式保存（原依赖列表监听兜底）\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值保留",
+    "created_at": "2026-11-29T07:56:34Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46240270895"
+  },
+  {
+    "id": 46240270874,
+    "sha": "6ab23bd33444ea87a650292ec5e1695984ed861a",
+    "short_sha": "6ab23bd",
+    "message": "optimize: 优化控制布局加载与启动扫描速度 (#2031)\n\n- 布局列表移除元素监听：加载/编辑任意布局不再触发保存全部布局，原先会把列表内其余未加载的复杂布局完整解析后写盘\n- 新增 LayoutMetadataScanner 按字节扫描布局文件，跳过按键数据，parseLightweight 与 loadViewGroupData 不再逐 token 解析整份文件\n- 组复制/新建/改名/删除补充显式保存（原依赖列表监听兜底）\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值保留",
+    "created_at": "2026-11-29T07:56:34Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46240270874"
+  },
+  {
+    "id": 46239287002,
+    "sha": "0c9e0f479fdf80116e69fb9b887f36c4e26d70b8",
+    "short_sha": "0c9e0f4",
+    "message": "fix: 补审查发现的保存路径遗漏\n\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘，\n  下载/导入旧版布局确认升级会丢失 controllerVersion 更新\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理，\n  不再对全部布局 saveToDisk（导入/删除时全量解析写盘）\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值\n  保留（对齐完整解析行为，交由版本校验判不兼容）\n- 测试补目标组不存在与负值声明用例",
+    "created_at": "2026-11-29T07:43:15Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46239287002"
+  },
+  {
+    "id": 46239286978,
+    "sha": "0c9e0f479fdf80116e69fb9b887f36c4e26d70b8",
+    "short_sha": "0c9e0f4",
+    "message": "fix: 补审查发现的保存路径遗漏\n\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘，\n  下载/导入旧版布局确认升级会丢失 controllerVersion 更新\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理，\n  不再对全部布局 saveToDisk（导入/删除时全量解析写盘）\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值\n  保留（对齐完整解析行为，交由版本校验判不兼容）\n- 测试补目标组不存在与负值声明用例",
+    "created_at": "2026-11-29T07:43:15Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46239286978"
+  },
+  {
+    "id": 46239283006,
+    "sha": "0c9e0f479fdf80116e69fb9b887f36c4e26d70b8",
+    "short_sha": "0c9e0f4",
+    "message": "fix: 补审查发现的保存路径遗漏\n\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘，\n  下载/导入旧版布局确认升级会丢失 controllerVersion 更新\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理，\n  不再对全部布局 saveToDisk（导入/删除时全量解析写盘）\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值\n  保留（对齐完整解析行为，交由版本校验判不兼容）\n- 测试补目标组不存在与负值声明用例",
+    "created_at": "2026-11-29T07:43:15Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46239283006"
+  },
+  {
+    "id": 46239282933,
+    "sha": "0c9e0f479fdf80116e69fb9b887f36c4e26d70b8",
+    "short_sha": "0c9e0f4",
+    "message": "fix: 补审查发现的保存路径遗漏\n\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘，\n  下载/导入旧版布局确认升级会丢失 controllerVersion 更新\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理，\n  不再对全部布局 saveToDisk（导入/删除时全量解析写盘）\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值\n  保留（对齐完整解析行为，交由版本校验判不兼容）\n- 测试补目标组不存在与负值声明用例",
+    "created_at": "2026-11-29T07:43:15Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46239282933"
+  },
+  {
+    "id": 46237830591,
+    "sha": "881ec9a108236d6e9fd2c1ed88c1a8ee3635bed6",
+    "short_sha": "881ec9a",
+    "message": "fix: 修复控件下载页截图被拉伸裁剪的问题 (#2044)\n\n- 新增 item_controller_screenshot.xml（match_parent 宽、wrap_content 高、adjustViewBounds + fitCenter），ListView item 不再被原图撑开\n- ControllerScreenshotAdapter 改为 inflate 该布局并经 tag 复用\n- Glide 解码封顶 1280 并显式 FIT_CENTER 降采样：默认 CENTER_OUTSIDE 策略对 2400x1080 截图 scale=1.185>1 不降采样、反而放大到 ~2844x1280，补 .downsample(DownsampleStrategy.FIT_CENTER) 后解码 1280x576，解码上限与内存优化真正生效",
+    "created_at": "2026-11-29T07:24:07Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46237830591"
+  },
+  {
+    "id": 46237830517,
+    "sha": "881ec9a108236d6e9fd2c1ed88c1a8ee3635bed6",
+    "short_sha": "881ec9a",
+    "message": "fix: 修复控件下载页截图被拉伸裁剪的问题 (#2044)\n\n- 新增 item_controller_screenshot.xml（match_parent 宽、wrap_content 高、adjustViewBounds + fitCenter），ListView item 不再被原图撑开\n- ControllerScreenshotAdapter 改为 inflate 该布局并经 tag 复用\n- Glide 解码封顶 1280 并显式 FIT_CENTER 降采样：默认 CENTER_OUTSIDE 策略对 2400x1080 截图 scale=1.185>1 不降采样、反而放大到 ~2844x1280，补 .downsample(DownsampleStrategy.FIT_CENTER) 后解码 1280x576，解码上限与内存优化真正生效",
+    "created_at": "2026-11-29T07:24:07Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46237830517"
+  },
+  {
     "id": 46132379680,
     "sha": "d26e782081984365ef765cae8e04125f4e96a9c9",
     "short_sha": "d26e782",
@@ -334,69 +398,5 @@
     "message": "fix: 消除 GLFW 限帧等待中的忙等\n\nMinecraft 的 RenderSystem.limitDisplayFPS 在每帧末尾调用 glfwWaitEventsTimeout 等待到下一帧截止时间；原实现为空，渲染线程在 while 循环里反复读取时钟，造成忙等。\n\n改为 LockSupport.parkNanos 睡到截止时间，不处理事件（事件仍由主循环的 glfwPollEvents 处理），保持原有行为语义，timeout 为 0/NaN/Inf 时立即返回。同步重建 3.3.3 与 3.4.1 的 merged-modules 组件并更新资源 version 文件，使设备端重新解压新 jar。",
     "created_at": "2026-11-22T08:08:55Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45003079500"
-  },
-  {
-    "id": 45003079502,
-    "sha": "b8014e340083cc933aadccbdc1fef0ca5e71e85a",
-    "short_sha": "b8014e3",
-    "message": "fix: 消除 GLFW 限帧等待中的忙等\n\nMinecraft 的 RenderSystem.limitDisplayFPS 在每帧末尾调用 glfwWaitEventsTimeout 等待到下一帧截止时间；原实现为空，渲染线程在 while 循环里反复读取时钟，造成忙等。\n\n改为 LockSupport.parkNanos 睡到截止时间，不处理事件（事件仍由主循环的 glfwPollEvents 处理），保持原有行为语义，timeout 为 0/NaN/Inf 时立即返回。同步重建 3.3.3 与 3.4.1 的 merged-modules 组件并更新资源 version 文件，使设备端重新解压新 jar。",
-    "created_at": "2026-11-22T08:08:55Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45003079502"
-  },
-  {
-    "id": 44979139335,
-    "sha": "e6c92a7a2165f6e9ec6b7379af99494608938b35",
-    "short_sha": "e6c92a7",
-    "message": "Update version_map.json",
-    "created_at": "2026-11-22T03:06:53Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/44979139335"
-  },
-  {
-    "id": 44977854677,
-    "sha": "c5ac564103e38e03e15abfccf97e1e5cb571d7ea",
-    "short_sha": "c5ac564",
-    "message": "1.3.4.8",
-    "created_at": "2026-11-22T02:49:14Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/44977854677"
-  },
-  {
-    "id": 44977854621,
-    "sha": "c5ac564103e38e03e15abfccf97e1e5cb571d7ea",
-    "short_sha": "c5ac564",
-    "message": "1.3.4.8",
-    "created_at": "2026-11-22T02:49:14Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/44977854621"
-  },
-  {
-    "id": 44977854688,
-    "sha": "c5ac564103e38e03e15abfccf97e1e5cb571d7ea",
-    "short_sha": "c5ac564",
-    "message": "1.3.4.8",
-    "created_at": "2026-11-22T02:49:14Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/44977854688"
-  },
-  {
-    "id": 41082818872,
-    "sha": "5e4d584cc205655be77415820945bb7b712929c6",
-    "short_sha": "5e4d584",
-    "message": "fix: 键盘开关状态随输入法真实显隐自动同步，修复经输入法内按键收起后再次呼出需点两次\n\n- API 30+ 按系统 insets 真值判断键盘可见性；旧版本用可视区域高度估算（与 JVMActivity 平推同源同阈，adjustResize 下必然收缩）\n- 布局回调轮询同步：键盘真实出现过之后又消失且有焦点时，认定输入法自行收起，走统一清理（清空、隐藏、焦点与指针捕获还给游戏视图）\n- imeSeenVisible 闩锁防呼出动画期间误判，呼出请求时重置",
-    "created_at": "2026-10-30T15:38:16Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41082818872"
-  },
-  {
-    "id": 41082818889,
-    "sha": "5e4d584cc205655be77415820945bb7b712929c6",
-    "short_sha": "5e4d584",
-    "message": "fix: 键盘开关状态随输入法真实显隐自动同步，修复经输入法内按键收起后再次呼出需点两次\n\n- API 30+ 按系统 insets 真值判断键盘可见性；旧版本用可视区域高度估算（与 JVMActivity 平推同源同阈，adjustResize 下必然收缩）\n- 布局回调轮询同步：键盘真实出现过之后又消失且有焦点时，认定输入法自行收起，走统一清理（清空、隐藏、焦点与指针捕获还给游戏视图）\n- imeSeenVisible 闩锁防呼出动画期间误判，呼出请求时重置",
-    "created_at": "2026-10-30T15:38:16Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41082818889"
-  },
-  {
-    "id": 41073341163,
-    "sha": "20b79c9acbfb558fe7c763e2bf9d32c8760be1a0",
-    "short_sha": "20b79c9",
-    "message": "fix: 绑定控件组显隐对话框在小屏横屏下按钮被挤出屏幕、亮色模式下拉文字看不清（#1982）\n\n- 列表区由固定 320dp 改为 0dp + layout_weight，内容少时收紧、超出屏幕时由 LinearLayout 收缩列表区，确认/取消按钮始终可见\n- 允许返回键关闭对话框，避免被困\n- 条目 FCLSpinner 关闭 auto_text_tint，与同类 FCLDialog 一致继承默认文字色，修复亮色模式下文字与白底对比不足",
-    "created_at": "2026-10-30T14:36:48Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41073341163"
   }
 ]
