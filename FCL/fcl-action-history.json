@@ -328,54 +328,6 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45332732975"
   },
   {
-    "id": 45167124442,
-    "sha": "b8a41702847a66f6fe2c4d4882a056d7b0a0431b",
-    "short_sha": "b8a4170",
-    "message": "fix: 将 FFmpeg 插件以标准命令名暴露进游戏 PATH\n\n插件把 ffmpeg/ffprobe 打包成 native 目录内的 libffmpeg.so、libffprobe.so，此前只把插件目录加入 PATH，命令名对不上，游戏内按 PATH 探测 ffmpeg 的模组（如 Frameback）无法命中；java_exec_hooks.c 的 exec hook 也只覆盖程序名为 \"ffmpeg\" 的 Java 调用。\n\n- 在 files/ffmpeg_bin 内维护 ffmpeg/ffprobe 指向插件可执行文件的符号链接，启动时把该目录置于 PATH 最前\n- 保留插件目录到 LD_LIBRARY_PATH：libffmpeg.so 无 RUNPATH，依赖库同在插件目录内\n- 插件禁用、卸载或升级后重置状态并清理悬空链接；单个链接失败不影响其他命令，主命令链接不可用时目录不进入 PATH\n- 启动器缓存原始 PATH，修复重复启动时环境变量逐次叠加",
-    "created_at": "2026-11-23T11:38:58Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45167124442"
-  },
-  {
-    "id": 45167124548,
-    "sha": "b8a41702847a66f6fe2c4d4882a056d7b0a0431b",
-    "short_sha": "b8a4170",
-    "message": "fix: 将 FFmpeg 插件以标准命令名暴露进游戏 PATH\n\n插件把 ffmpeg/ffprobe 打包成 native 目录内的 libffmpeg.so、libffprobe.so，此前只把插件目录加入 PATH，命令名对不上，游戏内按 PATH 探测 ffmpeg 的模组（如 Frameback）无法命中；java_exec_hooks.c 的 exec hook 也只覆盖程序名为 \"ffmpeg\" 的 Java 调用。\n\n- 在 files/ffmpeg_bin 内维护 ffmpeg/ffprobe 指向插件可执行文件的符号链接，启动时把该目录置于 PATH 最前\n- 保留插件目录到 LD_LIBRARY_PATH：libffmpeg.so 无 RUNPATH，依赖库同在插件目录内\n- 插件禁用、卸载或升级后重置状态并清理悬空链接；单个链接失败不影响其他命令，主命令链接不可用时目录不进入 PATH\n- 启动器缓存原始 PATH，修复重复启动时环境变量逐次叠加",
-    "created_at": "2026-11-23T11:38:58Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45167124548"
-  },
-  {
-    "id": 45167099992,
-    "sha": "b8a41702847a66f6fe2c4d4882a056d7b0a0431b",
-    "short_sha": "b8a4170",
-    "message": "fix: 将 FFmpeg 插件以标准命令名暴露进游戏 PATH\n\n插件把 ffmpeg/ffprobe 打包成 native 目录内的 libffmpeg.so、libffprobe.so，此前只把插件目录加入 PATH，命令名对不上，游戏内按 PATH 探测 ffmpeg 的模组（如 Frameback）无法命中；java_exec_hooks.c 的 exec hook 也只覆盖程序名为 \"ffmpeg\" 的 Java 调用。\n\n- 在 files/ffmpeg_bin 内维护 ffmpeg/ffprobe 指向插件可执行文件的符号链接，启动时把该目录置于 PATH 最前\n- 保留插件目录到 LD_LIBRARY_PATH：libffmpeg.so 无 RUNPATH，依赖库同在插件目录内\n- 插件禁用、卸载或升级后重置状态并清理悬空链接；单个链接失败不影响其他命令，主命令链接不可用时目录不进入 PATH\n- 启动器缓存原始 PATH，修复重复启动时环境变量逐次叠加",
-    "created_at": "2026-11-23T11:38:58Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45167099992"
-  },
-  {
-    "id": 45167099919,
-    "sha": "b8a41702847a66f6fe2c4d4882a056d7b0a0431b",
-    "short_sha": "b8a4170",
-    "message": "fix: 将 FFmpeg 插件以标准命令名暴露进游戏 PATH\n\n插件把 ffmpeg/ffprobe 打包成 native 目录内的 libffmpeg.so、libffprobe.so，此前只把插件目录加入 PATH，命令名对不上，游戏内按 PATH 探测 ffmpeg 的模组（如 Frameback）无法命中；java_exec_hooks.c 的 exec hook 也只覆盖程序名为 \"ffmpeg\" 的 Java 调用。\n\n- 在 files/ffmpeg_bin 内维护 ffmpeg/ffprobe 指向插件可执行文件的符号链接，启动时把该目录置于 PATH 最前\n- 保留插件目录到 LD_LIBRARY_PATH：libffmpeg.so 无 RUNPATH，依赖库同在插件目录内\n- 插件禁用、卸载或升级后重置状态并清理悬空链接；单个链接失败不影响其他命令，主命令链接不可用时目录不进入 PATH\n- 启动器缓存原始 PATH，修复重复启动时环境变量逐次叠加",
-    "created_at": "2026-11-23T11:38:58Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45167099919"
-  },
-  {
-    "id": 45129475160,
-    "sha": "fffab9f5dc4abcb04ee8e037592f09536f7c8dec",
-    "short_sha": "fffab9f",
-    "message": "fix: 修复皮肤跳跃动画顶部裁切问题",
-    "created_at": "2026-11-19T06:04:11Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45129475160"
-  },
-  {
-    "id": 45129475170,
-    "sha": "fffab9f5dc4abcb04ee8e037592f09536f7c8dec",
-    "short_sha": "fffab9f",
-    "message": "fix: 修复皮肤跳跃动画顶部裁切问题",
-    "created_at": "2026-11-19T06:04:11Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45129475170"
-  },
-  {
     "id": 41082818872,
     "sha": "5e4d584cc205655be77415820945bb7b712929c6",
     "short_sha": "5e4d584",
@@ -398,5 +350,53 @@
     "message": "fix: 绑定控件组显隐对话框在小屏横屏下按钮被挤出屏幕、亮色模式下拉文字看不清（#1982）\n\n- 列表区由固定 320dp 改为 0dp + layout_weight，内容少时收紧、超出屏幕时由 LinearLayout 收缩列表区，确认/取消按钮始终可见\n- 允许返回键关闭对话框，避免被困\n- 条目 FCLSpinner 关闭 auto_text_tint，与同类 FCLDialog 一致继承默认文字色，修复亮色模式下文字与白底对比不足",
     "created_at": "2026-10-30T14:36:48Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41073341163"
+  },
+  {
+    "id": 41072205125,
+    "sha": "d0488a25a383f095d017e1ad4a5add2a68f932f7",
+    "short_sha": "d0488a2",
+    "message": "refactor: 放大镜迁移至 Kotlin，修复平移死区与可见性细节\n\n- 按项目惯例将 InputMagnifierView 迁移为 Kotlin\n- 修复低分辨率帧下取样区域被钉死在整帧适配的死区：zoom=1 为整帧概览，\n  任何放大立即裁切且可平移（区域 = 视口 × fitScale ÷ zoom，等比不拉伸）\n- 平移加 0.5 阻尼，小窗口内更易定位\n- 放大镜画面回读按 33ms 节流，打开时强制捕获\n- 描边改走 foreground 绘制（background 描边会被 viewport 画面盖住），\n  白色 3dp 圆角边框提示当前为放大画面\n- 手动打开放大镜时重置 dismissedForInput，避免输入法动画抖动将其自动收回\n- 移除搜索图标被运行时覆盖的 tint",
+    "created_at": "2026-10-30T14:29:41Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41072205125"
+  },
+  {
+    "id": 41072205126,
+    "sha": "d0488a25a383f095d017e1ad4a5add2a68f932f7",
+    "short_sha": "d0488a2",
+    "message": "refactor: 放大镜迁移至 Kotlin，修复平移死区与可见性细节\n\n- 按项目惯例将 InputMagnifierView 迁移为 Kotlin\n- 修复低分辨率帧下取样区域被钉死在整帧适配的死区：zoom=1 为整帧概览，\n  任何放大立即裁切且可平移（区域 = 视口 × fitScale ÷ zoom，等比不拉伸）\n- 平移加 0.5 阻尼，小窗口内更易定位\n- 放大镜画面回读按 33ms 节流，打开时强制捕获\n- 描边改走 foreground 绘制（background 描边会被 viewport 画面盖住），\n  白色 3dp 圆角边框提示当前为放大画面\n- 手动打开放大镜时重置 dismissedForInput，避免输入法动画抖动将其自动收回\n- 移除搜索图标被运行时覆盖的 tint",
+    "created_at": "2026-10-30T14:29:41Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41072205126"
+  },
+  {
+    "id": 41049276141,
+    "sha": "0b0e1ac8ae53ef65767c8f7e781fcb2ce0302611",
+    "short_sha": "0b0e1ac",
+    "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
+    "created_at": "2026-10-30T11:33:35Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049276141"
+  },
+  {
+    "id": 41049275858,
+    "sha": "0b0e1ac8ae53ef65767c8f7e781fcb2ce0302611",
+    "short_sha": "0b0e1ac",
+    "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
+    "created_at": "2026-10-30T11:33:35Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049275858"
+  },
+  {
+    "id": 41040704640,
+    "sha": "d7af735a3077e62b7b0bb91c1ba35a7d6676381a",
+    "short_sha": "d7af735",
+    "message": "feat: 输入法遮挡画面时提供放大镜窗口",
+    "created_at": "2026-10-30T10:25:19Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41040704640"
+  },
+  {
+    "id": 41040704880,
+    "sha": "d7af735a3077e62b7b0bb91c1ba35a7d6676381a",
+    "short_sha": "d7af735",
+    "message": "feat: 输入法遮挡画面时提供放大镜窗口",
+    "created_at": "2026-10-30T10:25:19Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41040704880"
   }
 ]

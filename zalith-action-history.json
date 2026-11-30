@@ -176,38 +176,6 @@
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/45531889508"
   },
   {
-    "id": 45188424254,
-    "sha": "b6310dd0284caecfeeed47e9213eecc4cb69284c",
-    "short_sha": "b6310dd",
-    "message": "Merge pull request #2300 from ZalithLauncher/fix/expose-ffmpeg-in-path\n\nfix: 将 FFmpeg 插件以标准命令名暴露进游戏 PATH",
-    "created_at": "2026-11-23T13:53:29Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/45188424254"
-  },
-  {
-    "id": 45187831367,
-    "sha": "330fee530d124571f4f146613879542b65e741b7",
-    "short_sha": "330fee5",
-    "message": "Merge pull request #2301 from ZalithLauncher/fix/dialog-fullscreen\n\nfix: 将全屏机制套用到所有 Dialog 窗口",
-    "created_at": "2026-11-23T13:49:57Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/45187831367"
-  },
-  {
-    "id": 45187046797,
-    "sha": "7e83601ffa52357fa68bc62c4e7f2b04c2035e59",
-    "short_sha": "7e83601",
-    "message": "fix: 将全屏机制套用到所有 Dialog 窗口",
-    "created_at": "2026-11-23T13:39:16Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/45187046797"
-  },
-  {
-    "id": 45153453974,
-    "sha": "508d1ba5cc6abef19385b2ebd605bb790cb5b020",
-    "short_sha": "508d1ba",
-    "message": "fix: 将 FFmpeg 插件以标准命令名暴露进游戏 PATH\n\n修复 Frameback 等模组因 PATH 中检索不到标准 ffmpeg 命令而误判\n未安装 FFmpeg 的问题 (Fixes #2289)。\n\n- 插件可用时在 ffmpeg_bin 目录内创建 ffmpeg/ffprobe 符号链接，\n  并将该目录加入游戏 PATH，使模组能正常检测\n- 将插件库目录加入游戏 LD_LIBRARY_PATH，保证绕过 exec hook\n  的直接执行（如 ffprobe、shell 中转）也能解析其依赖库",
-    "created_at": "2026-11-23T10:08:44Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/45153453974"
-  },
-  {
     "id": 41060394940,
     "sha": "ad23dc41da36e3338a75d86898d1016a83e0d100",
     "short_sha": "ad23dc4",
@@ -398,5 +366,37 @@
     "message": "feat: 规范化屏幕动画 & 补充用户须知内容",
     "created_at": "2026-10-29T06:43:35Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40830965444"
+  },
+  {
+    "id": 40785315628,
+    "sha": "a1498805286f699bc65dd0e4de1d2bd743c21fa4",
+    "short_sha": "a149880",
+    "message": "feat: 首次打开启动器时进入欢迎页面",
+    "created_at": "2026-10-28T23:09:18Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40785315628"
+  },
+  {
+    "id": 40722784373,
+    "sha": "a6b6fb6a63ce22c4e4fa91cc29a4d64286cd0924",
+    "short_sha": "a6b6fb6",
+    "message": "update: MioLibPatcher.jar",
+    "created_at": "2026-10-28T16:06:52Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40722784373"
+  },
+  {
+    "id": 40722297531,
+    "sha": "5795412b3889c8ca4df360e2d9e3b517dee5c66e",
+    "short_sha": "5795412",
+    "message": "Merge pull request #2147 from ZalithLauncher/feat/builtin-renderers-config\n\nfeat: 内置 MobileGlues 与 SimpleFPEWrapper 渲染器，新增渲染器配置体系并兼容 V2 插件",
+    "created_at": "2026-10-28T16:04:10Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40722297531"
+  },
+  {
+    "id": 40721915040,
+    "sha": "737252b21825cc1b0880cab485211f32102f89a1",
+    "short_sha": "737252b",
+    "message": "feat: 内置 MobileGlues 与 SimpleFPEWrapper 渲染器，新增渲染器配置体系并兼容 V2 插件",
+    "created_at": "2026-10-28T16:00:28Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40721915040"
   }
 ]
