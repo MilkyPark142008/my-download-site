@@ -1,5 +1,37 @@
 [
   {
+    "id": 46360277758,
+    "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
+    "short_sha": "83e55ce",
+    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
+    "created_at": "2026-11-30T05:32:08Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360277758"
+  },
+  {
+    "id": 46360277769,
+    "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
+    "short_sha": "83e55ce",
+    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
+    "created_at": "2026-11-30T05:32:08Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360277769"
+  },
+  {
+    "id": 46360253193,
+    "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
+    "short_sha": "83e55ce",
+    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
+    "created_at": "2026-11-30T05:32:08Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360253193"
+  },
+  {
+    "id": 46360253235,
+    "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
+    "short_sha": "83e55ce",
+    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
+    "created_at": "2026-11-30T05:32:08Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360253235"
+  },
+  {
     "id": 46263001756,
     "sha": "970b2568499ff4b58ffdc61c9e17dc9e7ec99a1f",
     "short_sha": "970b256",
@@ -342,38 +374,6 @@
     "message": "fix: 修复皮肤跳跃动画顶部裁切问题",
     "created_at": "2026-11-19T06:04:11Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45129475170"
-  },
-  {
-    "id": 45090710108,
-    "sha": "9fa60d7be7b633613955537d40cb124503a01002",
-    "short_sha": "9fa60d7",
-    "message": "fix: 模组数量显示不一致  #2034",
-    "created_at": "2026-11-23T00:46:08Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45090710108"
-  },
-  {
-    "id": 45090710116,
-    "sha": "9fa60d7be7b633613955537d40cb124503a01002",
-    "short_sha": "9fa60d7",
-    "message": "fix: 模组数量显示不一致  #2034",
-    "created_at": "2026-11-23T00:46:08Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45090710116"
-  },
-  {
-    "id": 45089486086,
-    "sha": "bb7342a48c2923ce7cdc3d6febddb95c5134a175",
-    "short_sha": "bb7342a",
-    "message": "fix: 消除 GLFW 限帧等待中的忙等，修复CPU异常占用 (#2036)\n\n* fix: 消除 GLFW 限帧等待中的忙等\n\nMinecraft 的 RenderSystem.limitDisplayFPS 在每帧末尾调用 glfwWaitEventsTimeout 等待到下一帧截止时间；原实现为空，渲染线程在 while 循环里反复读取时钟，造成忙等。\n\n改为 LockSupport.parkNanos 睡到截止时间，不处理事件（事件仍由主循环的 glfwPollEvents 处理），保持原有行为语义，timeout 为 0/NaN/Inf 时立即返回。同步重建 3.3.3 与 3.4.1 的 merged-modules 组件并更新资源 version 文件，使设备端重新解压新 jar。\n\n* fix: 限帧等待改为先睡后自旋，保证高帧率精度\n\nglfwWaitEventsTimeout 在 parkNanos 之外增加末尾自旋窗口，吸收线程从 park 唤醒到实际被调度的延迟。剩余时间不足自旋余量时不再 park，高帧率场景退化为纯自旋以保证退出时刻精确。\n\n* fix: 按等待时长自适应自旋窗口，降低低帧率占用\n\n等待超过 3ms（120 帧及以下）时自旋余量降到 1.5ms，减少低帧率下的空转；高帧率等待短，保持 2ms 余量以保证 240 帧贴住上限。",
-    "created_at": "2026-11-23T00:33:35Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45089486086"
-  },
-  {
-    "id": 45089486070,
-    "sha": "bb7342a48c2923ce7cdc3d6febddb95c5134a175",
-    "short_sha": "bb7342a",
-    "message": "fix: 消除 GLFW 限帧等待中的忙等，修复CPU异常占用 (#2036)\n\n* fix: 消除 GLFW 限帧等待中的忙等\n\nMinecraft 的 RenderSystem.limitDisplayFPS 在每帧末尾调用 glfwWaitEventsTimeout 等待到下一帧截止时间；原实现为空，渲染线程在 while 循环里反复读取时钟，造成忙等。\n\n改为 LockSupport.parkNanos 睡到截止时间，不处理事件（事件仍由主循环的 glfwPollEvents 处理），保持原有行为语义，timeout 为 0/NaN/Inf 时立即返回。同步重建 3.3.3 与 3.4.1 的 merged-modules 组件并更新资源 version 文件，使设备端重新解压新 jar。\n\n* fix: 限帧等待改为先睡后自旋，保证高帧率精度\n\nglfwWaitEventsTimeout 在 parkNanos 之外增加末尾自旋窗口，吸收线程从 park 唤醒到实际被调度的延迟。剩余时间不足自旋余量时不再 park，高帧率场景退化为纯自旋以保证退出时刻精确。\n\n* fix: 按等待时长自适应自旋窗口，降低低帧率占用\n\n等待超过 3ms（120 帧及以下）时自旋余量降到 1.5ms，减少低帧率下的空转；高帧率等待短，保持 2ms 余量以保证 240 帧贴住上限。",
-    "created_at": "2026-11-23T00:33:35Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45089486070"
   },
   {
     "id": 41082818872,
