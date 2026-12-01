@@ -1,28 +1,28 @@
 {"run": {
-  "id": 46360277758,
-  "name": "Build",
-  "node_id": "WFR_kwLOIQeFGs8AAAAKy0my_g",
-  "head_branch": "fix/2051-quick-input-pause",
-  "head_sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
-  "path": ".github/workflows/build.yml",
-  "display_title": "fix: 修复打开快捷输入等弹窗触发游戏暂停",
-  "run_number": 1624,
-  "event": "pull_request",
+  "id": 46569146854,
+  "name": "Check Codes",
+  "node_id": "WFR_kwLOIQeFGs8AAAAK17zJ5g",
+  "head_branch": "main",
+  "head_sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
+  "path": ".github/workflows/check-codes.yml",
+  "display_title": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051) (#2052)",
+  "run_number": 517,
+  "event": "push",
   "status": "completed",
   "conclusion": "success",
-  "workflow_id": 200966783,
-  "check_suite_id": 125398789132,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAdMlmsDA",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46360277758",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360277758",
+  "workflow_id": 351611475,
+  "check_suite_id": 125953509063,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAdU2oGxw",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46569146854",
   "pull_requests": [
     {
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/2052",
-      "id": 5559612842,
-      "number": 2052,
+      "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher/pulls/364",
+      "id": 4452442002,
+      "number": 364,
       "head": {
-        "ref": "fix/2051-quick-input-pause",
-        "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
+        "ref": "main",
+        "sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -31,17 +31,63 @@
       },
       "base": {
         "ref": "main",
-        "sha": "6ab23bd33444ea87a650292ec5e1695984ed861a",
+        "sha": "97dc0f6c4a5f5fada8b86aa68e1e9d4b189d1b25",
+        "repo": {
+          "id": 1026321990,
+          "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher/pulls/37",
+      "id": 4452270030,
+      "number": 37,
+      "head": {
+        "ref": "main",
+        "sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
           "name": "FoldCraftLauncher"
         }
+      },
+      "base": {
+        "ref": "main",
+        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
+        "repo": {
+          "id": 1335592322,
+          "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher/pulls/400",
+      "id": 4451484148,
+      "number": 400,
+      "head": {
+        "ref": "main",
+        "sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
+        "repo": {
+          "id": 554140954,
+          "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      },
+      "base": {
+        "ref": "main",
+        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
+        "repo": {
+          "id": 835628097,
+          "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
       }
     }
   ],
-  "created_at": "2026-11-30T05:32:31Z",
-  "updated_at": "2026-11-30T05:37:25Z",
+  "created_at": "2026-12-01T03:31:24Z",
+  "updated_at": "2026-12-01T03:32:51Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -65,7 +111,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-11-30T05:32:31Z",
+  "run_started_at": "2026-12-01T03:31:24Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -87,26 +133,26 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46360277758/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46360277758/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/125398789132",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46360277758/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46360277758/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46360277758/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/125953509063",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/rerun",
   "previous_attempt_url": null,
-  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/200966783",
+  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/351611475",
   "head_commit": {
-    "id": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
-    "tree_id": "1a78ed50bf2d6fb6da1c3795f5c37f87a3754ceb",
-    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
-    "timestamp": "2026-11-30T05:32:08Z",
+    "id": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
+    "tree_id": "ceec49bbbcc58a274eff4e98e0ffad2f9bfcf53a",
+    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051) (#2052)",
+    "timestamp": "2026-12-01T03:31:21Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"
     },
     "committer": {
-      "name": "ShirosakiMio",
-      "email": "852468399@qq.com"
+      "name": "GitHub",
+      "email": "noreply@github.com"
     }
   },
   "repository": {
@@ -246,107 +292,8 @@
     "deployments_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/deployments"
   }
 }, "artifacts": {
-  "total_count": 5,
+  "total_count": 0,
   "artifacts": [
-    {
-      "id": 15350385491,
-      "node_id": "MDg6QXJ0aWZhY3QxNTM1MDM4NTQ5MQ==",
-      "name": "app-x86_64",
-      "size_in_bytes": 176394006,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15350385491",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15350385491/zip",
-      "expired": false,
-      "digest": "sha256:ae4841f97398c1fa2fb3acc10e599cce2de2e717ae81dcc173f75efad16b557d",
-      "created_at": "2026-11-30T05:35:37Z",
-      "updated_at": "2026-11-30T05:35:37Z",
-      "expires_at": "2026-12-07T05:32:32Z",
-      "workflow_run": {
-        "id": 46360277758,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "fix/2051-quick-input-pause",
-        "head_sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71"
-      }
-    },
-    {
-      "id": 15350256016,
-      "node_id": "MDg6QXJ0aWZhY3QxNTM1MDI1NjAxNg==",
-      "name": "app-all",
-      "size_in_bytes": 327275857,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15350256016",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15350256016/zip",
-      "expired": false,
-      "digest": "sha256:6542cb1f1942edaf1d14bd39828cb6c52dfe07ff722720853ce358cc8e8a9077",
-      "created_at": "2026-11-30T05:35:39Z",
-      "updated_at": "2026-11-30T05:35:39Z",
-      "expires_at": "2026-12-07T05:32:32Z",
-      "workflow_run": {
-        "id": 46360277758,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "fix/2051-quick-input-pause",
-        "head_sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71"
-      }
-    },
-    {
-      "id": 15349759090,
-      "node_id": "MDg6QXJ0aWZhY3QxNTM0OTc1OTA5MA==",
-      "name": "app-arm",
-      "size_in_bytes": 163172649,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15349759090",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15349759090/zip",
-      "expired": false,
-      "digest": "sha256:716b2c924f4f8884302869ccfffebc4376e5b2691a091b56a02f64045e642825",
-      "created_at": "2026-11-30T05:35:45Z",
-      "updated_at": "2026-11-30T05:35:45Z",
-      "expires_at": "2026-12-07T05:32:32Z",
-      "workflow_run": {
-        "id": 46360277758,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "fix/2051-quick-input-pause",
-        "head_sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71"
-      }
-    },
-    {
-      "id": 15349644416,
-      "node_id": "MDg6QXJ0aWZhY3QxNTM0OTY0NDQxNg==",
-      "name": "app-x86",
-      "size_in_bytes": 166793809,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15349644416",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15349644416/zip",
-      "expired": false,
-      "digest": "sha256:5356f4627b747223f43de412577efbe70493541942134ec2bf8c9dbf9eafe671",
-      "created_at": "2026-11-30T05:36:04Z",
-      "updated_at": "2026-11-30T05:36:04Z",
-      "expires_at": "2026-12-07T05:32:32Z",
-      "workflow_run": {
-        "id": 46360277758,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "fix/2051-quick-input-pause",
-        "head_sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71"
-      }
-    },
-    {
-      "id": 15349389475,
-      "node_id": "MDg6QXJ0aWZhY3QxNTM0OTM4OTQ3NQ==",
-      "name": "app-arm64",
-      "size_in_bytes": 171035992,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15349389475",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15349389475/zip",
-      "expired": false,
-      "digest": "sha256:0de65f3794584fc7f49324429a7b30b48f711b28d88cc8aa71a24c1f42c6a6f2",
-      "created_at": "2026-11-30T05:37:21Z",
-      "updated_at": "2026-11-30T05:37:21Z",
-      "expires_at": "2026-12-07T05:32:32Z",
-      "workflow_run": {
-        "id": 46360277758,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "fix/2051-quick-input-pause",
-        "head_sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71"
-      }
-    }
+
   ]
 }}

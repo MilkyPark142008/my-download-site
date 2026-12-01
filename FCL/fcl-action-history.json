@@ -1,5 +1,37 @@
 [
   {
+    "id": 46569146854,
+    "sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
+    "short_sha": "555d0cb",
+    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051) (#2052)",
+    "created_at": "2026-12-01T03:31:21Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46569146854"
+  },
+  {
+    "id": 46569146851,
+    "sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
+    "short_sha": "555d0cb",
+    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051) (#2052)",
+    "created_at": "2026-12-01T03:31:21Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46569146851"
+  },
+  {
+    "id": 46569089870,
+    "sha": "52d17d4ba2558558c0c16d044f88c8f3f5f07a6e",
+    "short_sha": "52d17d4",
+    "message": "feat: 新增 UI 缩放设置——按档位覆盖 densityDpi 缩放启动器与游戏内界面 #2041 (#2050)\n\n* feat: 新增 UI 缩放设置——按档位覆盖 densityDpi 等比缩放启动器与游戏内界面 #2041\n\n* fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
+    "created_at": "2026-12-01T03:30:53Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46569089870"
+  },
+  {
+    "id": 46569089837,
+    "sha": "52d17d4ba2558558c0c16d044f88c8f3f5f07a6e",
+    "short_sha": "52d17d4",
+    "message": "feat: 新增 UI 缩放设置——按档位覆盖 densityDpi 缩放启动器与游戏内界面 #2041 (#2050)\n\n* feat: 新增 UI 缩放设置——按档位覆盖 densityDpi 等比缩放启动器与游戏内界面 #2041\n\n* fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
+    "created_at": "2026-12-01T03:30:53Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46569089837"
+  },
+  {
     "id": 46360277758,
     "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
     "short_sha": "83e55ce",
@@ -304,30 +336,6 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45650669471"
   },
   {
-    "id": 45335967414,
-    "sha": "9f6a8142ae5292fdc5e3c8714800c152a583459f",
-    "short_sha": "9f6a814",
-    "message": "feat: 更新内置 Java 环境至 1.8.0_482 / 17.0.21.1 / 21.0.13.1 / 25.0.5.1",
-    "created_at": "2026-11-24T05:47:55Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45335967414"
-  },
-  {
-    "id": 45332732933,
-    "sha": "378714f3eafd6e9dd6100e301dc9dce255a06518",
-    "short_sha": "378714f",
-    "message": "fix: 内置 MobileGlues 默认配置落盘，避免回落到 MG 自身默认\n\n此前用户未在启动器里配置过 MG 选项时 prefs 为空，writeMobileGluesConfig 直接返回，MG 于是使用自身默认（enableExtTimerQuery=false、maxGlslCacheSize=0 等），与启动器默认不一致。新增 RendererPlugin.builtinEnvConfigMap 汇总用户配置与启动器默认值，启动时整份写入 MG/config.json；函数级 MultiDraw 异常项未启用时仍保持未配置，原生侧写入的未知键保留。",
-    "created_at": "2026-11-24T05:19:03Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45332732933"
-  },
-  {
-    "id": 45332732975,
-    "sha": "378714f3eafd6e9dd6100e301dc9dce255a06518",
-    "short_sha": "378714f",
-    "message": "fix: 内置 MobileGlues 默认配置落盘，避免回落到 MG 自身默认\n\n此前用户未在启动器里配置过 MG 选项时 prefs 为空，writeMobileGluesConfig 直接返回，MG 于是使用自身默认（enableExtTimerQuery=false、maxGlslCacheSize=0 等），与启动器默认不一致。新增 RendererPlugin.builtinEnvConfigMap 汇总用户配置与启动器默认值，启动时整份写入 MG/config.json；函数级 MultiDraw 异常项未启用时仍保持未配置，原生侧写入的未知键保留。",
-    "created_at": "2026-11-24T05:19:03Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45332732975"
-  },
-  {
     "id": 41082818872,
     "sha": "5e4d584cc205655be77415820945bb7b712929c6",
     "short_sha": "5e4d584",
@@ -390,13 +398,5 @@
     "message": "feat: 输入法遮挡画面时提供放大镜窗口",
     "created_at": "2026-10-30T10:25:19Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41040704640"
-  },
-  {
-    "id": 41040704880,
-    "sha": "d7af735a3077e62b7b0bb91c1ba35a7d6676381a",
-    "short_sha": "d7af735",
-    "message": "feat: 输入法遮挡画面时提供放大镜窗口",
-    "created_at": "2026-10-30T10:25:19Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41040704880"
   }
 ]
