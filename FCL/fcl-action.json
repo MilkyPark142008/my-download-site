@@ -1,20 +1,20 @@
 {"run": {
-  "id": 46569146854,
-  "name": "Check Codes",
-  "node_id": "WFR_kwLOIQeFGs8AAAAK17zJ5g",
+  "id": 46802237792,
+  "name": "Sync version map",
+  "node_id": "WFR_kwLOIQeFGs8AAAAK5aF5YA",
   "head_branch": "main",
-  "head_sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
-  "path": ".github/workflows/check-codes.yml",
-  "display_title": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051) (#2052)",
-  "run_number": 517,
+  "head_sha": "0f94228eb3167dfe179c9ac8dbb094666a548f72",
+  "path": ".github/workflows/sync-version-map.yml",
+  "display_title": "Update version_map.json",
+  "run_number": 13,
   "event": "push",
   "status": "completed",
   "conclusion": "success",
-  "workflow_id": 351611475,
-  "check_suite_id": 125953509063,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAdU2oGxw",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46569146854",
+  "workflow_id": 383183163,
+  "check_suite_id": 126574975944,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAdeHTbyA",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46802237792",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46802237792",
   "pull_requests": [
     {
       "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher/pulls/364",
@@ -22,7 +22,7 @@
       "number": 364,
       "head": {
         "ref": "main",
-        "sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
+        "sha": "0f94228eb3167dfe179c9ac8dbb094666a548f72",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -45,7 +45,7 @@
       "number": 37,
       "head": {
         "ref": "main",
-        "sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
+        "sha": "0f94228eb3167dfe179c9ac8dbb094666a548f72",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -68,7 +68,7 @@
       "number": 400,
       "head": {
         "ref": "main",
-        "sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
+        "sha": "0f94228eb3167dfe179c9ac8dbb094666a548f72",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -86,8 +86,8 @@
       }
     }
   ],
-  "created_at": "2026-12-01T03:31:24Z",
-  "updated_at": "2026-12-01T03:32:51Z",
+  "created_at": "2026-12-02T03:23:41Z",
+  "updated_at": "2026-12-02T03:24:00Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -111,7 +111,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-12-01T03:31:24Z",
+  "run_started_at": "2026-12-02T03:23:41Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -133,26 +133,26 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/125953509063",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46569146854/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46802237792/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46802237792/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/126574975944",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46802237792/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46802237792/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/46802237792/rerun",
   "previous_attempt_url": null,
-  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/351611475",
+  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/383183163",
   "head_commit": {
-    "id": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
-    "tree_id": "ceec49bbbcc58a274eff4e98e0ffad2f9bfcf53a",
-    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051) (#2052)",
-    "timestamp": "2026-12-01T03:31:21Z",
+    "id": "0f94228eb3167dfe179c9ac8dbb094666a548f72",
+    "tree_id": "fbd55582b300e5204524d6f3796e3fe2430fcd5a",
+    "message": "Update version_map.json",
+    "timestamp": "2026-12-02T03:23:33Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"
     },
     "committer": {
-      "name": "GitHub",
-      "email": "noreply@github.com"
+      "name": "ShirosakiMio",
+      "email": "852468399@qq.com"
     }
   },
   "repository": {

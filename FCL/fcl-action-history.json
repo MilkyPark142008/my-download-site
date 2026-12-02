@@ -1,5 +1,37 @@
 [
   {
+    "id": 46802237792,
+    "sha": "0f94228eb3167dfe179c9ac8dbb094666a548f72",
+    "short_sha": "0f94228",
+    "message": "Update version_map.json",
+    "created_at": "2026-12-02T03:23:33Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46802237792"
+  },
+  {
+    "id": 46800836283,
+    "sha": "6ffc6487d12ffdd9aa06b504ad436bbb2cb5d7d2",
+    "short_sha": "6ffc648",
+    "message": "1.3.5.0",
+    "created_at": "2026-12-02T03:12:13Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46800836283"
+  },
+  {
+    "id": 46800834791,
+    "sha": "6ffc6487d12ffdd9aa06b504ad436bbb2cb5d7d2",
+    "short_sha": "6ffc648",
+    "message": "1.3.5.0",
+    "created_at": "2026-12-02T03:12:13Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46800834791"
+  },
+  {
+    "id": 46800835906,
+    "sha": "6ffc6487d12ffdd9aa06b504ad436bbb2cb5d7d2",
+    "short_sha": "6ffc648",
+    "message": "1.3.5.0",
+    "created_at": "2026-12-02T03:12:13Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46800835906"
+  },
+  {
     "id": 46569146854,
     "sha": "555d0cb1cbe354b2bea99115aafce601fed7f60c",
     "short_sha": "555d0cb",
@@ -366,37 +398,5 @@
     "message": "refactor: 放大镜迁移至 Kotlin，修复平移死区与可见性细节\n\n- 按项目惯例将 InputMagnifierView 迁移为 Kotlin\n- 修复低分辨率帧下取样区域被钉死在整帧适配的死区：zoom=1 为整帧概览，\n  任何放大立即裁切且可平移（区域 = 视口 × fitScale ÷ zoom，等比不拉伸）\n- 平移加 0.5 阻尼，小窗口内更易定位\n- 放大镜画面回读按 33ms 节流，打开时强制捕获\n- 描边改走 foreground 绘制（background 描边会被 viewport 画面盖住），\n  白色 3dp 圆角边框提示当前为放大画面\n- 手动打开放大镜时重置 dismissedForInput，避免输入法动画抖动将其自动收回\n- 移除搜索图标被运行时覆盖的 tint",
     "created_at": "2026-10-30T14:29:41Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41072205125"
-  },
-  {
-    "id": 41072205126,
-    "sha": "d0488a25a383f095d017e1ad4a5add2a68f932f7",
-    "short_sha": "d0488a2",
-    "message": "refactor: 放大镜迁移至 Kotlin，修复平移死区与可见性细节\n\n- 按项目惯例将 InputMagnifierView 迁移为 Kotlin\n- 修复低分辨率帧下取样区域被钉死在整帧适配的死区：zoom=1 为整帧概览，\n  任何放大立即裁切且可平移（区域 = 视口 × fitScale ÷ zoom，等比不拉伸）\n- 平移加 0.5 阻尼，小窗口内更易定位\n- 放大镜画面回读按 33ms 节流，打开时强制捕获\n- 描边改走 foreground 绘制（background 描边会被 viewport 画面盖住），\n  白色 3dp 圆角边框提示当前为放大画面\n- 手动打开放大镜时重置 dismissedForInput，避免输入法动画抖动将其自动收回\n- 移除搜索图标被运行时覆盖的 tint",
-    "created_at": "2026-10-30T14:29:41Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41072205126"
-  },
-  {
-    "id": 41049276141,
-    "sha": "0b0e1ac8ae53ef65767c8f7e781fcb2ce0302611",
-    "short_sha": "0b0e1ac",
-    "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
-    "created_at": "2026-10-30T11:33:35Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049276141"
-  },
-  {
-    "id": 41049275858,
-    "sha": "0b0e1ac8ae53ef65767c8f7e781fcb2ce0302611",
-    "short_sha": "0b0e1ac",
-    "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
-    "created_at": "2026-10-30T11:33:35Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049275858"
-  },
-  {
-    "id": 41040704640,
-    "sha": "d7af735a3077e62b7b0bb91c1ba35a7d6676381a",
-    "short_sha": "d7af735",
-    "message": "feat: 输入法遮挡画面时提供放大镜窗口",
-    "created_at": "2026-10-30T10:25:19Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41040704640"
   }
 ]
