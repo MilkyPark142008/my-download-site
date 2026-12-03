@@ -1,5 +1,37 @@
 [
   {
+    "id": 47042298976,
+    "sha": "6876fd73d07e93d098441095590ac9d3955928b4",
+    "short_sha": "6876fd7",
+    "message": "optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点",
+    "created_at": "2026-12-03T05:21:51Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47042298976"
+  },
+  {
+    "id": 47042298884,
+    "sha": "6876fd73d07e93d098441095590ac9d3955928b4",
+    "short_sha": "6876fd7",
+    "message": "optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点",
+    "created_at": "2026-12-03T05:21:51Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47042298884"
+  },
+  {
+    "id": 47042283929,
+    "sha": "6876fd73d07e93d098441095590ac9d3955928b4",
+    "short_sha": "6876fd7",
+    "message": "optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点",
+    "created_at": "2026-12-03T05:21:51Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47042283929"
+  },
+  {
+    "id": 47042283531,
+    "sha": "6876fd73d07e93d098441095590ac9d3955928b4",
+    "short_sha": "6876fd7",
+    "message": "optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点",
+    "created_at": "2026-12-03T05:21:51Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47042283531"
+  },
+  {
     "id": 46802237792,
     "sha": "0f94228eb3167dfe179c9ac8dbb094666a548f72",
     "short_sha": "0f94228",
@@ -334,38 +366,6 @@
     "message": "1.3.4.9",
     "created_at": "2026-11-27T03:51:49Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45936638236"
-  },
-  {
-    "id": 45731171494,
-    "sha": "617ab175789c3f5436943892b6f53904e9404a99",
-    "short_sha": "617ab17",
-    "message": "fix: 将 FFmpeg 插件以标准命令名暴露进游戏 PATH (#2039)\n\n插件把 ffmpeg/ffprobe 打包成 native 目录内的 libffmpeg.so、libffprobe.so，此前只把插件目录加入 PATH，命令名对不上，游戏内按 PATH 探测 ffmpeg 的模组（如 Frameback）无法命中；java_exec_hooks.c 的 exec hook 也只覆盖程序名为 \"ffmpeg\" 的 Java 调用。\n\n- 在 files/ffmpeg_bin 内维护 ffmpeg/ffprobe 指向插件可执行文件的符号链接，启动时把该目录置于 PATH 最前\n- 保留插件目录到 LD_LIBRARY_PATH：libffmpeg.so 无 RUNPATH，依赖库同在插件目录内\n- 插件禁用、卸载或升级后重置状态并清理悬空链接；单个链接失败不影响其他命令，主命令链接不可用时目录不进入 PATH\n- 启动器缓存原始 PATH，修复重复启动时环境变量逐次叠加",
-    "created_at": "2026-11-26T00:46:47Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45731171494"
-  },
-  {
-    "id": 45731171471,
-    "sha": "617ab175789c3f5436943892b6f53904e9404a99",
-    "short_sha": "617ab17",
-    "message": "fix: 将 FFmpeg 插件以标准命令名暴露进游戏 PATH (#2039)\n\n插件把 ffmpeg/ffprobe 打包成 native 目录内的 libffmpeg.so、libffprobe.so，此前只把插件目录加入 PATH，命令名对不上，游戏内按 PATH 探测 ffmpeg 的模组（如 Frameback）无法命中；java_exec_hooks.c 的 exec hook 也只覆盖程序名为 \"ffmpeg\" 的 Java 调用。\n\n- 在 files/ffmpeg_bin 内维护 ffmpeg/ffprobe 指向插件可执行文件的符号链接，启动时把该目录置于 PATH 最前\n- 保留插件目录到 LD_LIBRARY_PATH：libffmpeg.so 无 RUNPATH，依赖库同在插件目录内\n- 插件禁用、卸载或升级后重置状态并清理悬空链接；单个链接失败不影响其他命令，主命令链接不可用时目录不进入 PATH\n- 启动器缓存原始 PATH，修复重复启动时环境变量逐次叠加",
-    "created_at": "2026-11-26T00:46:47Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45731171471"
-  },
-  {
-    "id": 45650669346,
-    "sha": "cbfb21dd769a3ca5b07cba9847571199f4804733",
-    "short_sha": "cbfb21d",
-    "message": "fix: 修复控件下载页截图被拉伸裁剪的问题\n\nControllerScreenshotAdapter 之前直接返回无布局参数的 ImageView，并按原图分辨率加载，ListView 的 item 会被撑到原图/整屏高度，导致 2400x1080 等控制器截图被放大、裁剪和错位。改为使用独立的 item 布局（match_parent 宽、wrap_content 高、adjustViewBounds + fitCenter），Glide 解码上限设为 1280，既保持预览清晰度，也避免按原图尺寸撑开列表。",
-    "created_at": "2026-11-25T15:59:21Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45650669346"
-  },
-  {
-    "id": 45650669471,
-    "sha": "cbfb21dd769a3ca5b07cba9847571199f4804733",
-    "short_sha": "cbfb21d",
-    "message": "fix: 修复控件下载页截图被拉伸裁剪的问题\n\nControllerScreenshotAdapter 之前直接返回无布局参数的 ImageView，并按原图分辨率加载，ListView 的 item 会被撑到原图/整屏高度，导致 2400x1080 等控制器截图被放大、裁剪和错位。改为使用独立的 item 布局（match_parent 宽、wrap_content 高、adjustViewBounds + fitCenter），Glide 解码上限设为 1280，既保持预览清晰度，也避免按原图尺寸撑开列表。",
-    "created_at": "2026-11-25T15:59:21Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45650669471"
   },
   {
     "id": 41082818872,

@@ -1,5 +1,109 @@
 [
   {
+    "id": 47076000784,
+    "sha": "3450540171bc66a2a583952db9d16f09524f6ad7",
+    "short_sha": "3450540",
+    "message": "chore: 在日志中输出 libpojavexec.so 的完整路径",
+    "created_at": "2026-12-03T09:25:51Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47076000784"
+  },
+  {
+    "id": 46930228377,
+    "sha": "e3516e18e9492fa4aee55e7e082662b9c68367cc",
+    "short_sha": "e3516e1",
+    "message": "refactor: GLFW 对 pojavexec 的调用统一走 Functions 函数指针",
+    "created_at": "2026-12-02T16:57:42Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46930228377"
+  },
+  {
+    "id": 46863975699,
+    "sha": "cd6566c6067cad9e81747bb7b958a3e211c81818",
+    "short_sha": "cd6566c",
+    "message": "Merge branch 'main' into weblate_main",
+    "created_at": "2026-12-02T10:42:50Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46863975699"
+  },
+  {
+    "id": 46863918990,
+    "sha": "3ba63170cc37c098ff2113ed7523f2dc8c2d386f",
+    "short_sha": "3ba6317",
+    "message": "feat: 添加 “雪傀儡披风” 翻译",
+    "created_at": "2026-12-02T10:42:33Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46863918990"
+  },
+  {
+    "id": 46862840044,
+    "sha": "a2111ff275b94135425869afc475409a09b71488",
+    "short_sha": "a2111ff",
+    "message": "chore(i18n): 移除未使用的语言文本",
+    "created_at": "2026-12-02T10:35:04Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46862840044"
+  },
+  {
+    "id": 46861267401,
+    "sha": "b3b3082720cc82b839bf84a74552e4e5a68cb331",
+    "short_sha": "b3b3082",
+    "message": "Merge pull request #2344 from ZalithLauncher/refactor/account-login-error\n\nrefactor: 重构账号登录报错识别，尽可能提供更多有效信息",
+    "created_at": "2026-12-02T10:26:54Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46861267401"
+  },
+  {
+    "id": 46861162787,
+    "sha": "94b6badeb0c16bb8f92c492d4a3090030561cc48",
+    "short_sha": "94b6bad",
+    "message": "fix: 登录相关的协程不再传递无意义的 context",
+    "created_at": "2026-12-02T10:26:13Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46861162787"
+  },
+  {
+    "id": 46859830182,
+    "sha": "fe1427a4c7cfdaabaaab5c5eea7c8ba5fc86854e",
+    "short_sha": "fe1427a",
+    "message": "fix: 不再依赖账号管理器 UI 的副作用报告错误",
+    "created_at": "2026-12-02T10:18:26Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46859830182"
+  },
+  {
+    "id": 46857592482,
+    "sha": "5f61672fa34baae9743792ac7192723b4d3b4831",
+    "short_sha": "5f61672",
+    "message": "refactor: 重构账号登录报错识别，尽可能提供更多有效信息",
+    "created_at": "2026-12-02T10:05:10Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46857592482"
+  },
+  {
+    "id": 46843927377,
+    "sha": "284e38ebec35c6e3381f3fe527223220108e8ab4",
+    "short_sha": "284e38e",
+    "message": "Merge pull request #2343 from ZalithLauncher/fix/home-card\n\nfix: 主页卡片的工具条的按钮点击事件失效",
+    "created_at": "2026-12-02T08:43:18Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46843927377"
+  },
+  {
+    "id": 46843706350,
+    "sha": "0bb1933483d910f954fe04c536051b243ba0bb1c",
+    "short_sha": "0bb1933",
+    "message": "fix: 主页卡片的工具条的按钮点击事件失效",
+    "created_at": "2026-12-02T08:41:47Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46843706350"
+  },
+  {
+    "id": 46836068227,
+    "sha": "0f7f81f89f0ad6d87b39012444615def4dd60361",
+    "short_sha": "0f7f81f",
+    "message": "fix: 人物模型纹理不再限制高清皮肤、披风加载",
+    "created_at": "2026-12-01T12:53:24Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46836068227"
+  },
+  {
+    "id": 46835412686,
+    "sha": "c2a2a68cc681107b9ce9403a8b1e14cc121715da",
+    "short_sha": "c2a2a68",
+    "message": "fix: 收窄整合包导入的 intent-filter",
+    "created_at": "2026-12-02T07:46:10Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46835412686"
+  },
+  {
     "id": 46719754049,
     "sha": "9085b46c1e68423d90b8b5a00a0ee19f945ce95e",
     "short_sha": "9085b46",
@@ -110,22 +214,6 @@
     "message": "Merge branch 'main' into weblate_main",
     "created_at": "2026-11-28T20:45:52Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46190472324"
-  },
-  {
-    "id": 45767672243,
-    "sha": "84863f21b7a1380d71aec190e05b2df5d7f81991",
-    "short_sha": "84863f2",
-    "message": "refactor: 移除无效的 surface 级刷新率投票",
-    "created_at": "2026-11-26T06:21:43Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/45767672243"
-  },
-  {
-    "id": 45760686011,
-    "sha": "b8275403823239f6a3d6ee1b93e9db5be68d2a2b",
-    "short_sha": "b827540",
-    "message": "update .gitignore",
-    "created_at": "2026-11-26T05:06:49Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/45760686011"
   },
   {
     "id": 41060394940,
@@ -310,93 +398,5 @@
     "message": "Merge pull request #2115 from ZalithLauncher/fix/tls-compromised-ca-keys\n\nfix: 封锁已泄露的 eMudhra CA 公钥，加固进程级 TLS 校验",
     "created_at": "2026-10-29T06:44:26Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40831038856"
-  },
-  {
-    "id": 40830965444,
-    "sha": "c8880ea99b87238d7f7fc7684d861f240e315ebe",
-    "short_sha": "c8880ea",
-    "message": "feat: 规范化屏幕动画 & 补充用户须知内容",
-    "created_at": "2026-10-29T06:43:35Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40830965444"
-  },
-  {
-    "id": 40785315628,
-    "sha": "a1498805286f699bc65dd0e4de1d2bd743c21fa4",
-    "short_sha": "a149880",
-    "message": "feat: 首次打开启动器时进入欢迎页面",
-    "created_at": "2026-10-28T23:09:18Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40785315628"
-  },
-  {
-    "id": 40722784373,
-    "sha": "a6b6fb6a63ce22c4e4fa91cc29a4d64286cd0924",
-    "short_sha": "a6b6fb6",
-    "message": "update: MioLibPatcher.jar",
-    "created_at": "2026-10-28T16:06:52Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40722784373"
-  },
-  {
-    "id": 40722297531,
-    "sha": "5795412b3889c8ca4df360e2d9e3b517dee5c66e",
-    "short_sha": "5795412",
-    "message": "Merge pull request #2147 from ZalithLauncher/feat/builtin-renderers-config\n\nfeat: 内置 MobileGlues 与 SimpleFPEWrapper 渲染器，新增渲染器配置体系并兼容 V2 插件",
-    "created_at": "2026-10-28T16:04:10Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40722297531"
-  },
-  {
-    "id": 40721915040,
-    "sha": "737252b21825cc1b0880cab485211f32102f89a1",
-    "short_sha": "737252b",
-    "message": "feat: 内置 MobileGlues 与 SimpleFPEWrapper 渲染器，新增渲染器配置体系并兼容 V2 插件",
-    "created_at": "2026-10-28T16:00:28Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40721915040"
-  },
-  {
-    "id": 40686817054,
-    "sha": "013b1b49824f8d18ce5c11c437a66b001014c511",
-    "short_sha": "013b1b4",
-    "message": "Merge pull request #2146 from ZalithLauncher/refactor/jna\n\nrefactor: 重构 JNA 解压任务 & 仅包含 5.13.0 - 5.19.1",
-    "created_at": "2026-10-28T12:19:06Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40686817054"
-  },
-  {
-    "id": 40686765119,
-    "sha": "a4e1bb9762c16725ca85218626540e2612ce8f4a",
-    "short_sha": "a4e1bb9",
-    "message": "refactor: 重构 JNA 解压任务 & 仅包含 5.13.0 - 5.19.1",
-    "created_at": "2026-10-28T12:18:35Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40686765119"
-  },
-  {
-    "id": 40683603818,
-    "sha": "61b25d828945c5bdb3216c5269139586f4c1220d",
-    "short_sha": "61b25d8",
-    "message": "Merge pull request #2145 from ZalithLauncher/fix/virgl-osmesa-framebuffer\n\nfix: VirGL 颜色缓冲改用真实分配的可写内存",
-    "created_at": "2026-10-28T11:54:45Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40683603818"
-  },
-  {
-    "id": 40683558220,
-    "sha": "0bb6ea84c8b82493f498cf8795bac0aaa00d8a0a",
-    "short_sha": "0bb6ea8",
-    "message": "fix: VirGL 颜色缓冲改用真实分配的可写内存",
-    "created_at": "2026-10-28T11:54:15Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40683558220"
-  },
-  {
-    "id": 40680671507,
-    "sha": "781c517846380bf906595bd963c782a0dd8e74bf",
-    "short_sha": "781c517",
-    "message": "Merge pull request #2144 from ZalithLauncher/fix/launch-inherited-json-error-flow\n\nfix: 修复继承清单缺失与启动异常处理",
-    "created_at": "2026-10-28T11:31:51Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40680671507"
-  },
-  {
-    "id": 40680406926,
-    "sha": "608af8615789f9b22461814f79a95175e20a4b0a",
-    "short_sha": "608af86",
-    "message": "fix: 修复继承清单缺失与启动异常处理",
-    "created_at": "2026-10-28T11:29:24Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40680406926"
   }
 ]
