@@ -1,5 +1,53 @@
 [
   {
+    "id": 47269182445,
+    "sha": "f1ecbf17918ee9f3dece3b683eaeb1a1743ef7cc",
+    "short_sha": "f1ecbf1",
+    "message": "fix: 26.4-pre-3 的 JNA 5.19.1-mojang 按原版 5.19.1 加载 natives",
+    "created_at": "2026-12-04T04:47:19Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47269182445"
+  },
+  {
+    "id": 47269182376,
+    "sha": "f1ecbf17918ee9f3dece3b683eaeb1a1743ef7cc",
+    "short_sha": "f1ecbf1",
+    "message": "fix: 26.4-pre-3 的 JNA 5.19.1-mojang 按原版 5.19.1 加载 natives",
+    "created_at": "2026-12-04T04:47:19Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47269182376"
+  },
+  {
+    "id": 47109831683,
+    "sha": "fc3cfc5e98e663e806bb38ead11f358acb74a63a",
+    "short_sha": "fc3cfc5",
+    "message": "feat: 控制器仓库迁移至 WebP 瘦身镜像\n\n- 数据源改为 FCL-Controllers-Slim（GitHub raw）与 CNB 镜像\n\n- 列表与下载页图片扩展名改为 .webp\n\n- 上传时把图标与截图转为 WebP（图标长边 512、截图 2048，质量 80）",
+    "created_at": "2026-12-03T12:51:26Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47109831683"
+  },
+  {
+    "id": 47109831761,
+    "sha": "fc3cfc5e98e663e806bb38ead11f358acb74a63a",
+    "short_sha": "fc3cfc5",
+    "message": "feat: 控制器仓库迁移至 WebP 瘦身镜像\n\n- 数据源改为 FCL-Controllers-Slim（GitHub raw）与 CNB 镜像\n\n- 列表与下载页图片扩展名改为 .webp\n\n- 上传时把图标与截图转为 WebP（图标长边 512、截图 2048，质量 80）",
+    "created_at": "2026-12-03T12:51:26Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47109831761"
+  },
+  {
+    "id": 47093383037,
+    "sha": "88e53c296c61523960f39efdad10fbe4c0e3169d",
+    "short_sha": "88e53c2",
+    "message": "feat: 微软账户皮肤管理页披风条目添加预览图",
+    "created_at": "2026-12-03T11:00:38Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47093383037"
+  },
+  {
+    "id": 47093383013,
+    "sha": "88e53c296c61523960f39efdad10fbe4c0e3169d",
+    "short_sha": "88e53c2",
+    "message": "feat: 微软账户皮肤管理页披风条目添加预览图",
+    "created_at": "2026-12-03T11:00:38Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47093383013"
+  },
+  {
     "id": 47042298976,
     "sha": "6876fd73d07e93d098441095590ac9d3955928b4",
     "short_sha": "6876fd7",
@@ -336,38 +384,6 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46131957711"
   },
   {
-    "id": 45937759856,
-    "sha": "00c17f8404d35b224b2d3767697d8eb56deceb69",
-    "short_sha": "00c17f8",
-    "message": "Update version_map.json",
-    "created_at": "2026-11-27T04:04:09Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45937759856"
-  },
-  {
-    "id": 45936638172,
-    "sha": "bc0f903de2721b722742a4a1d72e5d77b8afc1a8",
-    "short_sha": "bc0f903",
-    "message": "1.3.4.9",
-    "created_at": "2026-11-27T03:51:49Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45936638172"
-  },
-  {
-    "id": 45936638235,
-    "sha": "bc0f903de2721b722742a4a1d72e5d77b8afc1a8",
-    "short_sha": "bc0f903",
-    "message": "1.3.4.9",
-    "created_at": "2026-11-27T03:51:49Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45936638235"
-  },
-  {
-    "id": 45936638236,
-    "sha": "bc0f903de2721b722742a4a1d72e5d77b8afc1a8",
-    "short_sha": "bc0f903",
-    "message": "1.3.4.9",
-    "created_at": "2026-11-27T03:51:49Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/45936638236"
-  },
-  {
     "id": 41082818872,
     "sha": "5e4d584cc205655be77415820945bb7b712929c6",
     "short_sha": "5e4d584",
@@ -382,21 +398,5 @@
     "message": "fix: 键盘开关状态随输入法真实显隐自动同步，修复经输入法内按键收起后再次呼出需点两次\n\n- API 30+ 按系统 insets 真值判断键盘可见性；旧版本用可视区域高度估算（与 JVMActivity 平推同源同阈，adjustResize 下必然收缩）\n- 布局回调轮询同步：键盘真实出现过之后又消失且有焦点时，认定输入法自行收起，走统一清理（清空、隐藏、焦点与指针捕获还给游戏视图）\n- imeSeenVisible 闩锁防呼出动画期间误判，呼出请求时重置",
     "created_at": "2026-10-30T15:38:16Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41082818889"
-  },
-  {
-    "id": 41073341163,
-    "sha": "20b79c9acbfb558fe7c763e2bf9d32c8760be1a0",
-    "short_sha": "20b79c9",
-    "message": "fix: 绑定控件组显隐对话框在小屏横屏下按钮被挤出屏幕、亮色模式下拉文字看不清（#1982）\n\n- 列表区由固定 320dp 改为 0dp + layout_weight，内容少时收紧、超出屏幕时由 LinearLayout 收缩列表区，确认/取消按钮始终可见\n- 允许返回键关闭对话框，避免被困\n- 条目 FCLSpinner 关闭 auto_text_tint，与同类 FCLDialog 一致继承默认文字色，修复亮色模式下文字与白底对比不足",
-    "created_at": "2026-10-30T14:36:48Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41073341163"
-  },
-  {
-    "id": 41072205125,
-    "sha": "d0488a25a383f095d017e1ad4a5add2a68f932f7",
-    "short_sha": "d0488a2",
-    "message": "refactor: 放大镜迁移至 Kotlin，修复平移死区与可见性细节\n\n- 按项目惯例将 InputMagnifierView 迁移为 Kotlin\n- 修复低分辨率帧下取样区域被钉死在整帧适配的死区：zoom=1 为整帧概览，\n  任何放大立即裁切且可平移（区域 = 视口 × fitScale ÷ zoom，等比不拉伸）\n- 平移加 0.5 阻尼，小窗口内更易定位\n- 放大镜画面回读按 33ms 节流，打开时强制捕获\n- 描边改走 foreground 绘制（background 描边会被 viewport 画面盖住），\n  白色 3dp 圆角边框提示当前为放大画面\n- 手动打开放大镜时重置 dismissedForInput，避免输入法动画抖动将其自动收回\n- 移除搜索图标被运行时覆盖的 tint",
-    "created_at": "2026-10-30T14:29:41Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41072205125"
   }
 ]
