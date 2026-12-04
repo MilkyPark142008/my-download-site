@@ -1,5 +1,61 @@
 [
   {
+    "id": 47361223532,
+    "sha": "0965b02a06281b8188ade46934ce21fff648b7c8",
+    "short_sha": "0965b02",
+    "message": "[Do not use!] Merge branch 'origin/weblate_main' into Weblate.",
+    "created_at": "2026-12-04T15:06:07Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47361223532"
+  },
+  {
+    "id": 47360751589,
+    "sha": "c8424bec5306c3ffbaa6da6380135e541a6e633b",
+    "short_sha": "c8424be",
+    "message": "Merge branch 'main' into weblate_terracotta",
+    "created_at": "2026-12-04T15:03:46Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47360751589"
+  },
+  {
+    "id": 47360499800,
+    "sha": "9b223d249eae605181e2518284690bd7172d88b5",
+    "short_sha": "9b223d2",
+    "message": "Merge branch 'main' into weblate_main",
+    "created_at": "2026-12-04T15:00:14Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47360499800"
+  },
+  {
+    "id": 47359774715,
+    "sha": "8a199613428f31df36acbe15b9b0474a46f38c55",
+    "short_sha": "8a19961",
+    "message": "Merge pull request #2342 from ZalithLauncher/fix/modpack-intent-filter\n\nfix: 收窄整合包导入的 intent-filter",
+    "created_at": "2026-12-04T14:59:13Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47359774715"
+  },
+  {
+    "id": 47359662057,
+    "sha": "8757e8d0efb4ad26f791ed6b4001fd4ab09346e5",
+    "short_sha": "8757e8d",
+    "message": "Merge pull request #2354 from ZalithLauncher/fix/jna-native-loading\n\nfix: 完善 JNA 原生库下载与回退",
+    "created_at": "2026-12-04T14:58:34Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47359662057"
+  },
+  {
+    "id": 47359622550,
+    "sha": "3fe41a25799f5cb3f09666a9d0eecea4e9db7ddc",
+    "short_sha": "3fe41a2",
+    "message": "Merge branch 'main' into fix/jna-native-loading\n\n# Conflicts:\n#\tZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/GameLauncher.kt",
+    "created_at": "2026-12-04T14:58:03Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47359622550"
+  },
+  {
+    "id": 47351203626,
+    "sha": "c6e233d82ca291d476baa808f8ebd94b2d387956",
+    "short_sha": "c6e233d",
+    "message": "fix: 更新 SDL 并修复 JNI 注册与设备枚举问题\n\n- SDL-release.aar 换用 amethyst-prebuilt-libraries 的 CI 产物（SDL3 fda4ece，NDK 27.0.12077973 固定工具链），SHA-256 f1a5d161\n- org.libsdl.app 合并 upstream fda4ece 与启动器定制，消除 JNI 注册表不一致导致的 loadLibrary 崩溃\n- SDLControllerManager 枚举逐设备异常隔离，补充候选/排除/注册日志，完善热插拔移除路径\n- SdlBridge 适配新 JNI：setup 即同步设备，pollInputDevicesSafely 改走 detectDevices",
+    "created_at": "2026-12-04T14:09:55Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47351203626"
+  },
+  {
     "id": 47262278382,
     "sha": "aa42972a16fa5bc070e341056ac0566b69aff5c6",
     "short_sha": "aa42972",
@@ -342,61 +398,5 @@
     "message": "Merge pull request #2152 from ZalithLauncher/fix/keyboard-input\n\nfix: 非SDL环境物理键盘数字键重复输入 & SDL环境下物理键盘按键不可用",
     "created_at": "2026-10-30T11:01:24Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/41045026933"
-  },
-  {
-    "id": 41044975561,
-    "sha": "158625ec8dc4a70d524d0b49933fa7adf63c01fb",
-    "short_sha": "158625e",
-    "message": "fix: 非SDL环境物理键盘数字键重复输入 & SDL环境下物理键盘按键不可用",
-    "created_at": "2026-10-30T11:00:55Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/41044975561"
-  },
-  {
-    "id": 40998714192,
-    "sha": "144767e74d26a3fd9c378b8cb13a7a92684c8635",
-    "short_sha": "144767e",
-    "message": "Merge pull request #2151 from ZalithLauncher/fix/foreground-service\n\nfix: 修复任务保活服务快速停止导致的崩溃",
-    "created_at": "2026-10-30T03:40:39Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40998714192"
-  },
-  {
-    "id": 40998608973,
-    "sha": "7e6110c1667ef8edf51cd7348987febc68f7fc9b",
-    "short_sha": "7e6110c",
-    "message": "fix: 修复任务保活服务快速停止导致的崩溃",
-    "created_at": "2026-10-30T03:35:57Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40998608973"
-  },
-  {
-    "id": 40994251030,
-    "sha": "7eca5bd1b1115f4fcb7dcf734deb34a1f02dcf73",
-    "short_sha": "7eca5bd",
-    "message": "fix: 被其他操作阻挡时，不显示上个月结算的赞助者弹窗",
-    "created_at": "2026-10-30T02:53:03Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40994251030"
-  },
-  {
-    "id": 40991793451,
-    "sha": "dcb2f9f931700c64306f5b1007f413618662efa6",
-    "short_sha": "dcb2f9f",
-    "message": "Merge branch 'weblate_terracotta'",
-    "created_at": "2026-10-30T02:26:30Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40991793451"
-  },
-  {
-    "id": 40991741008,
-    "sha": "dcb2f9f931700c64306f5b1007f413618662efa6",
-    "short_sha": "dcb2f9f",
-    "message": "Merge branch 'weblate_terracotta'",
-    "created_at": "2026-10-30T02:26:30Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40991741008"
-  },
-  {
-    "id": 40991611438,
-    "sha": "c7684976329593103ce47713dbfa11b23e9e7f29",
-    "short_sha": "c768497",
-    "message": "chore(i18n): 清理未使用的字符串",
-    "created_at": "2026-10-30T02:19:23Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40991611438"
   }
 ]
