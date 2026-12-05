@@ -1,5 +1,165 @@
 [
   {
+    "id": 47518049453,
+    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
+    "short_sha": "3422cef",
+    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
+    "created_at": "2026-12-05T11:51:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47518049453"
+  },
+  {
+    "id": 47518049507,
+    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
+    "short_sha": "3422cef",
+    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
+    "created_at": "2026-12-05T11:51:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47518049507"
+  },
+  {
+    "id": 47518046494,
+    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
+    "short_sha": "3422cef",
+    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
+    "created_at": "2026-12-05T11:51:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47518046494"
+  },
+  {
+    "id": 47518046475,
+    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
+    "short_sha": "3422cef",
+    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
+    "created_at": "2026-12-05T11:51:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47518046475"
+  },
+  {
+    "id": 47517804893,
+    "sha": "de0bd0102f002722fdc876e1b7366b020c8b1a30",
+    "short_sha": "de0bd01",
+    "message": "fix: 修复安装器常驻 JVM 复用的审查问题\n\n- 换 JRE 重试链与常驻 JVM 冲突：:jvm 阶段结束写入 JRE 状态文件，主进程\n  start 前预读，JRE 不一致时先回收常驻进程再启动；服务内静态守卫降级为兜底\n- 阶段 main 补设线程上下文类加载器，失败路径统一恢复 TCCL 并只 Detach 自身\n  attach 的线程；类加载器父级改用平台类加载器，修复 JDK9+ 平台模块不可见\n- classpath 转 URL 改走 File.toURI().toURL()，支持含空格/非 ASCII 路径，\n  空 classpath 显式拒绝\n- launch() 参数解析或运行环境装配失败时补发退出码，避免界面与安装器主进程\n  等不到结束信号\n- nominal_exit 原子幂等，code 0 也回调 onExit，删除 global ref 后置空；\n  setupExitTrap 原子交换并回收旧引用\n- fcl_loader 退出陷阱与日志管道各错误路径补全资源释放；initializeHooks 改为\n  pthread_once 只执行一次；exit hook 自旋改为 pause 停车\n- 常驻 JVM 空闲自停时 onDestroy 主动结束进程释放内存；修正 ProcessService\n  过时注释与空 session 校验",
+    "created_at": "2026-11-14T11:04:48Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47517804893"
+  },
+  {
+    "id": 47517804895,
+    "sha": "de0bd0102f002722fdc876e1b7366b020c8b1a30",
+    "short_sha": "de0bd01",
+    "message": "fix: 修复安装器常驻 JVM 复用的审查问题\n\n- 换 JRE 重试链与常驻 JVM 冲突：:jvm 阶段结束写入 JRE 状态文件，主进程\n  start 前预读，JRE 不一致时先回收常驻进程再启动；服务内静态守卫降级为兜底\n- 阶段 main 补设线程上下文类加载器，失败路径统一恢复 TCCL 并只 Detach 自身\n  attach 的线程；类加载器父级改用平台类加载器，修复 JDK9+ 平台模块不可见\n- classpath 转 URL 改走 File.toURI().toURL()，支持含空格/非 ASCII 路径，\n  空 classpath 显式拒绝\n- launch() 参数解析或运行环境装配失败时补发退出码，避免界面与安装器主进程\n  等不到结束信号\n- nominal_exit 原子幂等，code 0 也回调 onExit，删除 global ref 后置空；\n  setupExitTrap 原子交换并回收旧引用\n- fcl_loader 退出陷阱与日志管道各错误路径补全资源释放；initializeHooks 改为\n  pthread_once 只执行一次；exit hook 自旋改为 pause 停车\n- 常驻 JVM 空闲自停时 onDestroy 主动结束进程释放内存；修正 ProcessService\n  过时注释与空 session 校验",
+    "created_at": "2026-11-14T11:04:48Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47517804895"
+  },
+  {
+    "id": 47517621621,
+    "sha": "a2f4b95105ebf62ddc640d228435070c907aa683",
+    "short_sha": "a2f4b95",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035 (#2049)",
+    "created_at": "2026-12-05T12:03:30Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47517621621"
+  },
+  {
+    "id": 47517621538,
+    "sha": "a2f4b95105ebf62ddc640d228435070c907aa683",
+    "short_sha": "a2f4b95",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035 (#2049)",
+    "created_at": "2026-12-05T12:03:30Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47517621538"
+  },
+  {
+    "id": 47516994767,
+    "sha": "2ae5aecba8a9c188856b42206abc4f738ead8069",
+    "short_sha": "2ae5aec",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
+    "created_at": "2026-12-05T04:58:48Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516994767"
+  },
+  {
+    "id": 47516994747,
+    "sha": "2ae5aecba8a9c188856b42206abc4f738ead8069",
+    "short_sha": "2ae5aec",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
+    "created_at": "2026-12-05T04:58:48Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516994747"
+  },
+  {
+    "id": 47516991342,
+    "sha": "2ae5aecba8a9c188856b42206abc4f738ead8069",
+    "short_sha": "2ae5aec",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
+    "created_at": "2026-12-05T04:58:48Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516991342"
+  },
+  {
+    "id": 47516991344,
+    "sha": "2ae5aecba8a9c188856b42206abc4f738ead8069",
+    "short_sha": "2ae5aec",
+    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
+    "created_at": "2026-12-05T04:58:48Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516991344"
+  },
+  {
+    "id": 47516656185,
+    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
+    "short_sha": "3422cef",
+    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
+    "created_at": "2026-12-05T11:51:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516656185"
+  },
+  {
+    "id": 47516656192,
+    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
+    "short_sha": "3422cef",
+    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
+    "created_at": "2026-12-05T11:51:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516656192"
+  },
+  {
+    "id": 47516652845,
+    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
+    "short_sha": "3422cef",
+    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
+    "created_at": "2026-12-05T11:51:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516652845"
+  },
+  {
+    "id": 47516652862,
+    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
+    "short_sha": "3422cef",
+    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
+    "created_at": "2026-12-05T11:51:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516652862"
+  },
+  {
+    "id": 47514149441,
+    "sha": "631bd8a2efb5ad4af771ae3b0b9421f836ab2194",
+    "short_sha": "631bd8a",
+    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
+    "created_at": "2026-12-05T11:22:15Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47514149441"
+  },
+  {
+    "id": 47514149437,
+    "sha": "631bd8a2efb5ad4af771ae3b0b9421f836ab2194",
+    "short_sha": "631bd8a",
+    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
+    "created_at": "2026-12-05T11:22:15Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47514149437"
+  },
+  {
+    "id": 47514131118,
+    "sha": "631bd8a2efb5ad4af771ae3b0b9421f836ab2194",
+    "short_sha": "631bd8a",
+    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
+    "created_at": "2026-12-05T11:22:15Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47514131118"
+  },
+  {
+    "id": 47514131076,
+    "sha": "631bd8a2efb5ad4af771ae3b0b9421f836ab2194",
+    "short_sha": "631bd8a",
+    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
+    "created_at": "2026-12-05T11:22:15Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47514131076"
+  },
+  {
     "id": 47488652923,
     "sha": "55bbfc2661cf0def74bb8fc824c4c12adfcec79f",
     "short_sha": "55bbfc2",
@@ -238,165 +398,5 @@
     "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
     "created_at": "2026-11-30T05:32:08Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360253235"
-  },
-  {
-    "id": 46263001756,
-    "sha": "970b2568499ff4b58ffdc61c9e17dc9e7ec99a1f",
-    "short_sha": "970b256",
-    "message": "fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
-    "created_at": "2026-11-29T12:33:39Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46263001756"
-  },
-  {
-    "id": 46263001685,
-    "sha": "970b2568499ff4b58ffdc61c9e17dc9e7ec99a1f",
-    "short_sha": "970b256",
-    "message": "fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
-    "created_at": "2026-11-29T12:33:39Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46263001685"
-  },
-  {
-    "id": 46262971507,
-    "sha": "970b2568499ff4b58ffdc61c9e17dc9e7ec99a1f",
-    "short_sha": "970b256",
-    "message": "fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
-    "created_at": "2026-11-29T12:33:39Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46262971507"
-  },
-  {
-    "id": 46262971445,
-    "sha": "970b2568499ff4b58ffdc61c9e17dc9e7ec99a1f",
-    "short_sha": "970b256",
-    "message": "fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
-    "created_at": "2026-11-29T12:33:39Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46262971445"
-  },
-  {
-    "id": 46254644905,
-    "sha": "83bad611babd405f0a1e8aebe0010b0281bb53c7",
-    "short_sha": "83bad61",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
-    "created_at": "2026-11-29T09:19:11Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46254644905"
-  },
-  {
-    "id": 46254644807,
-    "sha": "83bad611babd405f0a1e8aebe0010b0281bb53c7",
-    "short_sha": "83bad61",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
-    "created_at": "2026-11-29T09:19:11Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46254644807"
-  },
-  {
-    "id": 46254626870,
-    "sha": "83bad611babd405f0a1e8aebe0010b0281bb53c7",
-    "short_sha": "83bad61",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
-    "created_at": "2026-11-29T09:19:11Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46254626870"
-  },
-  {
-    "id": 46254626874,
-    "sha": "83bad611babd405f0a1e8aebe0010b0281bb53c7",
-    "short_sha": "83bad61",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
-    "created_at": "2026-11-29T09:19:11Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46254626874"
-  },
-  {
-    "id": 46240270895,
-    "sha": "6ab23bd33444ea87a650292ec5e1695984ed861a",
-    "short_sha": "6ab23bd",
-    "message": "optimize: 优化控制布局加载与启动扫描速度 (#2031)\n\n- 布局列表移除元素监听：加载/编辑任意布局不再触发保存全部布局，原先会把列表内其余未加载的复杂布局完整解析后写盘\n- 新增 LayoutMetadataScanner 按字节扫描布局文件，跳过按键数据，parseLightweight 与 loadViewGroupData 不再逐 token 解析整份文件\n- 组复制/新建/改名/删除补充显式保存（原依赖列表监听兜底）\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值保留",
-    "created_at": "2026-11-29T07:56:34Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46240270895"
-  },
-  {
-    "id": 46240270874,
-    "sha": "6ab23bd33444ea87a650292ec5e1695984ed861a",
-    "short_sha": "6ab23bd",
-    "message": "optimize: 优化控制布局加载与启动扫描速度 (#2031)\n\n- 布局列表移除元素监听：加载/编辑任意布局不再触发保存全部布局，原先会把列表内其余未加载的复杂布局完整解析后写盘\n- 新增 LayoutMetadataScanner 按字节扫描布局文件，跳过按键数据，parseLightweight 与 loadViewGroupData 不再逐 token 解析整份文件\n- 组复制/新建/改名/删除补充显式保存（原依赖列表监听兜底）\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值保留",
-    "created_at": "2026-11-29T07:56:34Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46240270874"
-  },
-  {
-    "id": 46239287002,
-    "sha": "0c9e0f479fdf80116e69fb9b887f36c4e26d70b8",
-    "short_sha": "0c9e0f4",
-    "message": "fix: 补审查发现的保存路径遗漏\n\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘，\n  下载/导入旧版布局确认升级会丢失 controllerVersion 更新\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理，\n  不再对全部布局 saveToDisk（导入/删除时全量解析写盘）\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值\n  保留（对齐完整解析行为，交由版本校验判不兼容）\n- 测试补目标组不存在与负值声明用例",
-    "created_at": "2026-11-29T07:43:15Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46239287002"
-  },
-  {
-    "id": 46239286978,
-    "sha": "0c9e0f479fdf80116e69fb9b887f36c4e26d70b8",
-    "short_sha": "0c9e0f4",
-    "message": "fix: 补审查发现的保存路径遗漏\n\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘，\n  下载/导入旧版布局确认升级会丢失 controllerVersion 更新\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理，\n  不再对全部布局 saveToDisk（导入/删除时全量解析写盘）\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值\n  保留（对齐完整解析行为，交由版本校验判不兼容）\n- 测试补目标组不存在与负值声明用例",
-    "created_at": "2026-11-29T07:43:15Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46239286978"
-  },
-  {
-    "id": 46239283006,
-    "sha": "0c9e0f479fdf80116e69fb9b887f36c4e26d70b8",
-    "short_sha": "0c9e0f4",
-    "message": "fix: 补审查发现的保存路径遗漏\n\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘，\n  下载/导入旧版布局确认升级会丢失 controllerVersion 更新\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理，\n  不再对全部布局 saveToDisk（导入/删除时全量解析写盘）\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值\n  保留（对齐完整解析行为，交由版本校验判不兼容）\n- 测试补目标组不存在与负值声明用例",
-    "created_at": "2026-11-29T07:43:15Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46239283006"
-  },
-  {
-    "id": 46239282933,
-    "sha": "0c9e0f479fdf80116e69fb9b887f36c4e26d70b8",
-    "short_sha": "0c9e0f4",
-    "message": "fix: 补审查发现的保存路径遗漏\n\n- upgrade() 显式落盘：列表不监听元素后升级确认不再经兜底链写盘，\n  下载/导入旧版布局确认升级会丢失 controllerVersion 更新\n- 列表增删改精确保存：新增布局只保存自身，删除靠孤儿清理，\n  不再对全部布局 saveToDisk（导入/删除时全量解析写盘）\n- controllerVersion 未声明哨兵改 Integer.MIN_VALUE，显式负值按原值\n  保留（对齐完整解析行为，交由版本校验判不兼容）\n- 测试补目标组不存在与负值声明用例",
-    "created_at": "2026-11-29T07:43:15Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46239282933"
-  },
-  {
-    "id": 46237830517,
-    "sha": "881ec9a108236d6e9fd2c1ed88c1a8ee3635bed6",
-    "short_sha": "881ec9a",
-    "message": "fix: 修复控件下载页截图被拉伸裁剪的问题 (#2044)\n\n- 新增 item_controller_screenshot.xml（match_parent 宽、wrap_content 高、adjustViewBounds + fitCenter），ListView item 不再被原图撑开\n- ControllerScreenshotAdapter 改为 inflate 该布局并经 tag 复用\n- Glide 解码封顶 1280 并显式 FIT_CENTER 降采样：默认 CENTER_OUTSIDE 策略对 2400x1080 截图 scale=1.185>1 不降采样、反而放大到 ~2844x1280，补 .downsample(DownsampleStrategy.FIT_CENTER) 后解码 1280x576，解码上限与内存优化真正生效",
-    "created_at": "2026-11-29T07:24:07Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46237830517"
-  },
-  {
-    "id": 46237830591,
-    "sha": "881ec9a108236d6e9fd2c1ed88c1a8ee3635bed6",
-    "short_sha": "881ec9a",
-    "message": "fix: 修复控件下载页截图被拉伸裁剪的问题 (#2044)\n\n- 新增 item_controller_screenshot.xml（match_parent 宽、wrap_content 高、adjustViewBounds + fitCenter），ListView item 不再被原图撑开\n- ControllerScreenshotAdapter 改为 inflate 该布局并经 tag 复用\n- Glide 解码封顶 1280 并显式 FIT_CENTER 降采样：默认 CENTER_OUTSIDE 策略对 2400x1080 截图 scale=1.185>1 不降采样、反而放大到 ~2844x1280，补 .downsample(DownsampleStrategy.FIT_CENTER) 后解码 1280x576，解码上限与内存优化真正生效",
-    "created_at": "2026-11-29T07:24:07Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46237830591"
-  },
-  {
-    "id": 46132379680,
-    "sha": "d26e782081984365ef765cae8e04125f4e96a9c9",
-    "short_sha": "d26e782",
-    "message": "fix: 补充 FIT_CENTER 降采样策略，确保截图解码尺寸封顶在 1280 以内",
-    "created_at": "2026-11-28T09:50:46Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46132379680"
-  },
-  {
-    "id": 46132379681,
-    "sha": "d26e782081984365ef765cae8e04125f4e96a9c9",
-    "short_sha": "d26e782",
-    "message": "fix: 补充 FIT_CENTER 降采样策略，确保截图解码尺寸封顶在 1280 以内",
-    "created_at": "2026-11-28T09:50:46Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46132379681"
-  },
-  {
-    "id": 46132109243,
-    "sha": "e6d6d9d68b3856c1085e88472d7d1c878b1bf048",
-    "short_sha": "e6d6d9d",
-    "message": "fix: 新阶段投递时取消空闲自停计时，常驻 JVM 标志补 volatile",
-    "created_at": "2026-11-28T09:47:16Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46132109243"
-  },
-  {
-    "id": 46132109189,
-    "sha": "e6d6d9d68b3856c1085e88472d7d1c878b1bf048",
-    "short_sha": "e6d6d9d",
-    "message": "fix: 新阶段投递时取消空闲自停计时，常驻 JVM 标志补 volatile",
-    "created_at": "2026-11-28T09:47:16Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46132109189"
   }
 ]
