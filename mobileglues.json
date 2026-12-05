@@ -1,10 +1,10 @@
 {
   "release": {
-    "url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/releases/367506394",
-    "assets_url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/releases/367506394/assets",
-    "upload_url": "https://uploads.github.com/repos/MobileGL-Dev/MobileGlues-release/releases/367506394/assets{?name,label}",
-    "html_url": "https://github.com/MobileGL-Dev/MobileGlues-release/releases/tag/V2.0.0",
-    "id": 367506394,
+    "url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/releases/469939272",
+    "assets_url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/releases/469939272/assets",
+    "upload_url": "https://uploads.github.com/repos/MobileGL-Dev/MobileGlues-release/releases/469939272/assets{?name,label}",
+    "html_url": "https://github.com/MobileGL-Dev/MobileGlues-release/releases/tag/V2.0.1.1",
+    "id": 469939272,
     "author": {
       "login": "BZLZHH",
       "id": 69153940,
@@ -26,23 +26,23 @@
       "user_view_type": "public",
       "site_admin": false
     },
-    "node_id": "RE_kwDON21Ii84V57Pa",
-    "tag_name": "V2.0.0",
-    "target_commitish": "dev",
-    "name": "MobileGlues V2.0.0 Release",
+    "node_id": "RE_kwDON21Ii84cArRI",
+    "tag_name": "V2.0.1.1",
+    "target_commitish": "70b8b7055cdf43582bf8ff0efd2f0b2a21c8efc6",
+    "name": "MobileGlues V2.0.1.1 Release",
     "draft": false,
     "immutable": false,
     "prerelease": false,
-    "created_at": "2026-08-09T14:53:03Z",
-    "updated_at": "2026-08-09T17:16:34Z",
-    "published_at": "2026-08-09T15:04:48Z",
+    "created_at": "2026-12-05T01:55:17Z",
+    "updated_at": "2026-12-05T02:05:36Z",
+    "published_at": "2026-12-05T02:05:36Z",
     "assets": [
       {
-        "url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/releases/assets/507608282",
-        "id": 507608282,
-        "node_id": "RA_kwDON21Ii84eQXza",
-        "name": "MobileGlues_2.0.0.apk",
-        "label": null,
+        "url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/releases/assets/834847662",
+        "id": 834847662,
+        "node_id": "RA_kwDON21Ii84xwsOu",
+        "name": "MobileGlues_2.0.1.1.apk",
+        "label": "",
         "uploader": {
           "login": "BZLZHH",
           "id": 69153940,
@@ -66,28 +66,16 @@
         },
         "content_type": "application/vnd.android.package-archive",
         "state": "uploaded",
-        "size": 11416886,
-        "digest": "sha256:a7e1eb29731fdece7ab3af7fb00692b856f1808a7544436e7b3eb6c08355581a",
-        "download_count": 394605,
-        "created_at": "2026-08-09T14:54:18Z",
-        "updated_at": "2026-08-09T14:54:31Z",
-        "browser_download_url": "https://github.com/MobileGL-Dev/MobileGlues-release/releases/download/V2.0.0/MobileGlues_2.0.0.apk"
+        "size": 11524835,
+        "digest": "sha256:63dce6e928b4089f3efcac972bd930efe508fa7ea9ca8ead5d6900bcbd6f76a0",
+        "download_count": 1171,
+        "created_at": "2026-12-05T02:04:57Z",
+        "updated_at": "2026-12-05T02:04:59Z",
+        "browser_download_url": "https://github.com/MobileGL-Dev/MobileGlues-release/releases/download/V2.0.1.1/MobileGlues_2.0.1.1.apk"
       }
     ],
-    "tarball_url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/tarball/V2.0.0",
-    "zipball_url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/zipball/V2.0.0",
-    "body": "**Hello everyone! We're excited to bring you MobileGlues v2.0.0**\r\n\r\n---\r\n\r\n## Highlights\r\n\r\n### MobileGlues\r\n\r\n* **Improved:** Minor performance optimizations (potentially significant in certain scenarios)\r\n* **Improved:** Memory usage optimization, especially during extended running sessions\r\n* **Fixed:** Rendering issues with Xaero's World Map mod\r\n* **Fixed:** Various obscure bugs\r\n\r\n### MobileGlues Plugin\r\n\r\n* **Refactored:** Completely redesigned UI, now divided into three elegant tabs (Home, Settings, Info)\r\n* **Added:** Option to switch between Material and Miuix themes\r\n* **Added:** Landscape and portrait orientation support\r\n* **Added:** Display list of project contributors\r\n* **Added:** SAF method to access MG directory\r\n* **Added:** List of third-party open-source libraries used\r\n* **Added:** Privacy policy\r\n* **Refactored:** MultiDraw option logic – now highly customizable per MultiDraw function; built-in benchmark to automatically select the fastest MultiDraw simulation method\r\n* **Added:** Support to borrow ANGLE library from launchers (Fold Craft Launcher or Zalith Launcher 2)\r\n\r\n---\r\n\r\nFile: **MobileGlues_2.0.0.apk**\r\nmd5: `251921c5d92ee225c266fd38ad732ace`\r\nsha256: `a7e1eb29731fdece7ab3af7fb00692b856f1808a7544436e7b3eb6c08355581a`",
-    "reactions": {
-      "url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/releases/367506394/reactions",
-      "total_count": 199,
-      "+1": 93,
-      "-1": 0,
-      "laugh": 30,
-      "hooray": 29,
-      "confused": 0,
-      "heart": 21,
-      "rocket": 13,
-      "eyes": 13
-    }
+    "tarball_url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/tarball/V2.0.1.1",
+    "zipball_url": "https://api.github.com/repos/MobileGL-Dev/MobileGlues-release/zipball/V2.0.1.1",
+    "body": "**Hello everyone! We're excited to bring you MobileGlues v2.0.1.1**\n\nThis is a hotfix release with the same renderer as v2.0.1.\n\n---\n\n## Highlights\n\n### MobileGlues Plugin\n\n* **Updated:** Refreshed the contributor list and avatars shown in the Android plugin.\n\n---\n\nFile: **MobileGlues_2.0.1.1.apk**  \nmd5: `21133c894b3d39e0facabd76cef6ea73`  \nsha256: `63dce6e928b4089f3efcac972bd930efe508fa7ea9ca8ead5d6900bcbd6f76a0`  \nAPK source: [GitHub Actions build #47464302226](https://github.com/MobileGL-Dev/MobileGlues-plugin/actions/runs/47464302226)\n"
   }
 }

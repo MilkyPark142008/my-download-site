@@ -1,28 +1,28 @@
 {"run": {
-  "id": 47269182445,
+  "id": 47488652923,
   "name": "Check Codes",
-  "node_id": "WFR_kwLOIQeFGs8AAAALAXZ77Q",
-  "head_branch": "main",
-  "head_sha": "f1ecbf17918ee9f3dece3b683eaeb1a1743ef7cc",
+  "node_id": "WFR_kwLOIQeFGs8AAAALDotWew",
+  "head_branch": "fix/download-adapter-recreate",
+  "head_sha": "55bbfc2661cf0def74bb8fc824c4c12adfcec79f",
   "path": ".github/workflows/check-codes.yml",
-  "display_title": "fix: 26.4-pre-3 的 JNA 5.19.1-mojang 按原版 5.19.1 加载 natives",
-  "run_number": 523,
-  "event": "push",
+  "display_title": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065)",
+  "run_number": 527,
+  "event": "pull_request",
   "status": "completed",
   "conclusion": "success",
   "workflow_id": 351611475,
-  "check_suite_id": 127832241987,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAdw2U3Qw",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47269182445",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47269182445",
+  "check_suite_id": 128414329059,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAd5hco4w",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47488652923",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47488652923",
   "pull_requests": [
     {
-      "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher/pulls/364",
-      "id": 4452442002,
-      "number": 364,
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/2073",
+      "id": 5659666812,
+      "number": 2073,
       "head": {
-        "ref": "main",
-        "sha": "f1ecbf17918ee9f3dece3b683eaeb1a1743ef7cc",
+        "ref": "fix/download-adapter-recreate",
+        "sha": "55bbfc2661cf0def74bb8fc824c4c12adfcec79f",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -31,63 +31,17 @@
       },
       "base": {
         "ref": "main",
-        "sha": "97dc0f6c4a5f5fada8b86aa68e1e9d4b189d1b25",
-        "repo": {
-          "id": 1026321990,
-          "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher",
-          "name": "FoldCraftLauncher"
-        }
-      }
-    },
-    {
-      "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher/pulls/37",
-      "id": 4452270030,
-      "number": 37,
-      "head": {
-        "ref": "main",
         "sha": "f1ecbf17918ee9f3dece3b683eaeb1a1743ef7cc",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
-          "name": "FoldCraftLauncher"
-        }
-      },
-      "base": {
-        "ref": "main",
-        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
-        "repo": {
-          "id": 1335592322,
-          "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher",
-          "name": "FoldCraftLauncher"
-        }
-      }
-    },
-    {
-      "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher/pulls/400",
-      "id": 4451484148,
-      "number": 400,
-      "head": {
-        "ref": "main",
-        "sha": "f1ecbf17918ee9f3dece3b683eaeb1a1743ef7cc",
-        "repo": {
-          "id": 554140954,
-          "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
-          "name": "FoldCraftLauncher"
-        }
-      },
-      "base": {
-        "ref": "main",
-        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
-        "repo": {
-          "id": 835628097,
-          "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher",
           "name": "FoldCraftLauncher"
         }
       }
     }
   ],
-  "created_at": "2026-12-04T04:47:52Z",
-  "updated_at": "2026-12-04T04:49:07Z",
+  "created_at": "2026-12-05T06:23:10Z",
+  "updated_at": "2026-12-05T06:24:32Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -111,7 +65,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-12-04T04:47:52Z",
+  "run_started_at": "2026-12-05T06:23:10Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -133,19 +87,19 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47269182445/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47269182445/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/127832241987",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47269182445/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47269182445/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47269182445/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47488652923/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47488652923/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/128414329059",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47488652923/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47488652923/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47488652923/rerun",
   "previous_attempt_url": null,
   "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/351611475",
   "head_commit": {
-    "id": "f1ecbf17918ee9f3dece3b683eaeb1a1743ef7cc",
-    "tree_id": "544225bf007ff3d9dc3637c3dfa7d8375eca1ee2",
-    "message": "fix: 26.4-pre-3 的 JNA 5.19.1-mojang 按原版 5.19.1 加载 natives",
-    "timestamp": "2026-12-04T04:47:19Z",
+    "id": "55bbfc2661cf0def74bb8fc824c4c12adfcec79f",
+    "tree_id": "14b8a021acb79ae26208bef9739e8ebac2c67ddd",
+    "message": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065)\n\n- 根因：下载页缓存在 Activity 作用域 ViewModel 里的列表 adapter 在 recreate 后保留，\n  仍引用已销毁的旧 Activity，新页面恢复搜索结果时复用它，Glide 加载图标即抛\n  \"You cannot start a load for a destroyed activity\"\n\n- Activity 因配置变化销毁时释放缓存 adapter，搜索结果仍保留，按结果重建列表\n\n- 搜索回调在宿主销毁后才落地时只保存结果，不再创建 adapter 或驱动旧页面视图",
+    "timestamp": "2026-12-05T06:21:14Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"
