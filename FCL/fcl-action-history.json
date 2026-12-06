@@ -1,5 +1,37 @@
 [
   {
+    "id": 47589474163,
+    "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
+    "short_sha": "c055a6d",
+    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075) (#2076)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
+    "created_at": "2026-12-06T00:45:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589474163"
+  },
+  {
+    "id": 47589474169,
+    "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
+    "short_sha": "c055a6d",
+    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075) (#2076)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
+    "created_at": "2026-12-06T00:45:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589474169"
+  },
+  {
+    "id": 47589451702,
+    "sha": "afc71f959bc9c92d00921673d4d7f49f95e9a112",
+    "short_sha": "afc71f9",
+    "message": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065) (#2073)\n\n- 根因：下载页缓存在 Activity 作用域 ViewModel 里的列表 adapter 在 recreate 后保留，\n  仍引用已销毁的旧 Activity，新页面恢复搜索结果时复用它，Glide 加载图标即抛\n  \"You cannot start a load for a destroyed activity\"\n\n- Activity 因配置变化销毁时释放缓存 adapter，搜索结果仍保留，按结果重建列表\n\n- 搜索回调在宿主销毁后才落地时只保存结果，不再创建 adapter 或驱动旧页面视图",
+    "created_at": "2026-12-06T00:45:19Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589451702"
+  },
+  {
+    "id": 47589451699,
+    "sha": "afc71f959bc9c92d00921673d4d7f49f95e9a112",
+    "short_sha": "afc71f9",
+    "message": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065) (#2073)\n\n- 根因：下载页缓存在 Activity 作用域 ViewModel 里的列表 adapter 在 recreate 后保留，\n  仍引用已销毁的旧 Activity，新页面恢复搜索结果时复用它，Glide 加载图标即抛\n  \"You cannot start a load for a destroyed activity\"\n\n- Activity 因配置变化销毁时释放缓存 adapter，搜索结果仍保留，按结果重建列表\n\n- 搜索回调在宿主销毁后才落地时只保存结果，不再创建 adapter 或驱动旧页面视图",
+    "created_at": "2026-12-06T00:45:19Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589451699"
+  },
+  {
     "id": 47518049453,
     "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
     "short_sha": "3422cef",
@@ -366,37 +398,5 @@
     "message": "feat: 新增 UI 缩放设置——按档位覆盖 densityDpi 缩放启动器与游戏内界面 #2041 (#2050)\n\n* feat: 新增 UI 缩放设置——按档位覆盖 densityDpi 等比缩放启动器与游戏内界面 #2041\n\n* fix: 修复 UI 缩放选 75% 后设置页回显为 100% 的问题——positionOf 的钳制误伤了第一档",
     "created_at": "2026-12-01T03:30:53Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46569089837"
-  },
-  {
-    "id": 46360277758,
-    "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
-    "short_sha": "83e55ce",
-    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
-    "created_at": "2026-11-30T05:32:08Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360277758"
-  },
-  {
-    "id": 46360277769,
-    "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
-    "short_sha": "83e55ce",
-    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
-    "created_at": "2026-11-30T05:32:08Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360277769"
-  },
-  {
-    "id": 46360253193,
-    "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
-    "short_sha": "83e55ce",
-    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
-    "created_at": "2026-11-30T05:32:08Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360253193"
-  },
-  {
-    "id": 46360253235,
-    "sha": "83e55cebd3a68f7c5aff9e72b04abf6a112ebe71",
-    "short_sha": "83e55ce",
-    "message": "fix: 修复打开快捷输入等弹窗触发游戏暂停 (#2051)",
-    "created_at": "2026-11-30T05:32:08Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46360253235"
   }
 ]

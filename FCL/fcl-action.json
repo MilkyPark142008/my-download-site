@@ -1,28 +1,28 @@
 {"run": {
-  "id": 47518049453,
-  "name": "Build",
-  "node_id": "WFR_kwLOIQeFGs8AAAALEEvkrQ",
-  "head_branch": "feat/installer-process-reuse",
-  "head_sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
-  "path": ".github/workflows/build.yml",
-  "display_title": "feat: 启动层直启与安装器进程常驻复用",
-  "run_number": 1646,
-  "event": "pull_request",
+  "id": 47589474163,
+  "name": "Check Codes",
+  "node_id": "WFR_kwLOIQeFGs8AAAALFI2_cw",
+  "head_branch": "main",
+  "head_sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
+  "path": ".github/workflows/check-codes.yml",
+  "display_title": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075) (#2076)",
+  "run_number": 539,
+  "event": "push",
   "status": "completed",
   "conclusion": "success",
-  "workflow_id": 200966783,
-  "check_suite_id": 128492093814,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAd6rnBdg",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47518049453",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47518049453",
+  "workflow_id": 351611475,
+  "check_suite_id": 128679814866,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAd9eom0g",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589474163",
   "pull_requests": [
     {
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/1988",
-      "id": 5098739824,
-      "number": 1988,
+      "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher/pulls/364",
+      "id": 4452442002,
+      "number": 364,
       "head": {
-        "ref": "feat/installer-process-reuse",
-        "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
+        "ref": "main",
+        "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -31,17 +31,63 @@
       },
       "base": {
         "ref": "main",
-        "sha": "a2f4b95105ebf62ddc640d228435070c907aa683",
+        "sha": "97dc0f6c4a5f5fada8b86aa68e1e9d4b189d1b25",
+        "repo": {
+          "id": 1026321990,
+          "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher/pulls/37",
+      "id": 4452270030,
+      "number": 37,
+      "head": {
+        "ref": "main",
+        "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
           "name": "FoldCraftLauncher"
         }
+      },
+      "base": {
+        "ref": "main",
+        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
+        "repo": {
+          "id": 1335592322,
+          "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher/pulls/400",
+      "id": 4451484148,
+      "number": 400,
+      "head": {
+        "ref": "main",
+        "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
+        "repo": {
+          "id": 554140954,
+          "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      },
+      "base": {
+        "ref": "main",
+        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
+        "repo": {
+          "id": 835628097,
+          "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
       }
     }
   ],
-  "created_at": "2026-12-05T12:08:26Z",
-  "updated_at": "2026-12-05T12:13:04Z",
+  "created_at": "2026-12-06T00:45:35Z",
+  "updated_at": "2026-12-06T00:46:51Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -65,7 +111,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-12-05T12:08:26Z",
+  "run_started_at": "2026-12-06T00:45:35Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -87,26 +133,26 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47518049453/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47518049453/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/128492093814",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47518049453/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47518049453/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47518049453/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/128679814866",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/rerun",
   "previous_attempt_url": null,
-  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/200966783",
+  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/351611475",
   "head_commit": {
-    "id": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
-    "tree_id": "92d905f86e9ddbdf18153ec02aafdf3e0fc955f5",
-    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
-    "timestamp": "2026-12-05T11:51:20Z",
+    "id": "c055a6d45c1779788239893d60b0bff8a4bbb059",
+    "tree_id": "fbb5fc0edf3ab99d239dbef93885ee4e73dd2b9e",
+    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075) (#2076)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
+    "timestamp": "2026-12-06T00:45:32Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"
     },
     "committer": {
-      "name": "ShirosakiMio",
-      "email": "852468399@qq.com"
+      "name": "GitHub",
+      "email": "noreply@github.com"
     }
   },
   "repository": {
@@ -246,107 +292,8 @@
     "deployments_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/deployments"
   }
 }, "artifacts": {
-  "total_count": 5,
+  "total_count": 0,
   "artifacts": [
-    {
-      "id": 15932525358,
-      "node_id": "MDg6QXJ0aWZhY3QxNTkzMjUyNTM1OA==",
-      "name": "app-all",
-      "size_in_bytes": 327307117,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15932525358",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15932525358/zip",
-      "expired": false,
-      "digest": "sha256:346a2697d319fe17ce2aa05f992666b0a58e59b3424a8d441323540f5f4b6774",
-      "created_at": "2026-12-05T12:12:29Z",
-      "updated_at": "2026-12-05T12:12:29Z",
-      "expires_at": "2026-12-12T12:08:27Z",
-      "workflow_run": {
-        "id": 47518049453,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "feat/installer-process-reuse",
-        "head_sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10"
-      }
-    },
-    {
-      "id": 15932485323,
-      "node_id": "MDg6QXJ0aWZhY3QxNTkzMjQ4NTMyMw==",
-      "name": "app-arm64",
-      "size_in_bytes": 171057820,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15932485323",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15932485323/zip",
-      "expired": false,
-      "digest": "sha256:01943f0513d0020edddeebb130e4922aa8f89d5ce9d7a69330ba75e329d97f44",
-      "created_at": "2026-12-05T12:11:49Z",
-      "updated_at": "2026-12-05T12:11:49Z",
-      "expires_at": "2026-12-12T12:08:27Z",
-      "workflow_run": {
-        "id": 47518049453,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "feat/installer-process-reuse",
-        "head_sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10"
-      }
-    },
-    {
-      "id": 15932275766,
-      "node_id": "MDg6QXJ0aWZhY3QxNTkzMjI3NTc2Ng==",
-      "name": "app-x86",
-      "size_in_bytes": 166814030,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15932275766",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15932275766/zip",
-      "expired": false,
-      "digest": "sha256:08c0d2285e0be1b6c492530e0328fdf4b03685d618dea6fc1a219bfdd3d902e6",
-      "created_at": "2026-12-05T12:13:01Z",
-      "updated_at": "2026-12-05T12:13:01Z",
-      "expires_at": "2026-12-12T12:08:27Z",
-      "workflow_run": {
-        "id": 47518049453,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "feat/installer-process-reuse",
-        "head_sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10"
-      }
-    },
-    {
-      "id": 15932140932,
-      "node_id": "MDg6QXJ0aWZhY3QxNTkzMjE0MDkzMg==",
-      "name": "app-x86_64",
-      "size_in_bytes": 176414166,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15932140932",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15932140932/zip",
-      "expired": false,
-      "digest": "sha256:d34cddc9f878c4e00afcfba2eea9cb4deed7ed7bc99f420ba04d15ca67407c7c",
-      "created_at": "2026-12-05T12:12:29Z",
-      "updated_at": "2026-12-05T12:12:29Z",
-      "expires_at": "2026-12-12T12:08:27Z",
-      "workflow_run": {
-        "id": 47518049453,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "feat/installer-process-reuse",
-        "head_sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10"
-      }
-    },
-    {
-      "id": 15931544922,
-      "node_id": "MDg6QXJ0aWZhY3QxNTkzMTU0NDkyMg==",
-      "name": "app-arm",
-      "size_in_bytes": 163190927,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15931544922",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/15931544922/zip",
-      "expired": false,
-      "digest": "sha256:d78b085d21ae2580b0191e33f2099326724d6f00870e1631b3dc8bbc643c2a9c",
-      "created_at": "2026-12-05T12:12:11Z",
-      "updated_at": "2026-12-05T12:12:11Z",
-      "expires_at": "2026-12-12T12:08:27Z",
-      "workflow_run": {
-        "id": 47518049453,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "feat/installer-process-reuse",
-        "head_sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10"
-      }
-    }
+
   ]
 }}
