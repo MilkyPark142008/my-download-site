@@ -1,20 +1,20 @@
 {"run": {
-  "id": 47589474163,
-  "name": "Check Codes",
-  "node_id": "WFR_kwLOIQeFGs8AAAALFI2_cw",
+  "id": 47735884921,
+  "name": "Sync version map",
+  "node_id": "WFR_kwLOIQeFGs8AAAALHUfMeQ",
   "head_branch": "main",
-  "head_sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
-  "path": ".github/workflows/check-codes.yml",
-  "display_title": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075) (#2076)",
-  "run_number": 539,
+  "head_sha": "6f3e459f6ee78c43eb7e50282041923491203957",
+  "path": ".github/workflows/sync-version-map.yml",
+  "display_title": "Update version_map.json",
+  "run_number": 14,
   "event": "push",
   "status": "completed",
   "conclusion": "success",
-  "workflow_id": 351611475,
-  "check_suite_id": 128679814866,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAd9eom0g",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589474163",
+  "workflow_id": 383183163,
+  "check_suite_id": 129061907178,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAeDLBq6g",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47735884921",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47735884921",
   "pull_requests": [
     {
       "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher/pulls/364",
@@ -22,7 +22,7 @@
       "number": 364,
       "head": {
         "ref": "main",
-        "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
+        "sha": "6f3e459f6ee78c43eb7e50282041923491203957",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -45,7 +45,7 @@
       "number": 37,
       "head": {
         "ref": "main",
-        "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
+        "sha": "6f3e459f6ee78c43eb7e50282041923491203957",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -68,7 +68,7 @@
       "number": 400,
       "head": {
         "ref": "main",
-        "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
+        "sha": "6f3e459f6ee78c43eb7e50282041923491203957",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -86,8 +86,8 @@
       }
     }
   ],
-  "created_at": "2026-12-06T00:45:35Z",
-  "updated_at": "2026-12-06T00:46:51Z",
+  "created_at": "2026-12-07T02:28:54Z",
+  "updated_at": "2026-12-07T02:29:14Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -111,7 +111,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-12-06T00:45:35Z",
+  "run_started_at": "2026-12-07T02:28:54Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -133,26 +133,26 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/128679814866",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47589474163/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47735884921/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47735884921/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/129061907178",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47735884921/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47735884921/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/47735884921/rerun",
   "previous_attempt_url": null,
-  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/351611475",
+  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/383183163",
   "head_commit": {
-    "id": "c055a6d45c1779788239893d60b0bff8a4bbb059",
-    "tree_id": "fbb5fc0edf3ab99d239dbef93885ee4e73dd2b9e",
-    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075) (#2076)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
-    "timestamp": "2026-12-06T00:45:32Z",
+    "id": "6f3e459f6ee78c43eb7e50282041923491203957",
+    "tree_id": "fdf00eeaa9d948eee1c47031deaaa987c3c55374",
+    "message": "Update version_map.json",
+    "timestamp": "2026-12-07T02:28:49Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"
     },
     "committer": {
-      "name": "GitHub",
-      "email": "noreply@github.com"
+      "name": "ShirosakiMio",
+      "email": "852468399@qq.com"
     }
   },
   "repository": {
