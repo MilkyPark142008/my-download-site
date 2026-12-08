@@ -1,5 +1,45 @@
 [
   {
+    "id": 47981685652,
+    "sha": "94549e7e29f740d2602b05e0cf9acdeccb257e7e",
+    "short_sha": "94549e7",
+    "message": "VKGL: 修复了 OpenGL 重复初始化, 以及补齐缺失的环境变量",
+    "created_at": "2026-12-08T03:48:16Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47981685652"
+  },
+  {
+    "id": 47980891570,
+    "sha": "c33cff53fc827258f560db54b088b835dafa9431",
+    "short_sha": "c33cff5",
+    "message": "fix: 防止 GLFW 解绑 SDL 渲染上下文\n\n- SDL 渲染激活时跳过旧 GLFW context 切换\n- 复用 SDL 主窗口状态统一 Java 与 native 判断\n- 避免未初始化的 GLFW context 查询造成空指针调用",
+    "created_at": "2026-12-08T03:41:36Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47980891570"
+  },
+  {
+    "id": 47977001432,
+    "sha": "f6436a44153ae84d22947aa7410177c0534d7ba9",
+    "short_sha": "f6436a4",
+    "message": "fix: 修复 SDL OpenGL ES 上下文兼容性\n\n- 修正 SDL OpenGL 库名与 EGL KHR 常量\n- 按渲染器处理 ES 版本，保留 ES3 次版本请求\n- 保留原始创建优先并清理不兼容的 context flags",
+    "created_at": "2026-12-08T03:01:49Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47977001432"
+  },
+  {
+    "id": 47975706535,
+    "sha": "d3655b02a84b64e94b2074bde6b42635ae50b329",
+    "short_sha": "d3655b0",
+    "message": "是的, 我拉大了, 我忘了把库放进来",
+    "created_at": "2026-12-08T03:02:42Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47975706535"
+  },
+  {
+    "id": 47975162226,
+    "sha": "1ad376d47af6a381c9a3c646034a54e14efd460f",
+    "short_sha": "1ad376d",
+    "message": "feat: add experimental VKGL renderer",
+    "created_at": "2026-12-08T02:58:40Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47975162226"
+  },
+  {
     "id": 47642922230,
     "sha": "ea0a8a64cc2127be605c49117eeb33fbaaf9a49b",
     "short_sha": "ea0a8a6",
@@ -358,45 +398,5 @@
     "message": "chore: 在日志中输出 libpojavexec.so 的完整路径",
     "created_at": "2026-12-03T09:25:51Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47076000784"
-  },
-  {
-    "id": 46930228377,
-    "sha": "e3516e18e9492fa4aee55e7e082662b9c68367cc",
-    "short_sha": "e3516e1",
-    "message": "refactor: GLFW 对 pojavexec 的调用统一走 Functions 函数指针",
-    "created_at": "2026-12-02T16:57:42Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46930228377"
-  },
-  {
-    "id": 46863975699,
-    "sha": "cd6566c6067cad9e81747bb7b958a3e211c81818",
-    "short_sha": "cd6566c",
-    "message": "Merge branch 'main' into weblate_main",
-    "created_at": "2026-12-02T10:42:50Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46863975699"
-  },
-  {
-    "id": 46863918990,
-    "sha": "3ba63170cc37c098ff2113ed7523f2dc8c2d386f",
-    "short_sha": "3ba6317",
-    "message": "feat: 添加 “雪傀儡披风” 翻译",
-    "created_at": "2026-12-02T10:42:33Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46863918990"
-  },
-  {
-    "id": 46862840044,
-    "sha": "a2111ff275b94135425869afc475409a09b71488",
-    "short_sha": "a2111ff",
-    "message": "chore(i18n): 移除未使用的语言文本",
-    "created_at": "2026-12-02T10:35:04Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46862840044"
-  },
-  {
-    "id": 46861267401,
-    "sha": "b3b3082720cc82b839bf84a74552e4e5a68cb331",
-    "short_sha": "b3b3082",
-    "message": "Merge pull request #2344 from ZalithLauncher/refactor/account-login-error\n\nrefactor: 重构账号登录报错识别，尽可能提供更多有效信息",
-    "created_at": "2026-12-02T10:26:54Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/46861267401"
   }
 ]
