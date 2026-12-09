@@ -1,5 +1,85 @@
 [
   {
+    "id": 48234426290,
+    "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
+    "short_sha": "6356b09",
+    "message": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定\n\n- SDL-release.aar 换用 SDL3 3.5.0（fda4ece）产物，含 4 ABI 的 libSDL3 与 sdl2-compat libSDL2\n\n- org/libsdl/app 的 12 个绑定文件与 upstream 3.5.0 同步，补入子系统掩码、HIDAPI 检查、HDR、Android 16 文件对话框、返回键回调、CapturedPointer 相对鼠标、pinch 坐标等新 JNI\n\n- 保留 FCL 定制：嵌入模式 externalInitialize、消息框静态桥、SdlImeController、SdlBridge 守卫、openURL 转交 FCLBridge、手柄枚举触发入口\n\n- compileSdk 35 下跳过 Android 16 的 Display#getHighestHdrSdrRatio 校正，SdlBridge 补 nativeIsHIDAPIEnabled 前置检查",
+    "created_at": "2026-12-09T05:10:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234426290"
+  },
+  {
+    "id": 48234426511,
+    "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
+    "short_sha": "6356b09",
+    "message": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定\n\n- SDL-release.aar 换用 SDL3 3.5.0（fda4ece）产物，含 4 ABI 的 libSDL3 与 sdl2-compat libSDL2\n\n- org/libsdl/app 的 12 个绑定文件与 upstream 3.5.0 同步，补入子系统掩码、HIDAPI 检查、HDR、Android 16 文件对话框、返回键回调、CapturedPointer 相对鼠标、pinch 坐标等新 JNI\n\n- 保留 FCL 定制：嵌入模式 externalInitialize、消息框静态桥、SdlImeController、SdlBridge 守卫、openURL 转交 FCLBridge、手柄枚举触发入口\n\n- compileSdk 35 下跳过 Android 16 的 Display#getHighestHdrSdrRatio 校正，SdlBridge 补 nativeIsHIDAPIEnabled 前置检查",
+    "created_at": "2026-12-09T05:10:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234426511"
+  },
+  {
+    "id": 48234413100,
+    "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
+    "short_sha": "6356b09",
+    "message": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定\n\n- SDL-release.aar 换用 SDL3 3.5.0（fda4ece）产物，含 4 ABI 的 libSDL3 与 sdl2-compat libSDL2\n\n- org/libsdl/app 的 12 个绑定文件与 upstream 3.5.0 同步，补入子系统掩码、HIDAPI 检查、HDR、Android 16 文件对话框、返回键回调、CapturedPointer 相对鼠标、pinch 坐标等新 JNI\n\n- 保留 FCL 定制：嵌入模式 externalInitialize、消息框静态桥、SdlImeController、SdlBridge 守卫、openURL 转交 FCLBridge、手柄枚举触发入口\n\n- compileSdk 35 下跳过 Android 16 的 Display#getHighestHdrSdrRatio 校正，SdlBridge 补 nativeIsHIDAPIEnabled 前置检查",
+    "created_at": "2026-12-09T05:10:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234413100"
+  },
+  {
+    "id": 48234413114,
+    "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
+    "short_sha": "6356b09",
+    "message": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定\n\n- SDL-release.aar 换用 SDL3 3.5.0（fda4ece）产物，含 4 ABI 的 libSDL3 与 sdl2-compat libSDL2\n\n- org/libsdl/app 的 12 个绑定文件与 upstream 3.5.0 同步，补入子系统掩码、HIDAPI 检查、HDR、Android 16 文件对话框、返回键回调、CapturedPointer 相对鼠标、pinch 坐标等新 JNI\n\n- 保留 FCL 定制：嵌入模式 externalInitialize、消息框静态桥、SdlImeController、SdlBridge 守卫、openURL 转交 FCLBridge、手柄枚举触发入口\n\n- compileSdk 35 下跳过 Android 16 的 Display#getHighestHdrSdrRatio 校正，SdlBridge 补 nativeIsHIDAPIEnabled 前置检查",
+    "created_at": "2026-12-09T05:10:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234413114"
+  },
+  {
+    "id": 48233074459,
+    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
+    "short_sha": "5911b80",
+    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
+    "created_at": "2026-12-09T04:54:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233074459"
+  },
+  {
+    "id": 48233074386,
+    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
+    "short_sha": "5911b80",
+    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
+    "created_at": "2026-12-09T04:54:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233074386"
+  },
+  {
+    "id": 48233042763,
+    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
+    "short_sha": "5911b80",
+    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
+    "created_at": "2026-12-09T04:54:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233042763"
+  },
+  {
+    "id": 48233042692,
+    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
+    "short_sha": "5911b80",
+    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
+    "created_at": "2026-12-09T04:54:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233042692"
+  },
+  {
+    "id": 48231025654,
+    "sha": "48ee9a4ec4cd9008b843a353490d8fe143007a46",
+    "short_sha": "48ee9a4",
+    "message": "fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑\n\n- 修正 EGL_CONTEXT_MAJOR/MINOR_VERSION_KHR 常量（0x3098/0x30FB）\n\n- eglCreateContext/eglChooseConfig 改为原始请求优先，失败时剔除 KHR 版本属性并以 CLIENT_VERSION 重试\n\n- 归一化在 ES 语义下补回主版本，失败兜底按渲染器 LIBGL_ES 取 2/3，避免 ES3 后端降为 ES2\n\n- GLES 兼容仅对移动 ES 渲染器生效，桌面 GL/OSMesa/VirGL 保持原始请求\n\n- 补齐 SDL_EGL_GetProcAddress 解析入口的 EGL 代理注入\n\n- SDL 渲染激活时跳过 GLFW 的 pojavMakeCurrent，避免解绑 SDL 管理的 context",
+    "created_at": "2026-12-09T04:46:23Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48231025654"
+  },
+  {
+    "id": 48231010420,
+    "sha": "48ee9a4ec4cd9008b843a353490d8fe143007a46",
+    "short_sha": "48ee9a4",
+    "message": "fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑\n\n- 修正 EGL_CONTEXT_MAJOR/MINOR_VERSION_KHR 常量（0x3098/0x30FB）\n\n- eglCreateContext/eglChooseConfig 改为原始请求优先，失败时剔除 KHR 版本属性并以 CLIENT_VERSION 重试\n\n- 归一化在 ES 语义下补回主版本，失败兜底按渲染器 LIBGL_ES 取 2/3，避免 ES3 后端降为 ES2\n\n- GLES 兼容仅对移动 ES 渲染器生效，桌面 GL/OSMesa/VirGL 保持原始请求\n\n- 补齐 SDL_EGL_GetProcAddress 解析入口的 EGL 代理注入\n\n- SDL 渲染激活时跳过 GLFW 的 pojavMakeCurrent，避免解绑 SDL 管理的 context",
+    "created_at": "2026-12-09T04:46:23Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48231010420"
+  },
+  {
     "id": 47735884921,
     "sha": "6f3e459f6ee78c43eb7e50282041923491203957",
     "short_sha": "6f3e459",
@@ -318,85 +398,5 @@
     "message": "feat: 控制器仓库迁移至 WebP 瘦身镜像\n\n- 数据源改为 FCL-Controllers-Slim（GitHub raw）与 CNB 镜像\n\n- 列表与下载页图片扩展名改为 .webp\n\n- 上传时把图标与截图转为 WebP（图标长边 512、截图 2048，质量 80）",
     "created_at": "2026-12-03T12:51:26Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47109831761"
-  },
-  {
-    "id": 47093383037,
-    "sha": "88e53c296c61523960f39efdad10fbe4c0e3169d",
-    "short_sha": "88e53c2",
-    "message": "feat: 微软账户皮肤管理页披风条目添加预览图",
-    "created_at": "2026-12-03T11:00:38Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47093383037"
-  },
-  {
-    "id": 47093383013,
-    "sha": "88e53c296c61523960f39efdad10fbe4c0e3169d",
-    "short_sha": "88e53c2",
-    "message": "feat: 微软账户皮肤管理页披风条目添加预览图",
-    "created_at": "2026-12-03T11:00:38Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47093383013"
-  },
-  {
-    "id": 47042298976,
-    "sha": "6876fd73d07e93d098441095590ac9d3955928b4",
-    "short_sha": "6876fd7",
-    "message": "optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点",
-    "created_at": "2026-12-03T05:21:51Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47042298976"
-  },
-  {
-    "id": 47042298884,
-    "sha": "6876fd73d07e93d098441095590ac9d3955928b4",
-    "short_sha": "6876fd7",
-    "message": "optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点",
-    "created_at": "2026-12-03T05:21:51Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47042298884"
-  },
-  {
-    "id": 47042283929,
-    "sha": "6876fd73d07e93d098441095590ac9d3955928b4",
-    "short_sha": "6876fd7",
-    "message": "optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点",
-    "created_at": "2026-12-03T05:21:51Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47042283929"
-  },
-  {
-    "id": 47042283531,
-    "sha": "6876fd73d07e93d098441095590ac9d3955928b4",
-    "short_sha": "6876fd7",
-    "message": "optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点",
-    "created_at": "2026-12-03T05:21:51Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47042283531"
-  },
-  {
-    "id": 46802237792,
-    "sha": "0f94228eb3167dfe179c9ac8dbb094666a548f72",
-    "short_sha": "0f94228",
-    "message": "Update version_map.json",
-    "created_at": "2026-12-02T03:23:33Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46802237792"
-  },
-  {
-    "id": 46800836283,
-    "sha": "6ffc6487d12ffdd9aa06b504ad436bbb2cb5d7d2",
-    "short_sha": "6ffc648",
-    "message": "1.3.5.0",
-    "created_at": "2026-12-02T03:12:13Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46800836283"
-  },
-  {
-    "id": 46800834791,
-    "sha": "6ffc6487d12ffdd9aa06b504ad436bbb2cb5d7d2",
-    "short_sha": "6ffc648",
-    "message": "1.3.5.0",
-    "created_at": "2026-12-02T03:12:13Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46800834791"
-  },
-  {
-    "id": 46800835906,
-    "sha": "6ffc6487d12ffdd9aa06b504ad436bbb2cb5d7d2",
-    "short_sha": "6ffc648",
-    "message": "1.3.5.0",
-    "created_at": "2026-12-02T03:12:13Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/46800835906"
   }
 ]
