@@ -1,5 +1,29 @@
 [
   {
+    "id": 48666883354,
+    "sha": "f1b3942efa0ab11a5d15d85f8e20b0771fceaf08",
+    "short_sha": "f1b3942",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-10T22:52:12Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666883354"
+  },
+  {
+    "id": 48666876962,
+    "sha": "f1b3942efa0ab11a5d15d85f8e20b0771fceaf08",
+    "short_sha": "f1b3942",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-10T22:52:12Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666876962"
+  },
+  {
+    "id": 48666876851,
+    "sha": "f1b3942efa0ab11a5d15d85f8e20b0771fceaf08",
+    "short_sha": "f1b3942",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-10T22:52:12Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666876851"
+  },
+  {
     "id": 48479511134,
     "sha": "ae0b265b36bc40779508692362e307813904d12c",
     "short_sha": "ae0b265",
@@ -216,14 +240,6 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234413114"
   },
   {
-    "id": 48233074459,
-    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
-    "short_sha": "5911b80",
-    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
-    "created_at": "2026-12-09T04:54:32Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233074459"
-  },
-  {
     "id": 48233074386,
     "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
     "short_sha": "5911b80",
@@ -232,12 +248,12 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233074386"
   },
   {
-    "id": 48233042763,
+    "id": 48233074459,
     "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
     "short_sha": "5911b80",
     "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
     "created_at": "2026-12-09T04:54:32Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233042763"
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233074459"
   },
   {
     "id": 48233042692,
@@ -246,6 +262,14 @@
     "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
     "created_at": "2026-12-09T04:54:32Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233042692"
+  },
+  {
+    "id": 48233042763,
+    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
+    "short_sha": "5911b80",
+    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
+    "created_at": "2026-12-09T04:54:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233042763"
   },
   {
     "id": 48231025654,
@@ -374,29 +398,5 @@
     "message": "fix: 修复安装器常驻 JVM 复用的审查问题\n\n- 换 JRE 重试链与常驻 JVM 冲突：:jvm 阶段结束写入 JRE 状态文件，主进程\n  start 前预读，JRE 不一致时先回收常驻进程再启动；服务内静态守卫降级为兜底\n- 阶段 main 补设线程上下文类加载器，失败路径统一恢复 TCCL 并只 Detach 自身\n  attach 的线程；类加载器父级改用平台类加载器，修复 JDK9+ 平台模块不可见\n- classpath 转 URL 改走 File.toURI().toURL()，支持含空格/非 ASCII 路径，\n  空 classpath 显式拒绝\n- launch() 参数解析或运行环境装配失败时补发退出码，避免界面与安装器主进程\n  等不到结束信号\n- nominal_exit 原子幂等，code 0 也回调 onExit，删除 global ref 后置空；\n  setupExitTrap 原子交换并回收旧引用\n- fcl_loader 退出陷阱与日志管道各错误路径补全资源释放；initializeHooks 改为\n  pthread_once 只执行一次；exit hook 自旋改为 pause 停车\n- 常驻 JVM 空闲自停时 onDestroy 主动结束进程释放内存；修正 ProcessService\n  过时注释与空 session 校验",
     "created_at": "2026-11-14T11:04:48Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47517804895"
-  },
-  {
-    "id": 47517621621,
-    "sha": "a2f4b95105ebf62ddc640d228435070c907aa683",
-    "short_sha": "a2f4b95",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035 (#2049)",
-    "created_at": "2026-12-05T12:03:30Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47517621621"
-  },
-  {
-    "id": 47517621538,
-    "sha": "a2f4b95105ebf62ddc640d228435070c907aa683",
-    "short_sha": "a2f4b95",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035 (#2049)",
-    "created_at": "2026-12-05T12:03:30Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47517621538"
-  },
-  {
-    "id": 47516994767,
-    "sha": "2ae5aecba8a9c188856b42206abc4f738ead8069",
-    "short_sha": "2ae5aec",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
-    "created_at": "2026-12-05T04:58:48Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516994767"
   }
 ]
