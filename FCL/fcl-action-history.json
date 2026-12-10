@@ -1,5 +1,189 @@
 [
   {
+    "id": 48479511134,
+    "sha": "ae0b265b36bc40779508692362e307813904d12c",
+    "short_sha": "ae0b265",
+    "message": "feat: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失 (#2063)",
+    "created_at": "2026-12-10T05:25:13Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48479511134"
+  },
+  {
+    "id": 48479480465,
+    "sha": "ae0b265b36bc40779508692362e307813904d12c",
+    "short_sha": "ae0b265",
+    "message": "feat: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失 (#2063)",
+    "created_at": "2026-12-10T05:25:13Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48479480465"
+  },
+  {
+    "id": 48478957275,
+    "sha": "d91db7ac5af2eb259739b70b91a47776f1b4ebd7",
+    "short_sha": "d91db7a",
+    "message": "fix: 加固 SDL 手柄枚举与热插拔处理 (#2087)\n\n* fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空\n\n* fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
+    "created_at": "2026-12-10T05:21:45Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478957275"
+  },
+  {
+    "id": 48478957332,
+    "sha": "d91db7ac5af2eb259739b70b91a47776f1b4ebd7",
+    "short_sha": "d91db7a",
+    "message": "fix: 加固 SDL 手柄枚举与热插拔处理 (#2087)\n\n* fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空\n\n* fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
+    "created_at": "2026-12-10T05:21:45Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478957332"
+  },
+  {
+    "id": 48478484632,
+    "sha": "b932bc4cc6b28b7957ad1dfb4924e6916b8d7790",
+    "short_sha": "b932bc4",
+    "message": "fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
+    "created_at": "2026-12-10T05:16:12Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478484632"
+  },
+  {
+    "id": 48478484589,
+    "sha": "b932bc4cc6b28b7957ad1dfb4924e6916b8d7790",
+    "short_sha": "b932bc4",
+    "message": "fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
+    "created_at": "2026-12-10T05:16:12Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478484589"
+  },
+  {
+    "id": 48478475287,
+    "sha": "b932bc4cc6b28b7957ad1dfb4924e6916b8d7790",
+    "short_sha": "b932bc4",
+    "message": "fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
+    "created_at": "2026-12-10T05:16:12Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478475287"
+  },
+  {
+    "id": 48478475420,
+    "sha": "b932bc4cc6b28b7957ad1dfb4924e6916b8d7790",
+    "short_sha": "b932bc4",
+    "message": "fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
+    "created_at": "2026-12-10T05:16:12Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478475420"
+  },
+  {
+    "id": 48477249093,
+    "sha": "0c094a3529f072e1ec3cabcb230c63f7f20f30df",
+    "short_sha": "0c094a3",
+    "message": "fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑 (#2086)\n\n* fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑\n\n- 修正 EGL_CONTEXT_MAJOR/MINOR_VERSION_KHR 常量（0x3098/0x30FB）\n\n- eglCreateContext/eglChooseConfig 改为原始请求优先，失败时剔除 KHR 版本属性并以 CLIENT_VERSION 重试\n\n- 归一化在 ES 语义下补回主版本，失败兜底按渲染器 LIBGL_ES 取 2/3，避免 ES3 后端降为 ES2\n\n- GLES 兼容仅对移动 ES 渲染器生效，桌面 GL/OSMesa/VirGL 保持原始请求\n\n- 补齐 SDL_EGL_GetProcAddress 解析入口的 EGL 代理注入\n\n- SDL 渲染激活时跳过 GLFW 的 pojavMakeCurrent，避免解绑 SDL 管理的 context\n\n* fix: 修复 SDL EGL 代理的边界与解析覆盖问题\n\n- eglChooseConfig 在 num_config 为 NULL 时直接采用原始结果，避免成功调用被兼容重试改判为失败\n- dlsym 解析路径补齐 SDL_EGL_GetProcAddress 代理，与 bytehook hook、SDL_LoadFunction 路径共用 EGL 代理注入\n- MobileGlues EGL 库名比较忽略大小写\n- isMobileGluesEgl 命中后补 SDL_SetHint 空指针守卫",
+    "created_at": "2026-12-10T05:08:34Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48477249093"
+  },
+  {
+    "id": 48477127227,
+    "sha": "d47c43adf36e9680dc300d6ef2d0bad4cce21b75",
+    "short_sha": "d47c43a",
+    "message": "optimize: 优化启动加载耗时，修复壁纸背景加载后主界面延迟显示 (#2059) (#2062)\n\n* optimize: 优化启动加载耗时并加入启动分段打点\n\n- Profile 构造不再触发目录切换与版本刷新，选中目录版本改为后台加载\n\n- 主界面版本卡片跟随加载完成事件刷新，补充加载中提示与启动/安装保护\n\n- 控制器样式批量应用，避免解析布局时逐条样式落盘\n\n- 新增 StartupTimer 启动分段打点（logcat: FCLStartup）\n\n* optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点\n\n* fix: 修复插件缓存与版本刷新失败处理，移除启动分段打点\n\n- invalidate 后的扫描跳过包名缓存做全量，新安装的插件回到前台即可见\n- 包名缓存解析失败按未缓存处理，直接全量扫描\n- refreshVersions 改为 try/catch/finally：解析异常不再让刷新事件丢失，\n  尚未加载过时降级为空版本列表，否则保留原有列表\n- 刷新失败时不改写选中版本，主界面版本卡片给出加载失败提示\n- 移除 StartupTimer 及全部分段打点（启动优化已验证完成，无需保留）\n\n* fix: 修复审查发现的并发、线程与批量落盘问题",
+    "created_at": "2026-12-10T05:07:36Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48477127227"
+  },
+  {
+    "id": 48477127126,
+    "sha": "d47c43adf36e9680dc300d6ef2d0bad4cce21b75",
+    "short_sha": "d47c43a",
+    "message": "optimize: 优化启动加载耗时，修复壁纸背景加载后主界面延迟显示 (#2059) (#2062)\n\n* optimize: 优化启动加载耗时并加入启动分段打点\n\n- Profile 构造不再触发目录切换与版本刷新，选中目录版本改为后台加载\n\n- 主界面版本卡片跟随加载完成事件刷新，补充加载中提示与启动/安装保护\n\n- 控制器样式批量应用，避免解析布局时逐条样式落盘\n\n- 新增 StartupTimer 启动分段打点（logcat: FCLStartup）\n\n* optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点\n\n* fix: 修复插件缓存与版本刷新失败处理，移除启动分段打点\n\n- invalidate 后的扫描跳过包名缓存做全量，新安装的插件回到前台即可见\n- 包名缓存解析失败按未缓存处理，直接全量扫描\n- refreshVersions 改为 try/catch/finally：解析异常不再让刷新事件丢失，\n  尚未加载过时降级为空版本列表，否则保留原有列表\n- 刷新失败时不改写选中版本，主界面版本卡片给出加载失败提示\n- 移除 StartupTimer 及全部分段打点（启动优化已验证完成，无需保留）\n\n* fix: 修复审查发现的并发、线程与批量落盘问题",
+    "created_at": "2026-12-10T05:07:36Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48477127126"
+  },
+  {
+    "id": 48475825850,
+    "sha": "681c4e726ce3787d20b0ca275a8d1d45fb81d9dc",
+    "short_sha": "681c4e7",
+    "message": "fix: 修复 SDL EGL 代理的边界与解析覆盖问题\n\n- eglChooseConfig 在 num_config 为 NULL 时直接采用原始结果，避免成功调用被兼容重试改判为失败\n- dlsym 解析路径补齐 SDL_EGL_GetProcAddress 代理，与 bytehook hook、SDL_LoadFunction 路径共用 EGL 代理注入\n- MobileGlues EGL 库名比较忽略大小写\n- isMobileGluesEgl 命中后补 SDL_SetHint 空指针守卫",
+    "created_at": "2026-12-10T04:56:42Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48475825850"
+  },
+  {
+    "id": 48475817911,
+    "sha": "681c4e726ce3787d20b0ca275a8d1d45fb81d9dc",
+    "short_sha": "681c4e7",
+    "message": "fix: 修复 SDL EGL 代理的边界与解析覆盖问题\n\n- eglChooseConfig 在 num_config 为 NULL 时直接采用原始结果，避免成功调用被兼容重试改判为失败\n- dlsym 解析路径补齐 SDL_EGL_GetProcAddress 代理，与 bytehook hook、SDL_LoadFunction 路径共用 EGL 代理注入\n- MobileGlues EGL 库名比较忽略大小写\n- isMobileGluesEgl 命中后补 SDL_SetHint 空指针守卫",
+    "created_at": "2026-12-10T04:56:42Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48475817911"
+  },
+  {
+    "id": 48474253032,
+    "sha": "a07ae31b280446b43c3e5c07727026d17bc62d11",
+    "short_sha": "a07ae31",
+    "message": "fix: 修复审查发现的并发、线程与批量落盘问题",
+    "created_at": "2026-12-10T04:38:10Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48474253032"
+  },
+  {
+    "id": 48474252988,
+    "sha": "a07ae31b280446b43c3e5c07727026d17bc62d11",
+    "short_sha": "a07ae31",
+    "message": "fix: 修复审查发现的并发、线程与批量落盘问题",
+    "created_at": "2026-12-10T04:38:10Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48474252988"
+  },
+  {
+    "id": 48474248590,
+    "sha": "a07ae31b280446b43c3e5c07727026d17bc62d11",
+    "short_sha": "a07ae31",
+    "message": "fix: 修复审查发现的并发、线程与批量落盘问题",
+    "created_at": "2026-12-10T04:38:10Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48474248590"
+  },
+  {
+    "id": 48474248486,
+    "sha": "a07ae31b280446b43c3e5c07727026d17bc62d11",
+    "short_sha": "a07ae31",
+    "message": "fix: 修复审查发现的并发、线程与批量落盘问题",
+    "created_at": "2026-12-10T04:38:10Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48474248486"
+  },
+  {
+    "id": 48471655575,
+    "sha": "d6047fec1f32deee8823237dfbf411e1d0cb046b",
+    "short_sha": "d6047fe",
+    "message": "feat: 支持交换左右菜单，避免全屏时左侧菜单被摄像头遮挡",
+    "created_at": "2026-12-10T04:23:38Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48471655575"
+  },
+  {
+    "id": 48471655553,
+    "sha": "d6047fec1f32deee8823237dfbf411e1d0cb046b",
+    "short_sha": "d6047fe",
+    "message": "feat: 支持交换左右菜单，避免全屏时左侧菜单被摄像头遮挡",
+    "created_at": "2026-12-10T04:23:38Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48471655553"
+  },
+  {
+    "id": 48466416377,
+    "sha": "0560680f1aa2a7ed7bce17df2da32db63c697125",
+    "short_sha": "0560680",
+    "message": "Merge pull request #2089 from FCL-Team/weblate-foldcraftlauncher-fcl\n\nchore(l10n): update translations",
+    "created_at": "2026-12-10T03:42:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48466416377"
+  },
+  {
+    "id": 48402477474,
+    "sha": "826018a59de86dc2f3e16dda128e7b4e7baa4800",
+    "short_sha": "826018a",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.2% (562 of 1639 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-09T20:51:26Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48402477474"
+  },
+  {
+    "id": 48402471127,
+    "sha": "826018a59de86dc2f3e16dda128e7b4e7baa4800",
+    "short_sha": "826018a",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.2% (562 of 1639 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-09T20:51:26Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48402471127"
+  },
+  {
+    "id": 48402471245,
+    "sha": "826018a59de86dc2f3e16dda128e7b4e7baa4800",
+    "short_sha": "826018a",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.2% (562 of 1639 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-09T20:51:26Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48402471245"
+  },
+  {
     "id": 48234426290,
     "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
     "short_sha": "6356b09",
@@ -214,189 +398,5 @@
     "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
     "created_at": "2026-12-05T04:58:48Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516994767"
-  },
-  {
-    "id": 47516994747,
-    "sha": "2ae5aecba8a9c188856b42206abc4f738ead8069",
-    "short_sha": "2ae5aec",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
-    "created_at": "2026-12-05T04:58:48Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516994747"
-  },
-  {
-    "id": 47516991342,
-    "sha": "2ae5aecba8a9c188856b42206abc4f738ead8069",
-    "short_sha": "2ae5aec",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
-    "created_at": "2026-12-05T04:58:48Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516991342"
-  },
-  {
-    "id": 47516991344,
-    "sha": "2ae5aecba8a9c188856b42206abc4f738ead8069",
-    "short_sha": "2ae5aec",
-    "message": "feat: 摇杆支持上滑疾跑——正北推杆超过阈值触发可自定义的疾跑键 #2035",
-    "created_at": "2026-12-05T04:58:48Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516991344"
-  },
-  {
-    "id": 47516656185,
-    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
-    "short_sha": "3422cef",
-    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
-    "created_at": "2026-12-05T11:51:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516656185"
-  },
-  {
-    "id": 47516656192,
-    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
-    "short_sha": "3422cef",
-    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
-    "created_at": "2026-12-05T11:51:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516656192"
-  },
-  {
-    "id": 47516652845,
-    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
-    "short_sha": "3422cef",
-    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
-    "created_at": "2026-12-05T11:51:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516652845"
-  },
-  {
-    "id": 47516652862,
-    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
-    "short_sha": "3422cef",
-    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
-    "created_at": "2026-12-05T11:51:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47516652862"
-  },
-  {
-    "id": 47514149441,
-    "sha": "631bd8a2efb5ad4af771ae3b0b9421f836ab2194",
-    "short_sha": "631bd8a",
-    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
-    "created_at": "2026-12-05T11:22:15Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47514149441"
-  },
-  {
-    "id": 47514149437,
-    "sha": "631bd8a2efb5ad4af771ae3b0b9421f836ab2194",
-    "short_sha": "631bd8a",
-    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
-    "created_at": "2026-12-05T11:22:15Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47514149437"
-  },
-  {
-    "id": 47514131118,
-    "sha": "631bd8a2efb5ad4af771ae3b0b9421f836ab2194",
-    "short_sha": "631bd8a",
-    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
-    "created_at": "2026-12-05T11:22:15Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47514131118"
-  },
-  {
-    "id": 47514131076,
-    "sha": "631bd8a2efb5ad4af771ae3b0b9421f836ab2194",
-    "short_sha": "631bd8a",
-    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
-    "created_at": "2026-12-05T11:22:15Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47514131076"
-  },
-  {
-    "id": 47488652923,
-    "sha": "55bbfc2661cf0def74bb8fc824c4c12adfcec79f",
-    "short_sha": "55bbfc2",
-    "message": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065)\n\n- 根因：下载页缓存在 Activity 作用域 ViewModel 里的列表 adapter 在 recreate 后保留，\n  仍引用已销毁的旧 Activity，新页面恢复搜索结果时复用它，Glide 加载图标即抛\n  \"You cannot start a load for a destroyed activity\"\n\n- Activity 因配置变化销毁时释放缓存 adapter，搜索结果仍保留，按结果重建列表\n\n- 搜索回调在宿主销毁后才落地时只保存结果，不再创建 adapter 或驱动旧页面视图",
-    "created_at": "2026-12-05T06:21:14Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47488652923"
-  },
-  {
-    "id": 47488652941,
-    "sha": "55bbfc2661cf0def74bb8fc824c4c12adfcec79f",
-    "short_sha": "55bbfc2",
-    "message": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065)\n\n- 根因：下载页缓存在 Activity 作用域 ViewModel 里的列表 adapter 在 recreate 后保留，\n  仍引用已销毁的旧 Activity，新页面恢复搜索结果时复用它，Glide 加载图标即抛\n  \"You cannot start a load for a destroyed activity\"\n\n- Activity 因配置变化销毁时释放缓存 adapter，搜索结果仍保留，按结果重建列表\n\n- 搜索回调在宿主销毁后才落地时只保存结果，不再创建 adapter 或驱动旧页面视图",
-    "created_at": "2026-12-05T06:21:14Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47488652941"
-  },
-  {
-    "id": 47488516011,
-    "sha": "55bbfc2661cf0def74bb8fc824c4c12adfcec79f",
-    "short_sha": "55bbfc2",
-    "message": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065)\n\n- 根因：下载页缓存在 Activity 作用域 ViewModel 里的列表 adapter 在 recreate 后保留，\n  仍引用已销毁的旧 Activity，新页面恢复搜索结果时复用它，Glide 加载图标即抛\n  \"You cannot start a load for a destroyed activity\"\n\n- Activity 因配置变化销毁时释放缓存 adapter，搜索结果仍保留，按结果重建列表\n\n- 搜索回调在宿主销毁后才落地时只保存结果，不再创建 adapter 或驱动旧页面视图",
-    "created_at": "2026-12-05T06:21:14Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47488516011"
-  },
-  {
-    "id": 47488515996,
-    "sha": "55bbfc2661cf0def74bb8fc824c4c12adfcec79f",
-    "short_sha": "55bbfc2",
-    "message": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065)\n\n- 根因：下载页缓存在 Activity 作用域 ViewModel 里的列表 adapter 在 recreate 后保留，\n  仍引用已销毁的旧 Activity，新页面恢复搜索结果时复用它，Glide 加载图标即抛\n  \"You cannot start a load for a destroyed activity\"\n\n- Activity 因配置变化销毁时释放缓存 adapter，搜索结果仍保留，按结果重建列表\n\n- 搜索回调在宿主销毁后才落地时只保存结果，不再创建 adapter 或驱动旧页面视图",
-    "created_at": "2026-12-05T06:21:14Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47488515996"
-  },
-  {
-    "id": 47480563242,
-    "sha": "4adcee0f57a271d6ee79ac90146a848fbecbb92b",
-    "short_sha": "4adcee0",
-    "message": "fix: 修复插件缓存与版本刷新失败处理，移除启动分段打点\n\n- invalidate 后的扫描跳过包名缓存做全量，新安装的插件回到前台即可见\n- 包名缓存解析失败按未缓存处理，直接全量扫描\n- refreshVersions 改为 try/catch/finally：解析异常不再让刷新事件丢失，\n  尚未加载过时降级为空版本列表，否则保留原有列表\n- 刷新失败时不改写选中版本，主界面版本卡片给出加载失败提示\n- 移除 StartupTimer 及全部分段打点（启动优化已验证完成，无需保留）",
-    "created_at": "2026-12-05T04:47:17Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47480563242"
-  },
-  {
-    "id": 47480563305,
-    "sha": "4adcee0f57a271d6ee79ac90146a848fbecbb92b",
-    "short_sha": "4adcee0",
-    "message": "fix: 修复插件缓存与版本刷新失败处理，移除启动分段打点\n\n- invalidate 后的扫描跳过包名缓存做全量，新安装的插件回到前台即可见\n- 包名缓存解析失败按未缓存处理，直接全量扫描\n- refreshVersions 改为 try/catch/finally：解析异常不再让刷新事件丢失，\n  尚未加载过时降级为空版本列表，否则保留原有列表\n- 刷新失败时不改写选中版本，主界面版本卡片给出加载失败提示\n- 移除 StartupTimer 及全部分段打点（启动优化已验证完成，无需保留）",
-    "created_at": "2026-12-05T04:47:17Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47480563305"
-  },
-  {
-    "id": 47480559058,
-    "sha": "4adcee0f57a271d6ee79ac90146a848fbecbb92b",
-    "short_sha": "4adcee0",
-    "message": "fix: 修复插件缓存与版本刷新失败处理，移除启动分段打点\n\n- invalidate 后的扫描跳过包名缓存做全量，新安装的插件回到前台即可见\n- 包名缓存解析失败按未缓存处理，直接全量扫描\n- refreshVersions 改为 try/catch/finally：解析异常不再让刷新事件丢失，\n  尚未加载过时降级为空版本列表，否则保留原有列表\n- 刷新失败时不改写选中版本，主界面版本卡片给出加载失败提示\n- 移除 StartupTimer 及全部分段打点（启动优化已验证完成，无需保留）",
-    "created_at": "2026-12-05T04:47:17Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47480559058"
-  },
-  {
-    "id": 47480559043,
-    "sha": "4adcee0f57a271d6ee79ac90146a848fbecbb92b",
-    "short_sha": "4adcee0",
-    "message": "fix: 修复插件缓存与版本刷新失败处理，移除启动分段打点\n\n- invalidate 后的扫描跳过包名缓存做全量，新安装的插件回到前台即可见\n- 包名缓存解析失败按未缓存处理，直接全量扫描\n- refreshVersions 改为 try/catch/finally：解析异常不再让刷新事件丢失，\n  尚未加载过时降级为空版本列表，否则保留原有列表\n- 刷新失败时不改写选中版本，主界面版本卡片给出加载失败提示\n- 移除 StartupTimer 及全部分段打点（启动优化已验证完成，无需保留）",
-    "created_at": "2026-12-05T04:47:17Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47480559043"
-  },
-  {
-    "id": 47269182445,
-    "sha": "f1ecbf17918ee9f3dece3b683eaeb1a1743ef7cc",
-    "short_sha": "f1ecbf1",
-    "message": "fix: 26.4-pre-3 的 JNA 5.19.1-mojang 按原版 5.19.1 加载 natives",
-    "created_at": "2026-12-04T04:47:19Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47269182445"
-  },
-  {
-    "id": 47269182376,
-    "sha": "f1ecbf17918ee9f3dece3b683eaeb1a1743ef7cc",
-    "short_sha": "f1ecbf1",
-    "message": "fix: 26.4-pre-3 的 JNA 5.19.1-mojang 按原版 5.19.1 加载 natives",
-    "created_at": "2026-12-04T04:47:19Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47269182376"
-  },
-  {
-    "id": 47109831683,
-    "sha": "fc3cfc5e98e663e806bb38ead11f358acb74a63a",
-    "short_sha": "fc3cfc5",
-    "message": "feat: 控制器仓库迁移至 WebP 瘦身镜像\n\n- 数据源改为 FCL-Controllers-Slim（GitHub raw）与 CNB 镜像\n\n- 列表与下载页图片扩展名改为 .webp\n\n- 上传时把图标与截图转为 WebP（图标长边 512、截图 2048，质量 80）",
-    "created_at": "2026-12-03T12:51:26Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47109831683"
-  },
-  {
-    "id": 47109831761,
-    "sha": "fc3cfc5e98e663e806bb38ead11f358acb74a63a",
-    "short_sha": "fc3cfc5",
-    "message": "feat: 控制器仓库迁移至 WebP 瘦身镜像\n\n- 数据源改为 FCL-Controllers-Slim（GitHub raw）与 CNB 镜像\n\n- 列表与下载页图片扩展名改为 .webp\n\n- 上传时把图标与截图转为 WebP（图标长边 512、截图 2048，质量 80）",
-    "created_at": "2026-12-03T12:51:26Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47109831761"
   }
 ]

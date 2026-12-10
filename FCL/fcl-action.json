@@ -1,28 +1,28 @@
 {"run": {
-  "id": 48234426290,
+  "id": 48479511134,
   "name": "Build",
-  "node_id": "WFR_kwLOIQeFGs8AAAALOv7vsg",
-  "head_branch": "feat/sdl-3.5-upgrade",
-  "head_sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
+  "node_id": "WFR_kwLOIQeFGs8AAAALSZqiXg",
+  "head_branch": "feat/jre25-25.0.6",
+  "head_sha": "ae0b265b36bc40779508692362e307813904d12c",
   "path": ".github/workflows/build.yml",
-  "display_title": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定",
-  "run_number": 1655,
+  "display_title": "feat: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失 (#2063)",
+  "run_number": 1670,
   "event": "pull_request",
   "status": "completed",
   "conclusion": "success",
   "workflow_id": 200966783,
-  "check_suite_id": 130391050945,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAeW-mKwQ",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48234426290",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234426290",
+  "check_suite_id": 131054145388,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAeg2-PbA",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48479511134",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48479511134",
   "pull_requests": [
     {
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/2088",
-      "id": 5727118388,
-      "number": 2088,
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/2090",
+      "id": 5748181188,
+      "number": 2090,
       "head": {
-        "ref": "feat/sdl-3.5-upgrade",
-        "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
+        "ref": "feat/jre25-25.0.6",
+        "sha": "ae0b265b36bc40779508692362e307813904d12c",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -31,7 +31,7 @@
       },
       "base": {
         "ref": "main",
-        "sha": "6f3e459f6ee78c43eb7e50282041923491203957",
+        "sha": "d91db7ac5af2eb259739b70b91a47776f1b4ebd7",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -40,8 +40,8 @@
       }
     }
   ],
-  "created_at": "2026-12-09T05:13:59Z",
-  "updated_at": "2026-12-09T05:18:30Z",
+  "created_at": "2026-12-10T05:26:08Z",
+  "updated_at": "2026-12-10T05:30:39Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -65,7 +65,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-12-09T05:13:59Z",
+  "run_started_at": "2026-12-10T05:26:08Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -87,19 +87,19 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48234426290/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48234426290/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/130391050945",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48234426290/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48234426290/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48234426290/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48479511134/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48479511134/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/131054145388",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48479511134/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48479511134/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/48479511134/rerun",
   "previous_attempt_url": null,
   "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/200966783",
   "head_commit": {
-    "id": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
-    "tree_id": "8de7b0e1fe9ea8cb878233b472511ee2adcf09b4",
-    "message": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定\n\n- SDL-release.aar 换用 SDL3 3.5.0（fda4ece）产物，含 4 ABI 的 libSDL3 与 sdl2-compat libSDL2\n\n- org/libsdl/app 的 12 个绑定文件与 upstream 3.5.0 同步，补入子系统掩码、HIDAPI 检查、HDR、Android 16 文件对话框、返回键回调、CapturedPointer 相对鼠标、pinch 坐标等新 JNI\n\n- 保留 FCL 定制：嵌入模式 externalInitialize、消息框静态桥、SdlImeController、SdlBridge 守卫、openURL 转交 FCLBridge、手柄枚举触发入口\n\n- compileSdk 35 下跳过 Android 16 的 Display#getHighestHdrSdrRatio 校正，SdlBridge 补 nativeIsHIDAPIEnabled 前置检查",
-    "timestamp": "2026-12-09T05:10:20Z",
+    "id": "ae0b265b36bc40779508692362e307813904d12c",
+    "tree_id": "4ed42615da35c2239f8ce0df4b8a44b78844f817",
+    "message": "feat: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失 (#2063)",
+    "timestamp": "2026-12-10T05:25:13Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"
@@ -249,103 +249,103 @@
   "total_count": 5,
   "artifacts": [
     {
-      "id": 16252401820,
-      "node_id": "MDg6QXJ0aWZhY3QxNjI1MjQwMTgyMA==",
-      "name": "app-arm",
-      "size_in_bytes": 163216844,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16252401820",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16252401820/zip",
-      "expired": false,
-      "digest": "sha256:6b5dcda4aac30c82562de1bfb919242b0af843f11a2cbb3ebd5a26ad4852e09f",
-      "created_at": "2026-12-09T05:17:36Z",
-      "updated_at": "2026-12-09T05:17:36Z",
-      "expires_at": "2026-12-16T05:13:59Z",
-      "workflow_run": {
-        "id": 48234426290,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "feat/sdl-3.5-upgrade",
-        "head_sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49"
-      }
-    },
-    {
-      "id": 16252226439,
-      "node_id": "MDg6QXJ0aWZhY3QxNjI1MjIyNjQzOQ==",
-      "name": "app-x86",
-      "size_in_bytes": 166852139,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16252226439",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16252226439/zip",
-      "expired": false,
-      "digest": "sha256:afcdd9bfd84bc71084ab7ad3da8d1414d6ab378e9885baa7a09069643b2304a4",
-      "created_at": "2026-12-09T05:18:27Z",
-      "updated_at": "2026-12-09T05:18:27Z",
-      "expires_at": "2026-12-16T05:13:59Z",
-      "workflow_run": {
-        "id": 48234426290,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "feat/sdl-3.5-upgrade",
-        "head_sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49"
-      }
-    },
-    {
-      "id": 16252182491,
-      "node_id": "MDg6QXJ0aWZhY3QxNjI1MjE4MjQ5MQ==",
-      "name": "app-x86_64",
-      "size_in_bytes": 176455104,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16252182491",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16252182491/zip",
-      "expired": false,
-      "digest": "sha256:253448c0434936493b2fce9e81eeb4b33a2fd83512e8638cfd07bb52099a656c",
-      "created_at": "2026-12-09T05:18:19Z",
-      "updated_at": "2026-12-09T05:18:19Z",
-      "expires_at": "2026-12-16T05:13:59Z",
-      "workflow_run": {
-        "id": 48234426290,
-        "repository_id": 554140954,
-        "head_repository_id": 554140954,
-        "head_branch": "feat/sdl-3.5-upgrade",
-        "head_sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49"
-      }
-    },
-    {
-      "id": 16251362294,
-      "node_id": "MDg6QXJ0aWZhY3QxNjI1MTM2MjI5NA==",
+      "id": 16370031314,
+      "node_id": "MDg6QXJ0aWZhY3QxNjM3MDAzMTMxNA==",
       "name": "app-all",
-      "size_in_bytes": 327458383,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16251362294",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16251362294/zip",
+      "size_in_bytes": 327380908,
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16370031314",
+      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16370031314/zip",
       "expired": false,
-      "digest": "sha256:d66485e05b9648275a0102afe8930d07aa042ffd8146fae7034700a81a24e071",
-      "created_at": "2026-12-09T05:17:41Z",
-      "updated_at": "2026-12-09T05:17:41Z",
-      "expires_at": "2026-12-16T05:13:59Z",
+      "digest": "sha256:a9f985e3acb3fe528c253800ed1ff8621c30b8c0e2f6dec24154868be2db5a3e",
+      "created_at": "2026-12-10T05:30:36Z",
+      "updated_at": "2026-12-10T05:30:36Z",
+      "expires_at": "2026-12-17T05:26:08Z",
       "workflow_run": {
-        "id": 48234426290,
+        "id": 48479511134,
         "repository_id": 554140954,
         "head_repository_id": 554140954,
-        "head_branch": "feat/sdl-3.5-upgrade",
-        "head_sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49"
+        "head_branch": "feat/jre25-25.0.6",
+        "head_sha": "ae0b265b36bc40779508692362e307813904d12c"
       }
     },
     {
-      "id": 16250753567,
-      "node_id": "MDg6QXJ0aWZhY3QxNjI1MDc1MzU2Nw==",
+      "id": 16369930831,
+      "node_id": "MDg6QXJ0aWZhY3QxNjM2OTkzMDgzMQ==",
       "name": "app-arm64",
-      "size_in_bytes": 171101659,
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16250753567",
-      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16250753567/zip",
+      "size_in_bytes": 171072934,
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16369930831",
+      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16369930831/zip",
       "expired": false,
-      "digest": "sha256:abec7195e989b51e19eaceb84a1fdd820c5cd2c7c9ccfa57d01826bd19f174e3",
-      "created_at": "2026-12-09T05:18:24Z",
-      "updated_at": "2026-12-09T05:18:24Z",
-      "expires_at": "2026-12-16T05:13:59Z",
+      "digest": "sha256:b7812021a194780c433e35b0fc0bfc4351bb7e460be40431281002589002e169",
+      "created_at": "2026-12-10T05:29:37Z",
+      "updated_at": "2026-12-10T05:29:37Z",
+      "expires_at": "2026-12-17T05:26:08Z",
       "workflow_run": {
-        "id": 48234426290,
+        "id": 48479511134,
         "repository_id": 554140954,
         "head_repository_id": 554140954,
-        "head_branch": "feat/sdl-3.5-upgrade",
-        "head_sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49"
+        "head_branch": "feat/jre25-25.0.6",
+        "head_sha": "ae0b265b36bc40779508692362e307813904d12c"
+      }
+    },
+    {
+      "id": 16369927440,
+      "node_id": "MDg6QXJ0aWZhY3QxNjM2OTkyNzQ0MA==",
+      "name": "app-arm",
+      "size_in_bytes": 163223650,
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16369927440",
+      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16369927440/zip",
+      "expired": false,
+      "digest": "sha256:3795339fe32af62dcafcca405b0ff2f8c9c15d8b273544f8b890a3d244208404",
+      "created_at": "2026-12-10T05:29:42Z",
+      "updated_at": "2026-12-10T05:29:42Z",
+      "expires_at": "2026-12-17T05:26:08Z",
+      "workflow_run": {
+        "id": 48479511134,
+        "repository_id": 554140954,
+        "head_repository_id": 554140954,
+        "head_branch": "feat/jre25-25.0.6",
+        "head_sha": "ae0b265b36bc40779508692362e307813904d12c"
+      }
+    },
+    {
+      "id": 16369910914,
+      "node_id": "MDg6QXJ0aWZhY3QxNjM2OTkxMDkxNA==",
+      "name": "app-x86_64",
+      "size_in_bytes": 176457586,
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16369910914",
+      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16369910914/zip",
+      "expired": false,
+      "digest": "sha256:7c9392ca47fdafde1b480fdbe2ce92df0a5b8559232e52a85e8625c059068773",
+      "created_at": "2026-12-10T05:30:02Z",
+      "updated_at": "2026-12-10T05:30:02Z",
+      "expires_at": "2026-12-17T05:26:08Z",
+      "workflow_run": {
+        "id": 48479511134,
+        "repository_id": 554140954,
+        "head_repository_id": 554140954,
+        "head_branch": "feat/jre25-25.0.6",
+        "head_sha": "ae0b265b36bc40779508692362e307813904d12c"
+      }
+    },
+    {
+      "id": 16369751119,
+      "node_id": "MDg6QXJ0aWZhY3QxNjM2OTc1MTExOQ==",
+      "name": "app-x86",
+      "size_in_bytes": 166818081,
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16369751119",
+      "archive_download_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/artifacts/16369751119/zip",
+      "expired": false,
+      "digest": "sha256:984f1a299c3acf3049e473a3b42d661017065056db214d5fe7dd0867093e776e",
+      "created_at": "2026-12-10T05:29:35Z",
+      "updated_at": "2026-12-10T05:29:35Z",
+      "expires_at": "2026-12-17T05:26:08Z",
+      "workflow_run": {
+        "id": 48479511134,
+        "repository_id": 554140954,
+        "head_repository_id": 554140954,
+        "head_branch": "feat/jre25-25.0.6",
+        "head_sha": "ae0b265b36bc40779508692362e307813904d12c"
       }
     }
   ]
