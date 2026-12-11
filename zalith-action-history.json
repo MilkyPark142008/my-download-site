@@ -1,5 +1,37 @@
 [
   {
+    "id": 48793796174,
+    "sha": "e18ff0ecaf46b0dc7a3c0df6db034a068f90e248",
+    "short_sha": "e18ff0e",
+    "message": "revert compose bom",
+    "created_at": "2026-12-11T13:36:57Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48793796174"
+  },
+  {
+    "id": 48735295170,
+    "sha": "27c6fd857bb0d90e44d5e6e655362470e1651ad9",
+    "short_sha": "27c6fd8",
+    "message": "fix: 实体鼠标直控模式静止后指针坐标偏移",
+    "created_at": "2026-12-11T07:18:39Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48735295170"
+  },
+  {
+    "id": 48716309323,
+    "sha": "a9d21a810202095b05a5a0817650300d81afd7e2",
+    "short_sha": "a9d21a8",
+    "message": "Merge pull request #2416 from ZalithLauncher/feat/panvk-supp\n\nfeat: 支持 PanVK 自定义 Vulkan 驱动插件",
+    "created_at": "2026-12-11T04:51:10Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48716309323"
+  },
+  {
+    "id": 48715609022,
+    "sha": "96b1eeab4f72562ffbd53cbd3b44f624de234494",
+    "short_sha": "96b1eea",
+    "message": "Merge pull request #2400 from ZalithLauncher/fix/sdl-gles-context\n\nfix: 修复 SDL OpenGL ES 上下文兼容性",
+    "created_at": "2026-12-11T04:45:23Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48715609022"
+  },
+  {
     "id": 48355119156,
     "sha": "658543b750076adbd90045f6e3a131e77373fbe5",
     "short_sha": "658543b",
@@ -366,37 +398,5 @@
     "message": "fix: 更新 SDL 并修复 JNI 注册与设备枚举问题\n\n- SDL-release.aar 换用 amethyst-prebuilt-libraries 的 CI 产物（SDL3 fda4ece，NDK 27.0.12077973 固定工具链），SHA-256 f1a5d161\n- org.libsdl.app 合并 upstream fda4ece 与启动器定制，消除 JNI 注册表不一致导致的 loadLibrary 崩溃\n- SDLControllerManager 枚举逐设备异常隔离，补充候选/排除/注册日志，完善热插拔移除路径\n- SdlBridge 适配新 JNI：setup 即同步设备，pollInputDevicesSafely 改走 detectDevices",
     "created_at": "2026-12-04T14:09:55Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47351203626"
-  },
-  {
-    "id": 47262278382,
-    "sha": "aa42972a16fa5bc070e341056ac0566b69aff5c6",
-    "short_sha": "aa42972",
-    "message": "[Do not use!] Translated using Weblate (Indonesian)\n\nCurrently translated at 95.5% (1576 of 1649 strings)\n\nTranslation: ZalithLauncher2/Main\nTranslate-URL: https://hosted.weblate.org/projects/zalithlauncher2/main/id/",
-    "created_at": "2026-12-04T03:51:25Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47262278382"
-  },
-  {
-    "id": 47230138276,
-    "sha": "2be71e06489c0c1b0b91b8160163f6f460946c10",
-    "short_sha": "2be71e0",
-    "message": "Merge pull request #2346 from ZalithLauncher/refactor/glfw-pojav-functions\n\nrefactor: GLFW 对 pojavexec 的调用统一走 Functions 函数指针",
-    "created_at": "2026-12-03T23:44:43Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47230138276"
-  },
-  {
-    "id": 47229945924,
-    "sha": "e6e77fcae719599c8264ef6cf9c50e7587922656",
-    "short_sha": "e6e77fc",
-    "message": "Merge pull request #2355 from ZalithLauncher/fix/dialog-height\n\nfix: 部分设备上对话框的高度会超出屏幕",
-    "created_at": "2026-12-03T23:43:26Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47229945924"
-  },
-  {
-    "id": 47229835860,
-    "sha": "4148be3ead6db192e4987f730eceaa9f8934e2de",
-    "short_sha": "4148be3",
-    "message": "Merge pull request #2356 from ZalithLauncher/fix/java-exists\n\nfix: Java 环境不存在、已损坏时，尝试回落到可用环境",
-    "created_at": "2026-12-03T23:42:43Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47229835860"
   }
 ]
