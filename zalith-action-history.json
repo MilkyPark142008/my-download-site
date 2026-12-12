@@ -1,5 +1,45 @@
 [
   {
+    "id": 48970896492,
+    "sha": "a82ffd63b77cac3803132b953c574f49bc32d793",
+    "short_sha": "a82ffd6",
+    "message": "bump version to 2.9.3",
+    "created_at": "2026-12-12T11:48:32Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48970896492"
+  },
+  {
+    "id": 48970603812,
+    "sha": "a82ffd63b77cac3803132b953c574f49bc32d793",
+    "short_sha": "a82ffd6",
+    "message": "bump version to 2.9.3",
+    "created_at": "2026-12-12T11:48:32Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48970603812"
+  },
+  {
+    "id": 48970468880,
+    "sha": "b450098c0a233535a4ea463c47477fb99761f465",
+    "short_sha": "b450098",
+    "message": "Merge pull request #2424 from ZalithLauncher/refactor/content-manager\n\nrefactor: 重做内容管理器逻辑后端 & 小操作不进行全量刷新",
+    "created_at": "2026-12-12T11:47:06Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48970468880"
+  },
+  {
+    "id": 48963943763,
+    "sha": "22e8150f3727da0cf8c5cf0f45a34a76a79a936a",
+    "short_sha": "22e8150",
+    "message": "Merge branch 'main' into refactor/content-manager",
+    "created_at": "2026-12-12T10:34:55Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48963943763"
+  },
+  {
+    "id": 48963670119,
+    "sha": "ca0746a78ae74e60397badaea4a0849aef6df948",
+    "short_sha": "ca0746a",
+    "message": "Merge pull request #2421 from ZalithLauncher/fix/revert-compose-bom\n\nfix: 回退 compose bom 库版本以避免部分问题",
+    "created_at": "2026-12-12T10:32:09Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48963670119"
+  },
+  {
     "id": 48793796174,
     "sha": "e18ff0ecaf46b0dc7a3c0df6db034a068f90e248",
     "short_sha": "e18ff0e",
@@ -328,75 +368,35 @@
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47509549221"
   },
   {
-    "id": 47488334114,
-    "sha": "356ca62c875f87116a5a1a6b9d051fd4429cfeb2",
-    "short_sha": "356ca62",
-    "message": "Merge branch 'weblate_terracotta'",
-    "created_at": "2026-12-05T06:19:11Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47488334114"
+    "id": 41060394940,
+    "sha": "ad23dc41da36e3338a75d86898d1016a83e0d100",
+    "short_sha": "ad23dc4",
+    "message": "Merge pull request #2154 from ZalithLauncher/feat/neoforge-cdn\n\nchore: 调整单次网络请求的超时时长为 10s",
+    "created_at": "2026-10-30T13:05:42Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/41060394940"
   },
   {
-    "id": 47488183535,
-    "sha": "7d44f46088b6a33848ef8505e01127dd95b7f10f",
-    "short_sha": "7d44f46",
-    "message": "Merge pull request #2363 from ZalithLauncher/fix/sdl-controller-backend\n\nfix: 更新 SDL 并修复 JNI 注册与设备枚举问题",
-    "created_at": "2026-12-05T06:17:44Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47488183535"
+    "id": 41060301148,
+    "sha": "d07f3ad484fd629fd214f66b175445df2558001d",
+    "short_sha": "d07f3ad",
+    "message": "chore: 调整单次网络请求的超时时长为 10s",
+    "created_at": "2026-10-30T13:04:55Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/41060301148"
   },
   {
-    "id": 47361223532,
-    "sha": "0965b02a06281b8188ade46934ce21fff648b7c8",
-    "short_sha": "0965b02",
-    "message": "[Do not use!] Merge branch 'origin/weblate_main' into Weblate.",
-    "created_at": "2026-12-04T15:06:07Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47361223532"
+    "id": 41058440840,
+    "sha": "ce75f5e1f697a3bff4d73ce4dd1ea44599bc8024",
+    "short_sha": "ce75f5e",
+    "message": "Merge pull request #2153 from ZalithLauncher/feat/neoforge-cdn\n\nfeat: 支持使用 CurseForge CDN 访问 NeoForge 相关文件",
+    "created_at": "2026-10-30T12:50:43Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/41058440840"
   },
   {
-    "id": 47360751589,
-    "sha": "c8424bec5306c3ffbaa6da6380135e541a6e633b",
-    "short_sha": "c8424be",
-    "message": "Merge branch 'main' into weblate_terracotta",
-    "created_at": "2026-12-04T15:03:46Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47360751589"
-  },
-  {
-    "id": 47360499800,
-    "sha": "9b223d249eae605181e2518284690bd7172d88b5",
-    "short_sha": "9b223d2",
-    "message": "Merge branch 'main' into weblate_main",
-    "created_at": "2026-12-04T15:00:14Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47360499800"
-  },
-  {
-    "id": 47359774715,
-    "sha": "8a199613428f31df36acbe15b9b0474a46f38c55",
-    "short_sha": "8a19961",
-    "message": "Merge pull request #2342 from ZalithLauncher/fix/modpack-intent-filter\n\nfix: 收窄整合包导入的 intent-filter",
-    "created_at": "2026-12-04T14:59:13Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47359774715"
-  },
-  {
-    "id": 47359662057,
-    "sha": "8757e8d0efb4ad26f791ed6b4001fd4ab09346e5",
-    "short_sha": "8757e8d",
-    "message": "Merge pull request #2354 from ZalithLauncher/fix/jna-native-loading\n\nfix: 完善 JNA 原生库下载与回退",
-    "created_at": "2026-12-04T14:58:34Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47359662057"
-  },
-  {
-    "id": 47359622550,
-    "sha": "3fe41a25799f5cb3f09666a9d0eecea4e9db7ddc",
-    "short_sha": "3fe41a2",
-    "message": "Merge branch 'main' into fix/jna-native-loading\n\n# Conflicts:\n#\tZalithLauncher/src/main/java/com/movtery/zalithlauncher/game/launch/GameLauncher.kt",
-    "created_at": "2026-12-04T14:58:03Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47359622550"
-  },
-  {
-    "id": 47351203626,
-    "sha": "c6e233d82ca291d476baa808f8ebd94b2d387956",
-    "short_sha": "c6e233d",
-    "message": "fix: 更新 SDL 并修复 JNI 注册与设备枚举问题\n\n- SDL-release.aar 换用 amethyst-prebuilt-libraries 的 CI 产物（SDL3 fda4ece，NDK 27.0.12077973 固定工具链），SHA-256 f1a5d161\n- org.libsdl.app 合并 upstream fda4ece 与启动器定制，消除 JNI 注册表不一致导致的 loadLibrary 崩溃\n- SDLControllerManager 枚举逐设备异常隔离，补充候选/排除/注册日志，完善热插拔移除路径\n- SdlBridge 适配新 JNI：setup 即同步设备，pollInputDevicesSafely 改走 detectDevices",
-    "created_at": "2026-12-04T14:09:55Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47351203626"
+    "id": 41058256894,
+    "sha": "f024465271100170c321b44c38b6a511cbcf65e0",
+    "short_sha": "f024465",
+    "message": "feat: 支持使用 CurseForge CDN 访问 NeoForge 相关文件",
+    "created_at": "2026-10-30T12:49:01Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/41058256894"
   }
 ]
