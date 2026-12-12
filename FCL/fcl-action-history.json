@@ -1,5 +1,197 @@
 [
   {
+    "id": 48936504199,
+    "sha": "42285664ae6597a60e805f7cc01d8dd61e867676",
+    "short_sha": "4228566",
+    "message": "feat: 将 native 致命错误转发到游戏日志\n\n- 新增 crash log hook，把 abort、__assert2、android_set_abort_message 的消息转发到 stderr（已重定向到游戏日志）\n\n- SIGABRT 时输出信号、pid/tid 与 /proc/self/maps 中的 so/linker 映射，便于定位 native abort\n\n- 修复 logger 线程在日志管道 EOF 时空转\n\n- 初始化 sigaction 结构体，避免未初始化的 sa_mask/sa_flags 被注册\n\n- 修正 exit hook 的日志输出与函数指针转换",
+    "created_at": "2026-12-12T05:29:42Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48936504199"
+  },
+  {
+    "id": 48936496129,
+    "sha": "42285664ae6597a60e805f7cc01d8dd61e867676",
+    "short_sha": "4228566",
+    "message": "feat: 将 native 致命错误转发到游戏日志\n\n- 新增 crash log hook，把 abort、__assert2、android_set_abort_message 的消息转发到 stderr（已重定向到游戏日志）\n\n- SIGABRT 时输出信号、pid/tid 与 /proc/self/maps 中的 so/linker 映射，便于定位 native abort\n\n- 修复 logger 线程在日志管道 EOF 时空转\n\n- 初始化 sigaction 结构体，避免未初始化的 sa_mask/sa_flags 被注册\n\n- 修正 exit hook 的日志输出与函数指针转换",
+    "created_at": "2026-12-12T05:29:42Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48936496129"
+  },
+  {
+    "id": 48930638154,
+    "sha": "600e70f223a364defd016b9467ac0fbb2531b78f",
+    "short_sha": "600e70f",
+    "message": "feat: 触摸点击判定参数可配置",
+    "created_at": "2026-12-12T04:22:50Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48930638154"
+  },
+  {
+    "id": 48930638271,
+    "sha": "600e70f223a364defd016b9467ac0fbb2531b78f",
+    "short_sha": "600e70f",
+    "message": "feat: 触摸点击判定参数可配置",
+    "created_at": "2026-12-12T04:22:50Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48930638271"
+  },
+  {
+    "id": 48930623086,
+    "sha": "600e70f223a364defd016b9467ac0fbb2531b78f",
+    "short_sha": "600e70f",
+    "message": "feat: 触摸点击判定参数可配置",
+    "created_at": "2026-12-12T04:22:50Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48930623086"
+  },
+  {
+    "id": 48930623201,
+    "sha": "600e70f223a364defd016b9467ac0fbb2531b78f",
+    "short_sha": "600e70f",
+    "message": "feat: 触摸点击判定参数可配置",
+    "created_at": "2026-12-12T04:22:50Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48930623201"
+  },
+  {
+    "id": 48928493819,
+    "sha": "81da2f65a018e2223bcc57491894a1e14218d8f6",
+    "short_sha": "81da2f6",
+    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。",
+    "created_at": "2026-12-12T04:02:21Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48928493819"
+  },
+  {
+    "id": 48928493834,
+    "sha": "81da2f65a018e2223bcc57491894a1e14218d8f6",
+    "short_sha": "81da2f6",
+    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。",
+    "created_at": "2026-12-12T04:02:21Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48928493834"
+  },
+  {
+    "id": 48928478838,
+    "sha": "81da2f65a018e2223bcc57491894a1e14218d8f6",
+    "short_sha": "81da2f6",
+    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。",
+    "created_at": "2026-12-12T04:02:21Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48928478838"
+  },
+  {
+    "id": 48928478856,
+    "sha": "81da2f65a018e2223bcc57491894a1e14218d8f6",
+    "short_sha": "81da2f6",
+    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。",
+    "created_at": "2026-12-12T04:02:21Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48928478856"
+  },
+  {
+    "id": 48921699849,
+    "sha": "8b506f361d1e56dfbaec09f854d80ed5e04b3790",
+    "short_sha": "8b506f3",
+    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-12T02:51:26Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48921699849"
+  },
+  {
+    "id": 48921695757,
+    "sha": "8b506f361d1e56dfbaec09f854d80ed5e04b3790",
+    "short_sha": "8b506f3",
+    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-12T02:51:26Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48921695757"
+  },
+  {
+    "id": 48917210566,
+    "sha": "15980ea82e5f5283aa2c2a4b9215eadbff0524ef",
+    "short_sha": "15980ea",
+    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-12T02:06:57Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917210566"
+  },
+  {
+    "id": 48917206744,
+    "sha": "15980ea82e5f5283aa2c2a4b9215eadbff0524ef",
+    "short_sha": "15980ea",
+    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-12T02:06:57Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917206744"
+  },
+  {
+    "id": 48917145907,
+    "sha": "76e1a54ee8f843daa83599e9b56c0c285489528c",
+    "short_sha": "76e1a54",
+    "message": "fix: 内置 MioLibPatcher 回退 msgpack 的 Android 判定，修复 MTR 4.0.5 崩溃 (#2094)\n\n更新内置 MioLibPatcher.jar：新增 MessageBuffer 补丁，把 msgpack 的 isAndroid 判定改为 false，回退 Unsafe 实现，避免 MTR 等打包缺失 MessageBufferU 的模组在 java.runtime.name 含 Android 时初始化失败；同步更新 .sha1。",
+    "created_at": "2026-12-12T02:06:39Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917145907"
+  },
+  {
+    "id": 48917140404,
+    "sha": "76e1a54ee8f843daa83599e9b56c0c285489528c",
+    "short_sha": "76e1a54",
+    "message": "fix: 内置 MioLibPatcher 回退 msgpack 的 Android 判定，修复 MTR 4.0.5 崩溃 (#2094)\n\n更新内置 MioLibPatcher.jar：新增 MessageBuffer 补丁，把 msgpack 的 isAndroid 判定改为 false，回退 Unsafe 实现，避免 MTR 等打包缺失 MessageBufferU 的模组在 java.runtime.name 含 Android 时初始化失败；同步更新 .sha1。",
+    "created_at": "2026-12-12T02:06:39Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917140404"
+  },
+  {
+    "id": 48917014047,
+    "sha": "5b503c050b011566ab5d5f9357300365dfcd3874",
+    "short_sha": "5b503c0",
+    "message": "Update version_map.json",
+    "created_at": "2026-12-12T02:05:29Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917014047"
+  },
+  {
+    "id": 48915916179,
+    "sha": "6ebc89accf798a0abdc164a015ab9a45cca33658",
+    "short_sha": "6ebc89a",
+    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-12T01:55:03Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48915916179"
+  },
+  {
+    "id": 48915908458,
+    "sha": "6ebc89accf798a0abdc164a015ab9a45cca33658",
+    "short_sha": "6ebc89a",
+    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-12T01:55:03Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48915908458"
+  },
+  {
+    "id": 48915880342,
+    "sha": "7f2f66a073868506e8152878ccbf19ee7ff0b442",
+    "short_sha": "7f2f66a",
+    "message": "1.3.5.2",
+    "created_at": "2026-12-12T01:54:33Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48915880342"
+  },
+  {
+    "id": 48915880339,
+    "sha": "7f2f66a073868506e8152878ccbf19ee7ff0b442",
+    "short_sha": "7f2f66a",
+    "message": "1.3.5.2",
+    "created_at": "2026-12-12T01:54:33Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48915880339"
+  },
+  {
+    "id": 48915880288,
+    "sha": "7f2f66a073868506e8152878ccbf19ee7ff0b442",
+    "short_sha": "7f2f66a",
+    "message": "1.3.5.2",
+    "created_at": "2026-12-12T01:54:33Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48915880288"
+  },
+  {
+    "id": 48915316485,
+    "sha": "a8b09ba9bce2f0db3b05ccff61b5ee90839db6a3",
+    "short_sha": "a8b09ba",
+    "message": "fix: 内置 MioLibPatcher 回退 msgpack 的 Android 判定，修复 MTR 4.0.5 崩溃 (#2094)\n\n更新内置 MioLibPatcher.jar：新增 MessageBuffer 补丁，把 msgpack 的 isAndroid 判定改为 false，回退 Unsafe 实现，避免 MTR 等打包缺失 MessageBufferU 的模组在 java.runtime.name 含 Android 时初始化失败；同步更新 .sha1。",
+    "created_at": "2026-12-12T01:49:21Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48915316485"
+  },
+  {
+    "id": 48915301071,
+    "sha": "a8b09ba9bce2f0db3b05ccff61b5ee90839db6a3",
+    "short_sha": "a8b09ba",
+    "message": "fix: 内置 MioLibPatcher 回退 msgpack 的 Android 判定，修复 MTR 4.0.5 崩溃 (#2094)\n\n更新内置 MioLibPatcher.jar：新增 MessageBuffer 补丁，把 msgpack 的 isAndroid 判定改为 false，回退 Unsafe 实现，避免 MTR 等打包缺失 MessageBufferU 的模组在 java.runtime.name 含 Android 时初始化失败；同步更新 .sha1。",
+    "created_at": "2026-12-12T01:49:21Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48915301071"
+  },
+  {
     "id": 48739804430,
     "sha": "2ae54393786386fa5ed5c2573f282418aaa3c9d2",
     "short_sha": "2ae5439",
@@ -40,20 +232,20 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666883354"
   },
   {
-    "id": 48666876851,
-    "sha": "f1b3942efa0ab11a5d15d85f8e20b0771fceaf08",
-    "short_sha": "f1b3942",
-    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-10T22:52:12Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666876851"
-  },
-  {
     "id": 48666876962,
     "sha": "f1b3942efa0ab11a5d15d85f8e20b0771fceaf08",
     "short_sha": "f1b3942",
     "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
     "created_at": "2026-12-10T22:52:12Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666876962"
+  },
+  {
+    "id": 48666876851,
+    "sha": "f1b3942efa0ab11a5d15d85f8e20b0771fceaf08",
+    "short_sha": "f1b3942",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-10T22:52:12Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666876851"
   },
   {
     "id": 48479511134,
@@ -206,197 +398,5 @@
     "message": "feat: 支持交换左右菜单，避免全屏时左侧菜单被摄像头遮挡",
     "created_at": "2026-12-10T04:23:38Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48471655553"
-  },
-  {
-    "id": 48466416377,
-    "sha": "0560680f1aa2a7ed7bce17df2da32db63c697125",
-    "short_sha": "0560680",
-    "message": "Merge pull request #2089 from FCL-Team/weblate-foldcraftlauncher-fcl\n\nchore(l10n): update translations",
-    "created_at": "2026-12-10T03:42:32Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48466416377"
-  },
-  {
-    "id": 48402477474,
-    "sha": "826018a59de86dc2f3e16dda128e7b4e7baa4800",
-    "short_sha": "826018a",
-    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.2% (562 of 1639 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-09T20:51:26Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48402477474"
-  },
-  {
-    "id": 48402471127,
-    "sha": "826018a59de86dc2f3e16dda128e7b4e7baa4800",
-    "short_sha": "826018a",
-    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.2% (562 of 1639 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-09T20:51:26Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48402471127"
-  },
-  {
-    "id": 48402471245,
-    "sha": "826018a59de86dc2f3e16dda128e7b4e7baa4800",
-    "short_sha": "826018a",
-    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.2% (562 of 1639 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-09T20:51:26Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48402471245"
-  },
-  {
-    "id": 48234426290,
-    "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
-    "short_sha": "6356b09",
-    "message": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定\n\n- SDL-release.aar 换用 SDL3 3.5.0（fda4ece）产物，含 4 ABI 的 libSDL3 与 sdl2-compat libSDL2\n\n- org/libsdl/app 的 12 个绑定文件与 upstream 3.5.0 同步，补入子系统掩码、HIDAPI 检查、HDR、Android 16 文件对话框、返回键回调、CapturedPointer 相对鼠标、pinch 坐标等新 JNI\n\n- 保留 FCL 定制：嵌入模式 externalInitialize、消息框静态桥、SdlImeController、SdlBridge 守卫、openURL 转交 FCLBridge、手柄枚举触发入口\n\n- compileSdk 35 下跳过 Android 16 的 Display#getHighestHdrSdrRatio 校正，SdlBridge 补 nativeIsHIDAPIEnabled 前置检查",
-    "created_at": "2026-12-09T05:10:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234426290"
-  },
-  {
-    "id": 48234426511,
-    "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
-    "short_sha": "6356b09",
-    "message": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定\n\n- SDL-release.aar 换用 SDL3 3.5.0（fda4ece）产物，含 4 ABI 的 libSDL3 与 sdl2-compat libSDL2\n\n- org/libsdl/app 的 12 个绑定文件与 upstream 3.5.0 同步，补入子系统掩码、HIDAPI 检查、HDR、Android 16 文件对话框、返回键回调、CapturedPointer 相对鼠标、pinch 坐标等新 JNI\n\n- 保留 FCL 定制：嵌入模式 externalInitialize、消息框静态桥、SdlImeController、SdlBridge 守卫、openURL 转交 FCLBridge、手柄枚举触发入口\n\n- compileSdk 35 下跳过 Android 16 的 Display#getHighestHdrSdrRatio 校正，SdlBridge 补 nativeIsHIDAPIEnabled 前置检查",
-    "created_at": "2026-12-09T05:10:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234426511"
-  },
-  {
-    "id": 48234413100,
-    "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
-    "short_sha": "6356b09",
-    "message": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定\n\n- SDL-release.aar 换用 SDL3 3.5.0（fda4ece）产物，含 4 ABI 的 libSDL3 与 sdl2-compat libSDL2\n\n- org/libsdl/app 的 12 个绑定文件与 upstream 3.5.0 同步，补入子系统掩码、HIDAPI 检查、HDR、Android 16 文件对话框、返回键回调、CapturedPointer 相对鼠标、pinch 坐标等新 JNI\n\n- 保留 FCL 定制：嵌入模式 externalInitialize、消息框静态桥、SdlImeController、SdlBridge 守卫、openURL 转交 FCLBridge、手柄枚举触发入口\n\n- compileSdk 35 下跳过 Android 16 的 Display#getHighestHdrSdrRatio 校正，SdlBridge 补 nativeIsHIDAPIEnabled 前置检查",
-    "created_at": "2026-12-09T05:10:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234413100"
-  },
-  {
-    "id": 48234413114,
-    "sha": "6356b09f2a6adbdbd188d64c23a01fa422313d49",
-    "short_sha": "6356b09",
-    "message": "feat: 升级 SDL3 到 3.5.0 并同步 Java 绑定\n\n- SDL-release.aar 换用 SDL3 3.5.0（fda4ece）产物，含 4 ABI 的 libSDL3 与 sdl2-compat libSDL2\n\n- org/libsdl/app 的 12 个绑定文件与 upstream 3.5.0 同步，补入子系统掩码、HIDAPI 检查、HDR、Android 16 文件对话框、返回键回调、CapturedPointer 相对鼠标、pinch 坐标等新 JNI\n\n- 保留 FCL 定制：嵌入模式 externalInitialize、消息框静态桥、SdlImeController、SdlBridge 守卫、openURL 转交 FCLBridge、手柄枚举触发入口\n\n- compileSdk 35 下跳过 Android 16 的 Display#getHighestHdrSdrRatio 校正，SdlBridge 补 nativeIsHIDAPIEnabled 前置检查",
-    "created_at": "2026-12-09T05:10:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48234413114"
-  },
-  {
-    "id": 48233074386,
-    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
-    "short_sha": "5911b80",
-    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
-    "created_at": "2026-12-09T04:54:32Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233074386"
-  },
-  {
-    "id": 48233074459,
-    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
-    "short_sha": "5911b80",
-    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
-    "created_at": "2026-12-09T04:54:32Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233074459"
-  },
-  {
-    "id": 48233042692,
-    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
-    "short_sha": "5911b80",
-    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
-    "created_at": "2026-12-09T04:54:32Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233042692"
-  },
-  {
-    "id": 48233042763,
-    "sha": "5911b80a2cbf64d1e9f2e21c14ba4fdb98aa62be",
-    "short_sha": "5911b80",
-    "message": "fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空",
-    "created_at": "2026-12-09T04:54:32Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48233042763"
-  },
-  {
-    "id": 48231025654,
-    "sha": "48ee9a4ec4cd9008b843a353490d8fe143007a46",
-    "short_sha": "48ee9a4",
-    "message": "fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑\n\n- 修正 EGL_CONTEXT_MAJOR/MINOR_VERSION_KHR 常量（0x3098/0x30FB）\n\n- eglCreateContext/eglChooseConfig 改为原始请求优先，失败时剔除 KHR 版本属性并以 CLIENT_VERSION 重试\n\n- 归一化在 ES 语义下补回主版本，失败兜底按渲染器 LIBGL_ES 取 2/3，避免 ES3 后端降为 ES2\n\n- GLES 兼容仅对移动 ES 渲染器生效，桌面 GL/OSMesa/VirGL 保持原始请求\n\n- 补齐 SDL_EGL_GetProcAddress 解析入口的 EGL 代理注入\n\n- SDL 渲染激活时跳过 GLFW 的 pojavMakeCurrent，避免解绑 SDL 管理的 context",
-    "created_at": "2026-12-09T04:46:23Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48231025654"
-  },
-  {
-    "id": 48231010420,
-    "sha": "48ee9a4ec4cd9008b843a353490d8fe143007a46",
-    "short_sha": "48ee9a4",
-    "message": "fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑\n\n- 修正 EGL_CONTEXT_MAJOR/MINOR_VERSION_KHR 常量（0x3098/0x30FB）\n\n- eglCreateContext/eglChooseConfig 改为原始请求优先，失败时剔除 KHR 版本属性并以 CLIENT_VERSION 重试\n\n- 归一化在 ES 语义下补回主版本，失败兜底按渲染器 LIBGL_ES 取 2/3，避免 ES3 后端降为 ES2\n\n- GLES 兼容仅对移动 ES 渲染器生效，桌面 GL/OSMesa/VirGL 保持原始请求\n\n- 补齐 SDL_EGL_GetProcAddress 解析入口的 EGL 代理注入\n\n- SDL 渲染激活时跳过 GLFW 的 pojavMakeCurrent，避免解绑 SDL 管理的 context",
-    "created_at": "2026-12-09T04:46:23Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48231010420"
-  },
-  {
-    "id": 47735884921,
-    "sha": "6f3e459f6ee78c43eb7e50282041923491203957",
-    "short_sha": "6f3e459",
-    "message": "Update version_map.json",
-    "created_at": "2026-12-07T02:28:49Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47735884921"
-  },
-  {
-    "id": 47734473562,
-    "sha": "a6bd27c7583dee7162d81dc20e97589ffe1b0945",
-    "short_sha": "a6bd27c",
-    "message": "1.3.5.1",
-    "created_at": "2026-12-07T02:15:54Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47734473562"
-  },
-  {
-    "id": 47734473537,
-    "sha": "a6bd27c7583dee7162d81dc20e97589ffe1b0945",
-    "short_sha": "a6bd27c",
-    "message": "1.3.5.1",
-    "created_at": "2026-12-07T02:15:54Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47734473537"
-  },
-  {
-    "id": 47734473608,
-    "sha": "a6bd27c7583dee7162d81dc20e97589ffe1b0945",
-    "short_sha": "a6bd27c",
-    "message": "1.3.5.1",
-    "created_at": "2026-12-07T02:15:54Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47734473608"
-  },
-  {
-    "id": 47589474163,
-    "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
-    "short_sha": "c055a6d",
-    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075) (#2076)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
-    "created_at": "2026-12-06T00:45:32Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589474163"
-  },
-  {
-    "id": 47589474169,
-    "sha": "c055a6d45c1779788239893d60b0bff8a4bbb059",
-    "short_sha": "c055a6d",
-    "message": "fix: 修复加载超大模组版本列表时写缓存 OOM 导致启动器崩溃 (#2075) (#2076)\n\nRemoteModCache 写缓存时先把整个结果序列化成字符串，之后才检查单条上限，\n超大条目在被丢弃前已付出两份完整字符串的内存代价；OutOfMemoryError 作为\nError 绕过任务失败通道，直接导致启动器崩溃。改为流式写入限长 Writer，\n超过上限即中止序列化。",
-    "created_at": "2026-12-06T00:45:32Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589474169"
-  },
-  {
-    "id": 47589451702,
-    "sha": "afc71f959bc9c92d00921673d4d7f49f95e9a112",
-    "short_sha": "afc71f9",
-    "message": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065) (#2073)\n\n- 根因：下载页缓存在 Activity 作用域 ViewModel 里的列表 adapter 在 recreate 后保留，\n  仍引用已销毁的旧 Activity，新页面恢复搜索结果时复用它，Glide 加载图标即抛\n  \"You cannot start a load for a destroyed activity\"\n\n- Activity 因配置变化销毁时释放缓存 adapter，搜索结果仍保留，按结果重建列表\n\n- 搜索回调在宿主销毁后才落地时只保存结果，不再创建 adapter 或驱动旧页面视图",
-    "created_at": "2026-12-06T00:45:19Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589451702"
-  },
-  {
-    "id": 47589451699,
-    "sha": "afc71f959bc9c92d00921673d4d7f49f95e9a112",
-    "short_sha": "afc71f9",
-    "message": "fix: 修复切换缩放或语言后打开下载页模组页签崩溃 (#2065) (#2073)\n\n- 根因：下载页缓存在 Activity 作用域 ViewModel 里的列表 adapter 在 recreate 后保留，\n  仍引用已销毁的旧 Activity，新页面恢复搜索结果时复用它，Glide 加载图标即抛\n  \"You cannot start a load for a destroyed activity\"\n\n- Activity 因配置变化销毁时释放缓存 adapter，搜索结果仍保留，按结果重建列表\n\n- 搜索回调在宿主销毁后才落地时只保存结果，不再创建 adapter 或驱动旧页面视图",
-    "created_at": "2026-12-06T00:45:19Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47589451699"
-  },
-  {
-    "id": 47518049453,
-    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
-    "short_sha": "3422cef",
-    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
-    "created_at": "2026-12-05T11:51:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47518049453"
-  },
-  {
-    "id": 47518049507,
-    "sha": "3422cefe0e043dd246afe1d5c700591ad78a3c10",
-    "short_sha": "3422cef",
-    "message": "fix: 安装会话串行化，避免并发阶段共用常驻 JVM\n\n:jvm 进程与常驻 JVM 在应用内共享，两个安装任务并发时会在同一 JVM 上并发\n跑阶段（exit trap、stdio 管道均为进程级单例），后者还会因换 JRE 预判回收\n对方的进程。runSuspending 外层加互斥，并发会话排队等待。",
-    "created_at": "2026-12-05T11:51:20Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/47518049507"
   }
 ]
