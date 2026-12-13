@@ -1,5 +1,53 @@
 [
   {
+    "id": 49099285366,
+    "sha": "bbfc602ba485e195bc4860975d27196fab3c392c",
+    "short_sha": "bbfc602",
+    "message": "fix: 切换版本筛选条件后自动滚回列表顶部，修复勾选快照时不显示顶部版本",
+    "created_at": "2026-12-13T10:33:59Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49099285366"
+  },
+  {
+    "id": 49099285369,
+    "sha": "bbfc602ba485e195bc4860975d27196fab3c392c",
+    "short_sha": "bbfc602",
+    "message": "fix: 切换版本筛选条件后自动滚回列表顶部，修复勾选快照时不显示顶部版本",
+    "created_at": "2026-12-13T10:33:59Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49099285369"
+  },
+  {
+    "id": 49099224666,
+    "sha": "3e34ee0855c24523713ce960034d750ff1e8439b",
+    "short_sha": "3e34ee0",
+    "message": "fix: 非官方包名时直接忽略更新检查",
+    "created_at": "2026-12-13T10:30:10Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49099224666"
+  },
+  {
+    "id": 49099224626,
+    "sha": "3e34ee0855c24523713ce960034d750ff1e8439b",
+    "short_sha": "3e34ee0",
+    "message": "fix: 非官方包名时直接忽略更新检查",
+    "created_at": "2026-12-13T10:30:10Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49099224626"
+  },
+  {
+    "id": 49065315026,
+    "sha": "715e66e3a3b799dbcccb07732db133ab7780aebc",
+    "short_sha": "715e66e",
+    "message": "fix: 更新内置 MioLibPatcher，修复 oshi 7.x 初始化失败 (#2102)\n\n游戏侧 classloader（Fabric Knot）不暴露 agent jar 里的类，LinuxLibcFunctions 的 clinit 注入仍引用补丁 jar 内的 OshiLibcFunctionsStub，执行时抛 NoClassDefFoundError，oshi 初始化失败并连带 AsyncParticles 触发崩溃。同步 MioLibPatcher 41e1512：桩方法改为 transform 时注入目标类自身，删除 OshiLibcFunctionsStub；同时更新内置 jar 与 sha1。",
+    "created_at": "2026-12-13T04:10:58Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49065315026"
+  },
+  {
+    "id": 49065302293,
+    "sha": "715e66e3a3b799dbcccb07732db133ab7780aebc",
+    "short_sha": "715e66e",
+    "message": "fix: 更新内置 MioLibPatcher，修复 oshi 7.x 初始化失败 (#2102)\n\n游戏侧 classloader（Fabric Knot）不暴露 agent jar 里的类，LinuxLibcFunctions 的 clinit 注入仍引用补丁 jar 内的 OshiLibcFunctionsStub，执行时抛 NoClassDefFoundError，oshi 初始化失败并连带 AsyncParticles 触发崩溃。同步 MioLibPatcher 41e1512：桩方法改为 transform 时注入目标类自身，删除 OshiLibcFunctionsStub；同时更新内置 jar 与 sha1。",
+    "created_at": "2026-12-13T04:10:58Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49065302293"
+  },
+  {
     "id": 48936504199,
     "sha": "42285664ae6597a60e805f7cc01d8dd61e867676",
     "short_sha": "4228566",
@@ -350,53 +398,5 @@
     "message": "fix: 修复 SDL EGL 代理的边界与解析覆盖问题\n\n- eglChooseConfig 在 num_config 为 NULL 时直接采用原始结果，避免成功调用被兼容重试改判为失败\n- dlsym 解析路径补齐 SDL_EGL_GetProcAddress 代理，与 bytehook hook、SDL_LoadFunction 路径共用 EGL 代理注入\n- MobileGlues EGL 库名比较忽略大小写\n- isMobileGluesEgl 命中后补 SDL_SetHint 空指针守卫",
     "created_at": "2026-12-10T04:56:42Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48475817911"
-  },
-  {
-    "id": 48474253032,
-    "sha": "a07ae31b280446b43c3e5c07727026d17bc62d11",
-    "short_sha": "a07ae31",
-    "message": "fix: 修复审查发现的并发、线程与批量落盘问题",
-    "created_at": "2026-12-10T04:38:10Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48474253032"
-  },
-  {
-    "id": 48474252988,
-    "sha": "a07ae31b280446b43c3e5c07727026d17bc62d11",
-    "short_sha": "a07ae31",
-    "message": "fix: 修复审查发现的并发、线程与批量落盘问题",
-    "created_at": "2026-12-10T04:38:10Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48474252988"
-  },
-  {
-    "id": 48474248590,
-    "sha": "a07ae31b280446b43c3e5c07727026d17bc62d11",
-    "short_sha": "a07ae31",
-    "message": "fix: 修复审查发现的并发、线程与批量落盘问题",
-    "created_at": "2026-12-10T04:38:10Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48474248590"
-  },
-  {
-    "id": 48474248486,
-    "sha": "a07ae31b280446b43c3e5c07727026d17bc62d11",
-    "short_sha": "a07ae31",
-    "message": "fix: 修复审查发现的并发、线程与批量落盘问题",
-    "created_at": "2026-12-10T04:38:10Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48474248486"
-  },
-  {
-    "id": 48471655575,
-    "sha": "d6047fec1f32deee8823237dfbf411e1d0cb046b",
-    "short_sha": "d6047fe",
-    "message": "feat: 支持交换左右菜单，避免全屏时左侧菜单被摄像头遮挡",
-    "created_at": "2026-12-10T04:23:38Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48471655575"
-  },
-  {
-    "id": 48471655553,
-    "sha": "d6047fec1f32deee8823237dfbf411e1d0cb046b",
-    "short_sha": "d6047fe",
-    "message": "feat: 支持交换左右菜单，避免全屏时左侧菜单被摄像头遮挡",
-    "created_at": "2026-12-10T04:23:38Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48471655553"
   }
 ]
