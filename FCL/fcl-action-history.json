@@ -1,5 +1,37 @@
 [
   {
+    "id": 49279601642,
+    "sha": "62c3f9bc284169c27ec378630b30566ca3d805af",
+    "short_sha": "62c3f9b",
+    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖",
+    "created_at": "2026-12-14T11:50:22Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49279601642"
+  },
+  {
+    "id": 49279601779,
+    "sha": "62c3f9bc284169c27ec378630b30566ca3d805af",
+    "short_sha": "62c3f9b",
+    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖",
+    "created_at": "2026-12-14T11:50:22Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49279601779"
+  },
+  {
+    "id": 49279576316,
+    "sha": "62c3f9bc284169c27ec378630b30566ca3d805af",
+    "short_sha": "62c3f9b",
+    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖",
+    "created_at": "2026-12-14T11:50:22Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49279576316"
+  },
+  {
+    "id": 49279576317,
+    "sha": "62c3f9bc284169c27ec378630b30566ca3d805af",
+    "short_sha": "62c3f9b",
+    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖",
+    "created_at": "2026-12-14T11:50:22Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49279576317"
+  },
+  {
     "id": 49099285366,
     "sha": "bbfc602ba485e195bc4860975d27196fab3c392c",
     "short_sha": "bbfc602",
@@ -366,37 +398,5 @@
     "message": "fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑 (#2086)\n\n* fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑\n\n- 修正 EGL_CONTEXT_MAJOR/MINOR_VERSION_KHR 常量（0x3098/0x30FB）\n\n- eglCreateContext/eglChooseConfig 改为原始请求优先，失败时剔除 KHR 版本属性并以 CLIENT_VERSION 重试\n\n- 归一化在 ES 语义下补回主版本，失败兜底按渲染器 LIBGL_ES 取 2/3，避免 ES3 后端降为 ES2\n\n- GLES 兼容仅对移动 ES 渲染器生效，桌面 GL/OSMesa/VirGL 保持原始请求\n\n- 补齐 SDL_EGL_GetProcAddress 解析入口的 EGL 代理注入\n\n- SDL 渲染激活时跳过 GLFW 的 pojavMakeCurrent，避免解绑 SDL 管理的 context\n\n* fix: 修复 SDL EGL 代理的边界与解析覆盖问题\n\n- eglChooseConfig 在 num_config 为 NULL 时直接采用原始结果，避免成功调用被兼容重试改判为失败\n- dlsym 解析路径补齐 SDL_EGL_GetProcAddress 代理，与 bytehook hook、SDL_LoadFunction 路径共用 EGL 代理注入\n- MobileGlues EGL 库名比较忽略大小写\n- isMobileGluesEgl 命中后补 SDL_SetHint 空指针守卫",
     "created_at": "2026-12-10T05:08:34Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48477249093"
-  },
-  {
-    "id": 48477127227,
-    "sha": "d47c43adf36e9680dc300d6ef2d0bad4cce21b75",
-    "short_sha": "d47c43a",
-    "message": "optimize: 优化启动加载耗时，修复壁纸背景加载后主界面延迟显示 (#2059) (#2062)\n\n* optimize: 优化启动加载耗时并加入启动分段打点\n\n- Profile 构造不再触发目录切换与版本刷新，选中目录版本改为后台加载\n\n- 主界面版本卡片跟随加载完成事件刷新，补充加载中提示与启动/安装保护\n\n- 控制器样式批量应用，避免解析布局时逐条样式落盘\n\n- 新增 StartupTimer 启动分段打点（logcat: FCLStartup）\n\n* optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点\n\n* fix: 修复插件缓存与版本刷新失败处理，移除启动分段打点\n\n- invalidate 后的扫描跳过包名缓存做全量，新安装的插件回到前台即可见\n- 包名缓存解析失败按未缓存处理，直接全量扫描\n- refreshVersions 改为 try/catch/finally：解析异常不再让刷新事件丢失，\n  尚未加载过时降级为空版本列表，否则保留原有列表\n- 刷新失败时不改写选中版本，主界面版本卡片给出加载失败提示\n- 移除 StartupTimer 及全部分段打点（启动优化已验证完成，无需保留）\n\n* fix: 修复审查发现的并发、线程与批量落盘问题",
-    "created_at": "2026-12-10T05:07:36Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48477127227"
-  },
-  {
-    "id": 48477127126,
-    "sha": "d47c43adf36e9680dc300d6ef2d0bad4cce21b75",
-    "short_sha": "d47c43a",
-    "message": "optimize: 优化启动加载耗时，修复壁纸背景加载后主界面延迟显示 (#2059) (#2062)\n\n* optimize: 优化启动加载耗时并加入启动分段打点\n\n- Profile 构造不再触发目录切换与版本刷新，选中目录版本改为后台加载\n\n- 主界面版本卡片跟随加载完成事件刷新，补充加载中提示与启动/安装保护\n\n- 控制器样式批量应用，避免解析布局时逐条样式落盘\n\n- 新增 StartupTimer 启动分段打点（logcat: FCLStartup）\n\n* optimize: 插件扫描缓存化并优化启动细节\n\n- 插件扫描结果按包名缓存，启动只查询已记录的插件包，后台延迟全量校验增删\n\n- 插件图标改为按需加载，启动不再解析各插件 APK 的图标资源（首个图标加载约 193ms）\n\n- 背景图按屏幕分辨率降采样解码\n\n- isLatest 改单次读取 assets 版本声明\n\n- 补充 Activity 生命周期、主界面布局与首帧打点\n\n* fix: 修复插件缓存与版本刷新失败处理，移除启动分段打点\n\n- invalidate 后的扫描跳过包名缓存做全量，新安装的插件回到前台即可见\n- 包名缓存解析失败按未缓存处理，直接全量扫描\n- refreshVersions 改为 try/catch/finally：解析异常不再让刷新事件丢失，\n  尚未加载过时降级为空版本列表，否则保留原有列表\n- 刷新失败时不改写选中版本，主界面版本卡片给出加载失败提示\n- 移除 StartupTimer 及全部分段打点（启动优化已验证完成，无需保留）\n\n* fix: 修复审查发现的并发、线程与批量落盘问题",
-    "created_at": "2026-12-10T05:07:36Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48477127126"
-  },
-  {
-    "id": 48475825850,
-    "sha": "681c4e726ce3787d20b0ca275a8d1d45fb81d9dc",
-    "short_sha": "681c4e7",
-    "message": "fix: 修复 SDL EGL 代理的边界与解析覆盖问题\n\n- eglChooseConfig 在 num_config 为 NULL 时直接采用原始结果，避免成功调用被兼容重试改判为失败\n- dlsym 解析路径补齐 SDL_EGL_GetProcAddress 代理，与 bytehook hook、SDL_LoadFunction 路径共用 EGL 代理注入\n- MobileGlues EGL 库名比较忽略大小写\n- isMobileGluesEgl 命中后补 SDL_SetHint 空指针守卫",
-    "created_at": "2026-12-10T04:56:42Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48475825850"
-  },
-  {
-    "id": 48475817911,
-    "sha": "681c4e726ce3787d20b0ca275a8d1d45fb81d9dc",
-    "short_sha": "681c4e7",
-    "message": "fix: 修复 SDL EGL 代理的边界与解析覆盖问题\n\n- eglChooseConfig 在 num_config 为 NULL 时直接采用原始结果，避免成功调用被兼容重试改判为失败\n- dlsym 解析路径补齐 SDL_EGL_GetProcAddress 代理，与 bytehook hook、SDL_LoadFunction 路径共用 EGL 代理注入\n- MobileGlues EGL 库名比较忽略大小写\n- isMobileGluesEgl 命中后补 SDL_SetHint 空指针守卫",
-    "created_at": "2026-12-10T04:56:42Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48475817911"
   }
 ]
