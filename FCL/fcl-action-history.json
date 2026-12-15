@@ -1,5 +1,53 @@
 [
   {
+    "id": 49442112273,
+    "sha": "9ec459d31140b5edb0b32124f6beacaa23fc26f1",
+    "short_sha": "9ec459d",
+    "message": "feat: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失 (#2063) (#2090)",
+    "created_at": "2026-12-15T01:53:25Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49442112273"
+  },
+  {
+    "id": 49441397787,
+    "sha": "edb7f961eab1ce55c6a6064c8e33ffe8d1ceaae7",
+    "short_sha": "edb7f96",
+    "message": "fix: 更新内置 MioLibPatcher，修复 oshi 7.x 初始化失败 (#2102) (#2103)\n\n游戏侧 classloader（Fabric Knot）不暴露 agent jar 里的类，LinuxLibcFunctions 的 clinit 注入仍引用补丁 jar 内的 OshiLibcFunctionsStub，执行时抛 NoClassDefFoundError，oshi 初始化失败并连带 AsyncParticles 触发崩溃。同步 MioLibPatcher 41e1512：桩方法改为 transform 时注入目标类自身，删除 OshiLibcFunctionsStub；同时更新内置 jar 与 sha1。",
+    "created_at": "2026-12-15T01:48:23Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49441397787"
+  },
+  {
+    "id": 49441371760,
+    "sha": "bdc1d25cd1a515ab3b53e0934eda18e69379611e",
+    "short_sha": "bdc1d25",
+    "message": "fix: 更新内置 MioLibPatcher，修复 oshi 7.x 初始化失败 (#2102)\n\n游戏侧 classloader（Fabric Knot）不暴露 agent jar 里的类，LinuxLibcFunctions 的 clinit 注入仍引用补丁 jar 内的 OshiLibcFunctionsStub，执行时抛 NoClassDefFoundError，oshi 初始化失败并连带 AsyncParticles 触发崩溃。同步 MioLibPatcher 41e1512：桩方法改为 transform 时注入目标类自身，删除 OshiLibcFunctionsStub；同时更新内置 jar 与 sha1。",
+    "created_at": "2026-12-15T01:47:27Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49441371760"
+  },
+  {
+    "id": 49441365139,
+    "sha": "bdc1d25cd1a515ab3b53e0934eda18e69379611e",
+    "short_sha": "bdc1d25",
+    "message": "fix: 更新内置 MioLibPatcher，修复 oshi 7.x 初始化失败 (#2102)\n\n游戏侧 classloader（Fabric Knot）不暴露 agent jar 里的类，LinuxLibcFunctions 的 clinit 注入仍引用补丁 jar 内的 OshiLibcFunctionsStub，执行时抛 NoClassDefFoundError，oshi 初始化失败并连带 AsyncParticles 触发崩溃。同步 MioLibPatcher 41e1512：桩方法改为 transform 时注入目标类自身，删除 OshiLibcFunctionsStub；同时更新内置 jar 与 sha1。",
+    "created_at": "2026-12-15T01:47:27Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49441365139"
+  },
+  {
+    "id": 49440963410,
+    "sha": "930a8eef4f6ed5eca8e2b0058f3e02e8f7718754",
+    "short_sha": "930a8ee",
+    "message": "Merge pull request #2095 from FCL-Team/fix/miolibpatcher-messagebuffer\n\nfix: 内置 MioLibPatcher 回退 msgpack 的 Android 判定，修复 MTR 4.0.5 崩溃 (#2094)",
+    "created_at": "2026-12-15T01:45:17Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49440963410"
+  },
+  {
+    "id": 49440891299,
+    "sha": "5d555f25bc67bb945ad5972c70dce7faef7e998b",
+    "short_sha": "5d555f2",
+    "message": "Merge pull request #2092 from FCL-Team/weblate-foldcraftlauncher-fcl\n\nchore(l10n): update translations",
+    "created_at": "2026-12-15T01:44:49Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49440891299"
+  },
+  {
     "id": 49279601642,
     "sha": "62c3f9bc284169c27ec378630b30566ca3d805af",
     "short_sha": "62c3f9b",
@@ -350,53 +398,5 @@
     "message": "fix: 加固 SDL 手柄枚举与热插拔处理 (#2087)\n\n* fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空\n\n* fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
     "created_at": "2026-12-10T05:21:45Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478957275"
-  },
-  {
-    "id": 48478957332,
-    "sha": "d91db7ac5af2eb259739b70b91a47776f1b4ebd7",
-    "short_sha": "d91db7a",
-    "message": "fix: 加固 SDL 手柄枚举与热插拔处理 (#2087)\n\n* fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空\n\n* fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
-    "created_at": "2026-12-10T05:21:45Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478957332"
-  },
-  {
-    "id": 48478484632,
-    "sha": "b932bc4cc6b28b7957ad1dfb4924e6916b8d7790",
-    "short_sha": "b932bc4",
-    "message": "fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
-    "created_at": "2026-12-10T05:16:12Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478484632"
-  },
-  {
-    "id": 48478484589,
-    "sha": "b932bc4cc6b28b7957ad1dfb4924e6916b8d7790",
-    "short_sha": "b932bc4",
-    "message": "fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
-    "created_at": "2026-12-10T05:16:12Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478484589"
-  },
-  {
-    "id": 48478475287,
-    "sha": "b932bc4cc6b28b7957ad1dfb4924e6916b8d7790",
-    "short_sha": "b932bc4",
-    "message": "fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
-    "created_at": "2026-12-10T05:16:12Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478475287"
-  },
-  {
-    "id": 48478475420,
-    "sha": "b932bc4cc6b28b7957ad1dfb4924e6916b8d7790",
-    "short_sha": "b932bc4",
-    "message": "fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
-    "created_at": "2026-12-10T05:16:12Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478475420"
-  },
-  {
-    "id": 48477249093,
-    "sha": "0c094a3529f072e1ec3cabcb230c63f7f20f30df",
-    "short_sha": "0c094a3",
-    "message": "fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑 (#2086)\n\n* fix: 修复 SDL OpenGL ES 上下文兼容性并防止 GLFW 解绑\n\n- 修正 EGL_CONTEXT_MAJOR/MINOR_VERSION_KHR 常量（0x3098/0x30FB）\n\n- eglCreateContext/eglChooseConfig 改为原始请求优先，失败时剔除 KHR 版本属性并以 CLIENT_VERSION 重试\n\n- 归一化在 ES 语义下补回主版本，失败兜底按渲染器 LIBGL_ES 取 2/3，避免 ES3 后端降为 ES2\n\n- GLES 兼容仅对移动 ES 渲染器生效，桌面 GL/OSMesa/VirGL 保持原始请求\n\n- 补齐 SDL_EGL_GetProcAddress 解析入口的 EGL 代理注入\n\n- SDL 渲染激活时跳过 GLFW 的 pojavMakeCurrent，避免解绑 SDL 管理的 context\n\n* fix: 修复 SDL EGL 代理的边界与解析覆盖问题\n\n- eglChooseConfig 在 num_config 为 NULL 时直接采用原始结果，避免成功调用被兼容重试改判为失败\n- dlsym 解析路径补齐 SDL_EGL_GetProcAddress 代理，与 bytehook hook、SDL_LoadFunction 路径共用 EGL 代理注入\n- MobileGlues EGL 库名比较忽略大小写\n- isMobileGluesEgl 命中后补 SDL_SetHint 空指针守卫",
-    "created_at": "2026-12-10T05:08:34Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48477249093"
   }
 ]

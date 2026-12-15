@@ -136,54 +136,6 @@
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48090586759"
   },
   {
-    "id": 48001826061,
-    "sha": "4702d6db12f9eb4d8d45aa7684c90027eaae13da",
-    "short_sha": "4702d6d",
-    "message": "添加VKGL项目引用说明",
-    "created_at": "2026-12-08T06:23:07Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48001826061"
-  },
-  {
-    "id": 47981685652,
-    "sha": "94549e7e29f740d2602b05e0cf9acdeccb257e7e",
-    "short_sha": "94549e7",
-    "message": "VKGL: 修复了 OpenGL 重复初始化, 以及补齐缺失的环境变量",
-    "created_at": "2026-12-08T03:48:16Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47981685652"
-  },
-  {
-    "id": 47980891570,
-    "sha": "c33cff53fc827258f560db54b088b835dafa9431",
-    "short_sha": "c33cff5",
-    "message": "fix: 防止 GLFW 解绑 SDL 渲染上下文\n\n- SDL 渲染激活时跳过旧 GLFW context 切换\n- 复用 SDL 主窗口状态统一 Java 与 native 判断\n- 避免未初始化的 GLFW context 查询造成空指针调用",
-    "created_at": "2026-12-08T03:41:36Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47980891570"
-  },
-  {
-    "id": 47977001432,
-    "sha": "f6436a44153ae84d22947aa7410177c0534d7ba9",
-    "short_sha": "f6436a4",
-    "message": "fix: 修复 SDL OpenGL ES 上下文兼容性\n\n- 修正 SDL OpenGL 库名与 EGL KHR 常量\n- 按渲染器处理 ES 版本，保留 ES3 次版本请求\n- 保留原始创建优先并清理不兼容的 context flags",
-    "created_at": "2026-12-08T03:01:49Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47977001432"
-  },
-  {
-    "id": 47975706535,
-    "sha": "d3655b02a84b64e94b2074bde6b42635ae50b329",
-    "short_sha": "d3655b0",
-    "message": "是的, 我拉大了, 我忘了把库放进来",
-    "created_at": "2026-12-08T03:02:42Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47975706535"
-  },
-  {
-    "id": 47975162226,
-    "sha": "1ad376d47af6a381c9a3c646034a54e14efd460f",
-    "short_sha": "1ad376d",
-    "message": "feat: add experimental VKGL renderer",
-    "created_at": "2026-12-08T02:58:40Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/47975162226"
-  },
-  {
     "id": 41060394940,
     "sha": "ad23dc41da36e3338a75d86898d1016a83e0d100",
     "short_sha": "ad23dc4",
@@ -398,5 +350,53 @@
     "message": "Merge pull request #2147 from ZalithLauncher/feat/builtin-renderers-config\n\nfeat: 内置 MobileGlues 与 SimpleFPEWrapper 渲染器，新增渲染器配置体系并兼容 V2 插件",
     "created_at": "2026-10-28T16:04:10Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40722297531"
+  },
+  {
+    "id": 40721915040,
+    "sha": "737252b21825cc1b0880cab485211f32102f89a1",
+    "short_sha": "737252b",
+    "message": "feat: 内置 MobileGlues 与 SimpleFPEWrapper 渲染器，新增渲染器配置体系并兼容 V2 插件",
+    "created_at": "2026-10-28T16:00:28Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40721915040"
+  },
+  {
+    "id": 40686817054,
+    "sha": "013b1b49824f8d18ce5c11c437a66b001014c511",
+    "short_sha": "013b1b4",
+    "message": "Merge pull request #2146 from ZalithLauncher/refactor/jna\n\nrefactor: 重构 JNA 解压任务 & 仅包含 5.13.0 - 5.19.1",
+    "created_at": "2026-10-28T12:19:06Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40686817054"
+  },
+  {
+    "id": 40686765119,
+    "sha": "a4e1bb9762c16725ca85218626540e2612ce8f4a",
+    "short_sha": "a4e1bb9",
+    "message": "refactor: 重构 JNA 解压任务 & 仅包含 5.13.0 - 5.19.1",
+    "created_at": "2026-10-28T12:18:35Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40686765119"
+  },
+  {
+    "id": 40683603818,
+    "sha": "61b25d828945c5bdb3216c5269139586f4c1220d",
+    "short_sha": "61b25d8",
+    "message": "Merge pull request #2145 from ZalithLauncher/fix/virgl-osmesa-framebuffer\n\nfix: VirGL 颜色缓冲改用真实分配的可写内存",
+    "created_at": "2026-10-28T11:54:45Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40683603818"
+  },
+  {
+    "id": 40683558220,
+    "sha": "0bb6ea84c8b82493f498cf8795bac0aaa00d8a0a",
+    "short_sha": "0bb6ea8",
+    "message": "fix: VirGL 颜色缓冲改用真实分配的可写内存",
+    "created_at": "2026-10-28T11:54:15Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40683558220"
+  },
+  {
+    "id": 40680671507,
+    "sha": "781c517846380bf906595bd963c782a0dd8e74bf",
+    "short_sha": "781c517",
+    "message": "Merge pull request #2144 from ZalithLauncher/fix/launch-inherited-json-error-flow\n\nfix: 修复继承清单缺失与启动异常处理",
+    "created_at": "2026-10-28T11:31:51Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40680671507"
   }
 ]
