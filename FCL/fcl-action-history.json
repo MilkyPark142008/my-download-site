@@ -1,5 +1,85 @@
 [
   {
+    "id": 49744270700,
+    "sha": "e9ff0efffea650a32500bc5f4aa157fbeb7284af",
+    "short_sha": "e9ff0ef",
+    "message": "Align Freedreno and VirGL Minecraft version ranges with Zink",
+    "created_at": "2026-12-16T07:29:51Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49744270700"
+  },
+  {
+    "id": 49744270634,
+    "sha": "e9ff0efffea650a32500bc5f4aa157fbeb7284af",
+    "short_sha": "e9ff0ef",
+    "message": "Align Freedreno and VirGL Minecraft version ranges with Zink",
+    "created_at": "2026-12-16T07:29:51Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49744270634"
+  },
+  {
+    "id": 49743775371,
+    "sha": "600580fe0915d8b826241262d4880e08377aa32c",
+    "short_sha": "600580f",
+    "message": "Set GL and GLSL version overrides for bundled Freedreno",
+    "created_at": "2026-12-16T07:19:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49743775371"
+  },
+  {
+    "id": 49743775329,
+    "sha": "600580fe0915d8b826241262d4880e08377aa32c",
+    "short_sha": "600580f",
+    "message": "Set GL and GLSL version overrides for bundled Freedreno",
+    "created_at": "2026-12-16T07:19:20Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49743775329"
+  },
+  {
+    "id": 49717824878,
+    "sha": "df724b4a64ba300d58393eff83c0b1cbbc175a1e",
+    "short_sha": "df724b4",
+    "message": "fix: 修复模组列表选中行未勾选复选框与背景同色不可见 (#2108)\n\n* fix: 修复模组列表选中行未勾选复选框与背景同色不可见\n\n* fix: 修复模组列表选中行背景在暗色主题下取色错误\n\n---------\n\nCo-authored-by: ShirosakiMio <852468399@qq.com>",
+    "created_at": "2026-12-16T04:23:16Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49717824878"
+  },
+  {
+    "id": 49717824834,
+    "sha": "df724b4a64ba300d58393eff83c0b1cbbc175a1e",
+    "short_sha": "df724b4",
+    "message": "fix: 修复模组列表选中行未勾选复选框与背景同色不可见 (#2108)\n\n* fix: 修复模组列表选中行未勾选复选框与背景同色不可见\n\n* fix: 修复模组列表选中行背景在暗色主题下取色错误\n\n---------\n\nCo-authored-by: ShirosakiMio <852468399@qq.com>",
+    "created_at": "2026-12-16T04:23:16Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49717824834"
+  },
+  {
+    "id": 49717787045,
+    "sha": "66d43253cbe56b9805f7560acb80dd34336f13ff",
+    "short_sha": "66d4325",
+    "message": "fix: 修复模组列表选中行背景在暗色主题下取色错误",
+    "created_at": "2026-12-16T04:22:01Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49717787045"
+  },
+  {
+    "id": 49717787167,
+    "sha": "66d43253cbe56b9805f7560acb80dd34336f13ff",
+    "short_sha": "66d4325",
+    "message": "fix: 修复模组列表选中行背景在暗色主题下取色错误",
+    "created_at": "2026-12-16T04:22:01Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49717787167"
+  },
+  {
+    "id": 49716982278,
+    "sha": "5e941e5343a82e6fc5e610443fda9549ffa3bb0a",
+    "short_sha": "5e941e5",
+    "message": "fix: 崩溃页改用流式索引与虚拟化列表展示日志，修复长日志黑屏闪退 (#2109)",
+    "created_at": "2026-12-16T04:17:05Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49716982278"
+  },
+  {
+    "id": 49716982311,
+    "sha": "5e941e5343a82e6fc5e610443fda9549ffa3bb0a",
+    "short_sha": "5e941e5",
+    "message": "fix: 崩溃页改用流式索引与虚拟化列表展示日志，修复长日志黑屏闪退 (#2109)",
+    "created_at": "2026-12-16T04:17:05Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49716982311"
+  },
+  {
     "id": 49442112273,
     "sha": "9ec459d31140b5edb0b32124f6beacaa23fc26f1",
     "short_sha": "9ec459d",
@@ -318,85 +398,5 @@
     "message": "fix: 内置 MioLibPatcher 回退 msgpack 的 Android 判定，修复 MTR 4.0.5 崩溃 (#2094)\n\n更新内置 MioLibPatcher.jar：新增 MessageBuffer 补丁，把 msgpack 的 isAndroid 判定改为 false，回退 Unsafe 实现，避免 MTR 等打包缺失 MessageBufferU 的模组在 java.runtime.name 含 Android 时初始化失败；同步更新 .sha1。",
     "created_at": "2026-12-12T01:49:21Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48915301071"
-  },
-  {
-    "id": 48739804430,
-    "sha": "2ae54393786386fa5ed5c2573f282418aaa3c9d2",
-    "short_sha": "2ae5439",
-    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-11T07:51:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48739804430"
-  },
-  {
-    "id": 48739794883,
-    "sha": "2ae54393786386fa5ed5c2573f282418aaa3c9d2",
-    "short_sha": "2ae5439",
-    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-11T07:51:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48739794883"
-  },
-  {
-    "id": 48731623092,
-    "sha": "8ca31894de08914c7083747addd6c832d05d1042",
-    "short_sha": "8ca3189",
-    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-11T06:51:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48731623092"
-  },
-  {
-    "id": 48731616915,
-    "sha": "8ca31894de08914c7083747addd6c832d05d1042",
-    "short_sha": "8ca3189",
-    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-11T06:51:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48731616915"
-  },
-  {
-    "id": 48666883354,
-    "sha": "f1b3942efa0ab11a5d15d85f8e20b0771fceaf08",
-    "short_sha": "f1b3942",
-    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-10T22:52:12Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666883354"
-  },
-  {
-    "id": 48666876962,
-    "sha": "f1b3942efa0ab11a5d15d85f8e20b0771fceaf08",
-    "short_sha": "f1b3942",
-    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-10T22:52:12Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666876962"
-  },
-  {
-    "id": 48666876851,
-    "sha": "f1b3942efa0ab11a5d15d85f8e20b0771fceaf08",
-    "short_sha": "f1b3942",
-    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-10T22:52:12Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48666876851"
-  },
-  {
-    "id": 48479511134,
-    "sha": "ae0b265b36bc40779508692362e307813904d12c",
-    "short_sha": "ae0b265",
-    "message": "feat: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失 (#2063)",
-    "created_at": "2026-12-10T05:25:13Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48479511134"
-  },
-  {
-    "id": 48479480465,
-    "sha": "ae0b265b36bc40779508692362e307813904d12c",
-    "short_sha": "ae0b265",
-    "message": "feat: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失 (#2063)",
-    "created_at": "2026-12-10T05:25:13Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48479480465"
-  },
-  {
-    "id": 48478957275,
-    "sha": "d91db7ac5af2eb259739b70b91a47776f1b4ebd7",
-    "short_sha": "d91db7a",
-    "message": "fix: 加固 SDL 手柄枚举与热插拔处理 (#2087)\n\n* fix: 加固 SDL 手柄枚举与热插拔处理\n\n- 单设备处理失败不再中断整次枚举，失败数记录并上报调用方\n\n- 断开的手柄按 id 精准移除，不再依赖全量重扫兜底\n\n- 手柄名去除 Linux HID collection 后缀，恢复厂商原始名称\n\n- 过滤虚拟输入设备，补 haptic/摇杆处理器的空指针保护\n\n- 补充 USB 手柄厂商 ID，BLE 服务发现前检查管理器状态，音频回调补 context 判空\n\n* fix: 补齐手柄枚举判空与移除容错\n\n- getJoystickName 防御 InputDevice.getName() 返回 null，避免无名手柄每轮枚举注册失败\n- pollInputDevices 移除阶段逐设备隔离异常，枚举期间消失的设备按已移除处理\n- deviceRemoved 返回是否命中，未命中时调用方可回退全量枚举\n- 拔出设备时注销传感器监听，deviceAdded 补 synchronized，JNI 入口统一判空\n- SDLAudioManager 重新初始化前注销遗留的音频设备回调\n- 清理 HIDDeviceBLESteamController 冗余局部变量",
-    "created_at": "2026-12-10T05:21:45Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48478957275"
   }
 ]
