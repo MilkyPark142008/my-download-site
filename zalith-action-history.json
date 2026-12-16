@@ -1,5 +1,13 @@
 [
   {
+    "id": 49750880770,
+    "sha": "d089f8aeaed0498554f9736502eb3bbd1d6764b6",
+    "short_sha": "d089f8a",
+    "message": "Upgrade Mesa and Turnip to 26.3.2 with EGL Gallium bridges\n\nPackage the four-ABI Mesa AAR with Zink, VirGL and Freedreno. Normalize renderer and plugin driver selection, preserve UUIDs and legacy OSMesa support, and integrate EGL/vtest presentation with GLFW and SDL.\n\nValidated four-ABI native builds, both LWJGL builds, six renderer environment tests, and the signed arm64 debug APK.",
+    "created_at": "2026-12-16T08:11:14Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/49750880770"
+  },
+  {
     "id": 49111803917,
     "sha": "6222240d5ad22d8ad2c37fc7acb28858df5e83a6",
     "short_sha": "6222240",
@@ -390,13 +398,5 @@
     "message": "Merge pull request #2143 from ZalithLauncher/feat/jsound-native\n\nfeat: JSound 替换为原生 libjsound.so",
     "created_at": "2026-10-28T10:48:25Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40675021854"
-  },
-  {
-    "id": 40674880204,
-    "sha": "c1726fed049a686297ac940f35436b9cc4c2ad39",
-    "short_sha": "c1726fe",
-    "message": "feat: JSound 替换为原生 libjsound.so",
-    "created_at": "2026-10-28T10:47:11Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40674880204"
   }
 ]
