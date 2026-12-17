@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 168391097,
         "digest": "sha256:8c6b438ea2a3319adaf673d639adfb779dfb15d694d940814cd1c6b099d323a2",
-        "download_count": 32393,
+        "download_count": 32450,
         "created_at": "2026-07-31T02:59:21Z",
         "updated_at": "2026-07-31T03:03:42Z",
         "browser_download_url": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst-Debug.apk"
@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 156535672,
         "digest": "sha256:6b5579e93f50a62f4d96279683bb447325e5a4de9015deae787eee56c248211f",
-        "download_count": 128038,
+        "download_count": 128198,
         "created_at": "2026-07-31T02:59:28Z",
         "updated_at": "2026-07-31T03:03:42Z",
         "browser_download_url": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk"
@@ -128,137 +128,90 @@
   },
   "action": {
     "run": {
-      "id": 45313983844,
+      "id": 49972169605,
       "name": "Android CI",
-      "node_id": "WFR_kwLOOrUn6c8AAAAKjOyFZA",
-      "head_branch": "v3_openjdk",
-      "head_sha": "9423d6054115767b56de7ed0b83ed18fc1eba3c2",
+      "node_id": "WFR_kwLOOrUn6c8AAAALopLLhQ",
+      "head_branch": "feat/mesa-upgrade",
+      "head_sha": "1cf746a282e0db3cf71e236fbde2cf4324e0c2c3",
       "path": ".github/workflows/android.yml",
-      "display_title": "Merge pull request #413 from AngelAuraMC/judge/olc",
-      "run_number": 1035,
+      "display_title": "Upgrade Mesa EGL and fix framebuffer alignment",
+      "run_number": 1037,
       "event": "push",
       "status": "completed",
       "conclusion": "success",
       "workflow_id": 162757109,
-      "check_suite_id": 122617466149,
-      "check_suite_node_id": "CS_kwDOOrUn6c8AAAAcjJINJQ",
-      "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/45313983844",
-      "html_url": "https://github.com/AngelAuraMC/Amethyst-Android/actions/runs/45313983844",
-      "pull_requests": [
-        {
-          "url": "https://api.github.com/repos/CopperLauncher/Copper-AAMC/pulls/133",
-          "id": 4461331187,
-          "number": 133,
-          "head": {
-            "ref": "v3_openjdk",
-            "sha": "9423d6054115767b56de7ed0b83ed18fc1eba3c2",
-            "repo": {
-              "id": 984950761,
-              "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android",
-              "name": "Amethyst-Android"
-            }
-          },
-          "base": {
-            "ref": "v3_openjdk",
-            "sha": "a87ac8325c6b7a89a44752d44cceebc00b1f602e",
-            "repo": {
-              "id": 1157827415,
-              "url": "https://api.github.com/repos/CopperLauncher/Copper-AAMC",
-              "name": "Copper-AAMC"
-            }
-          }
-        },
-        {
-          "url": "https://api.github.com/repos/Lapis-ORG/Lapis-Android/pulls/2",
-          "id": 3992538538,
-          "number": 2,
-          "head": {
-            "ref": "v3_openjdk",
-            "sha": "9423d6054115767b56de7ed0b83ed18fc1eba3c2",
-            "repo": {
-              "id": 984950761,
-              "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android",
-              "name": "Amethyst-Android"
-            }
-          },
-          "base": {
-            "ref": "v3_openjdk",
-            "sha": "d1df879a316be61b5c2ef7c867d898b0fb83abba",
-            "repo": {
-              "id": 1230029877,
-              "url": "https://api.github.com/repos/Lapis-ORG/Lapis-Android",
-              "name": "Lapis-Android"
-            }
-          }
-        }
-      ],
-      "created_at": "2026-11-24T02:39:25Z",
-      "updated_at": "2026-11-24T02:42:42Z",
+      "check_suite_id": 135069257977,
+      "check_suite_node_id": "CS_kwDOOrUn6c8AAAAfcsFQ-Q",
+      "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/49972169605",
+      "html_url": "https://github.com/AngelAuraMC/Amethyst-Android/actions/runs/49972169605",
+      "pull_requests": [],
+      "created_at": "2026-12-17T04:00:29Z",
+      "updated_at": "2026-12-17T04:04:43Z",
       "actor": {
-        "login": "thejudge156",
-        "id": 53906078,
-        "node_id": "MDQ6VXNlcjUzOTA2MDc4",
-        "avatar_url": "https://avatars.githubusercontent.com/u/53906078?v=4",
+        "login": "Vera-Firefly",
+        "id": 87926662,
+        "node_id": "MDQ6VXNlcjg3OTI2NjYy",
+        "avatar_url": "https://avatars.githubusercontent.com/u/87926662?v=4",
         "gravatar_id": "",
-        "url": "https://api.github.com/users/thejudge156",
-        "html_url": "https://github.com/thejudge156",
-        "followers_url": "https://api.github.com/users/thejudge156/followers",
-        "following_url": "https://api.github.com/users/thejudge156/following{/other_user}",
-        "gists_url": "https://api.github.com/users/thejudge156/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/thejudge156/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/thejudge156/subscriptions",
-        "organizations_url": "https://api.github.com/users/thejudge156/orgs",
-        "repos_url": "https://api.github.com/users/thejudge156/repos",
-        "events_url": "https://api.github.com/users/thejudge156/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/thejudge156/received_events",
+        "url": "https://api.github.com/users/Vera-Firefly",
+        "html_url": "https://github.com/Vera-Firefly",
+        "followers_url": "https://api.github.com/users/Vera-Firefly/followers",
+        "following_url": "https://api.github.com/users/Vera-Firefly/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Vera-Firefly/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Vera-Firefly/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Vera-Firefly/subscriptions",
+        "organizations_url": "https://api.github.com/users/Vera-Firefly/orgs",
+        "repos_url": "https://api.github.com/users/Vera-Firefly/repos",
+        "events_url": "https://api.github.com/users/Vera-Firefly/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Vera-Firefly/received_events",
         "type": "User",
         "user_view_type": "public",
         "site_admin": false
       },
       "run_attempt": 1,
       "referenced_workflows": [],
-      "run_started_at": "2026-11-24T02:39:25Z",
+      "run_started_at": "2026-12-17T04:00:29Z",
       "triggering_actor": {
-        "login": "thejudge156",
-        "id": 53906078,
-        "node_id": "MDQ6VXNlcjUzOTA2MDc4",
-        "avatar_url": "https://avatars.githubusercontent.com/u/53906078?v=4",
+        "login": "Vera-Firefly",
+        "id": 87926662,
+        "node_id": "MDQ6VXNlcjg3OTI2NjYy",
+        "avatar_url": "https://avatars.githubusercontent.com/u/87926662?v=4",
         "gravatar_id": "",
-        "url": "https://api.github.com/users/thejudge156",
-        "html_url": "https://github.com/thejudge156",
-        "followers_url": "https://api.github.com/users/thejudge156/followers",
-        "following_url": "https://api.github.com/users/thejudge156/following{/other_user}",
-        "gists_url": "https://api.github.com/users/thejudge156/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/thejudge156/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/thejudge156/subscriptions",
-        "organizations_url": "https://api.github.com/users/thejudge156/orgs",
-        "repos_url": "https://api.github.com/users/thejudge156/repos",
-        "events_url": "https://api.github.com/users/thejudge156/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/thejudge156/received_events",
+        "url": "https://api.github.com/users/Vera-Firefly",
+        "html_url": "https://github.com/Vera-Firefly",
+        "followers_url": "https://api.github.com/users/Vera-Firefly/followers",
+        "following_url": "https://api.github.com/users/Vera-Firefly/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Vera-Firefly/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Vera-Firefly/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Vera-Firefly/subscriptions",
+        "organizations_url": "https://api.github.com/users/Vera-Firefly/orgs",
+        "repos_url": "https://api.github.com/users/Vera-Firefly/repos",
+        "events_url": "https://api.github.com/users/Vera-Firefly/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Vera-Firefly/received_events",
         "type": "User",
         "user_view_type": "public",
         "site_admin": false
       },
-      "jobs_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/45313983844/jobs",
-      "logs_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/45313983844/logs",
-      "check_suite_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/check-suites/122617466149",
-      "artifacts_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/45313983844/artifacts",
-      "cancel_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/45313983844/cancel",
-      "rerun_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/45313983844/rerun",
+      "jobs_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/49972169605/jobs",
+      "logs_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/49972169605/logs",
+      "check_suite_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/check-suites/135069257977",
+      "artifacts_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/49972169605/artifacts",
+      "cancel_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/49972169605/cancel",
+      "rerun_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/49972169605/rerun",
       "previous_attempt_url": null,
       "workflow_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/workflows/162757109",
       "head_commit": {
-        "id": "9423d6054115767b56de7ed0b83ed18fc1eba3c2",
-        "tree_id": "844536d2d6eb2cdf12d0517dfd371b9093b77efc",
-        "message": "Merge pull request #413 from AngelAuraMC/judge/olc\n\nDon't load libjvm twice, fixing OLC JRE compatibility",
-        "timestamp": "2026-11-24T02:39:22Z",
+        "id": "1cf746a282e0db3cf71e236fbde2cf4324e0c2c3",
+        "tree_id": "1215d01511f3ab2cfcad259acbbc55259a84f58e",
+        "message": "Upgrade Mesa EGL and fix framebuffer alignment",
+        "timestamp": "2026-12-17T03:56:33Z",
         "author": {
-          "name": "The Judge",
-          "email": "53906078+thejudge156@users.noreply.github.com"
+          "name": "Vera-Firefly",
+          "email": "1964762970@qq.com"
         },
         "committer": {
-          "name": "GitHub",
-          "email": "noreply@github.com"
+          "name": "Vera-Firefly",
+          "email": "1964762970@qq.com"
         }
       },
       "repository": {
@@ -400,43 +353,43 @@
     },
     "artifacts": [
       {
-        "id": 14885221200,
-        "node_id": "MDg6QXJ0aWZhY3QxNDg4NTIyMTIwMA==",
+        "id": 17079460682,
+        "node_id": "MDg6QXJ0aWZhY3QxNzA3OTQ2MDY4Mg==",
         "name": "app-release",
-        "size_in_bytes": 154758859,
-        "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/14885221200",
-        "archive_download_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/14885221200/zip",
+        "size_in_bytes": 170873979,
+        "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17079460682",
+        "archive_download_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17079460682/zip",
         "expired": false,
-        "digest": "sha256:80493983c56e9fa545c1dda09017a26bc3483fc95e31755ca69ffba1638e302a",
-        "created_at": "2026-11-24T02:42:27Z",
-        "updated_at": "2026-11-24T02:42:27Z",
-        "expires_at": "2027-02-22T02:39:25Z",
+        "digest": "sha256:4f06d0f25a56cbf3a620092a68c0b59440a41e460196d5bf01a91cc34ac07437",
+        "created_at": "2026-12-17T04:04:38Z",
+        "updated_at": "2026-12-17T04:04:38Z",
+        "expires_at": "2027-03-17T04:00:30Z",
         "workflow_run": {
-          "id": 45313983844,
+          "id": 49972169605,
           "repository_id": 984950761,
           "head_repository_id": 984950761,
-          "head_branch": "v3_openjdk",
-          "head_sha": "9423d6054115767b56de7ed0b83ed18fc1eba3c2"
+          "head_branch": "feat/mesa-upgrade",
+          "head_sha": "1cf746a282e0db3cf71e236fbde2cf4324e0c2c3"
         }
       },
       {
-        "id": 14885166229,
-        "node_id": "MDg6QXJ0aWZhY3QxNDg4NTE2NjIyOQ==",
+        "id": 17079350884,
+        "node_id": "MDg6QXJ0aWZhY3QxNzA3OTM1MDg4NA==",
         "name": "app-debug (recommended)",
-        "size_in_bytes": 166337123,
-        "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/14885166229",
-        "archive_download_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/14885166229/zip",
+        "size_in_bytes": 184321852,
+        "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17079350884",
+        "archive_download_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17079350884/zip",
         "expired": false,
-        "digest": "sha256:23f546ba7da3edf6884b5e4f67ee9a912d8b198285b7cbff412a028fd7914768",
-        "created_at": "2026-11-24T02:42:21Z",
-        "updated_at": "2026-11-24T02:42:21Z",
-        "expires_at": "2027-02-22T02:39:25Z",
+        "digest": "sha256:2be28cc4919ff0349e857e112422b8bb57dcd0f36e2d144bb12910ca66e1e505",
+        "created_at": "2026-12-17T04:04:32Z",
+        "updated_at": "2026-12-17T04:04:32Z",
+        "expires_at": "2027-03-17T04:00:30Z",
         "workflow_run": {
-          "id": 45313983844,
+          "id": 49972169605,
           "repository_id": 984950761,
           "head_repository_id": 984950761,
-          "head_branch": "v3_openjdk",
-          "head_sha": "9423d6054115767b56de7ed0b83ed18fc1eba3c2"
+          "head_branch": "feat/mesa-upgrade",
+          "head_sha": "1cf746a282e0db3cf71e236fbde2cf4324e0c2c3"
         }
       }
     ]
