@@ -1,5 +1,53 @@
 [
   {
+    "id": 50274641300,
+    "sha": "31b877dc042c2ca3e514397961d58526393951f0",
+    "short_sha": "31b877d",
+    "message": "Merge branch 'main' into feat/account-wardrobe",
+    "created_at": "2026-12-18T10:17:39Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50274641300"
+  },
+  {
+    "id": 50273673399,
+    "sha": "51ad6fb6981445d9af6f782fcb96cae70f48bc89",
+    "short_sha": "51ad6fb",
+    "message": "Merge pull request #2463 from ZalithLauncher/fix/issue-2447-duplicate-mod-key\n\nfix: 修复禁用模组后重新安装同名模组导致的列表重复 key 崩溃 (#2447)",
+    "created_at": "2026-12-18T10:12:33Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50273673399"
+  },
+  {
+    "id": 50271303447,
+    "sha": "e4b78d093e62f3dd8a3121cc496722b22ae0d6bf",
+    "short_sha": "e4b78d0",
+    "message": "fix(account): 修复披风清空死锁并统一衣橱损坏文件清理\n\n- 修复微软账号清空披风的嵌套锁死锁：Mutex 不可重入，applyEmpty 两分支各自持锁\n- 微软账号披风柜常驻展示，无库存时仅保留「不设置披风」槽位\n- 皮肤/披风两域损坏文件统一行为：记录日志、移除损坏文件后降级（绑定/库条目/在线快照）\n- 同步节流按域独立检查点，入口检查保持单一；失败的域进入 5 分钟短退避，成功即清除\n- 启动时清理崩溃残留（.incoming/.import-*）与旧版披风缓存目录\n- DIR_ACCOUNT_CAPE 标记 Deprecated，不再默认创建\n- 移除死代码：WardrobeDownloader.download、SkinType.isValid、\n  DefaultSkins.findVariantModelByHash、PetController 未使用的剪辑方法与 renderStill、\n  OnlineSkinConfig.lastSyncedAt 字段",
+    "created_at": "2026-12-18T09:54:57Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50271303447"
+  },
+  {
+    "id": 50268316393,
+    "sha": "6a5d8ce579c320dd8cec775558e827292a943276",
+    "short_sha": "6a5d8ce",
+    "message": "fix: 修复禁用模组后重新安装同名模组导致的列表重复 key 崩溃 (#2447)\n\n- RemoteMod.key 直接使用文件绝对路径，不再剥离 .disabled 后缀，保证同目录内每个文件的 key 唯一\n- LocalMod 启用/禁用遇到目标位置已有同名文件时，比对内容哈希：一致则合并保留一份，不同则以序号另存\n- Version.toString() 输出版本文件夹路径，替代默认 Object@hash，稳定列表项与 ViewModel 的 key\n- 渲染器有序选项解析去重，避免配置值中的重复项产生重复 key",
+    "created_at": "2026-12-18T09:37:06Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50268316393"
+  },
+  {
+    "id": 50247995195,
+    "sha": "b59f5ebb597938f65e9c46868832a45a0c4448b5",
+    "short_sha": "b59f5eb",
+    "message": "移除VirGL初始化中的硬版本信息",
+    "created_at": "2026-12-18T07:25:04Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50247995195"
+  },
+  {
+    "id": 50245506219,
+    "sha": "11a2e8a776a83abf0d1f99e672b10daea00cf591",
+    "short_sha": "11a2e8a",
+    "message": "上传 AGENTS.md",
+    "created_at": "2026-12-18T07:07:22Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50245506219"
+  },
+  {
     "id": 49972112560,
     "sha": "1b7ba74cbbf0993dc444ab5640d95ac1de82bb3f",
     "short_sha": "1b7ba74",
@@ -86,30 +134,6 @@
     "message": "revert compose bom",
     "created_at": "2026-12-11T13:36:57Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48793796174"
-  },
-  {
-    "id": 48735295170,
-    "sha": "27c6fd857bb0d90e44d5e6e655362470e1651ad9",
-    "short_sha": "27c6fd8",
-    "message": "fix: 实体鼠标直控模式静止后指针坐标偏移",
-    "created_at": "2026-12-11T07:18:39Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48735295170"
-  },
-  {
-    "id": 48716309323,
-    "sha": "a9d21a810202095b05a5a0817650300d81afd7e2",
-    "short_sha": "a9d21a8",
-    "message": "Merge pull request #2416 from ZalithLauncher/feat/panvk-supp\n\nfeat: 支持 PanVK 自定义 Vulkan 驱动插件",
-    "created_at": "2026-12-11T04:51:10Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48716309323"
-  },
-  {
-    "id": 48715609022,
-    "sha": "96b1eeab4f72562ffbd53cbd3b44f624de234494",
-    "short_sha": "96b1eea",
-    "message": "Merge pull request #2400 from ZalithLauncher/fix/sdl-gles-context\n\nfix: 修复 SDL OpenGL ES 上下文兼容性",
-    "created_at": "2026-12-11T04:45:23Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/48715609022"
   },
   {
     "id": 41060394940,
@@ -374,29 +398,5 @@
     "message": "Merge pull request #2144 from ZalithLauncher/fix/launch-inherited-json-error-flow\n\nfix: 修复继承清单缺失与启动异常处理",
     "created_at": "2026-10-28T11:31:51Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40680671507"
-  },
-  {
-    "id": 40680406926,
-    "sha": "608af8615789f9b22461814f79a95175e20a4b0a",
-    "short_sha": "608af86",
-    "message": "fix: 修复继承清单缺失与启动异常处理",
-    "created_at": "2026-10-28T11:29:24Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40680406926"
-  },
-  {
-    "id": 40675021854,
-    "sha": "d05901e8c218ab3331f28ea2a884c9737d93ea88",
-    "short_sha": "d05901e",
-    "message": "Merge pull request #2143 from ZalithLauncher/feat/jsound-native\n\nfeat: JSound 替换为原生 libjsound.so",
-    "created_at": "2026-10-28T10:48:25Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40675021854"
-  },
-  {
-    "id": 40674880204,
-    "sha": "c1726fed049a686297ac940f35436b9cc4c2ad39",
-    "short_sha": "c1726fe",
-    "message": "feat: JSound 替换为原生 libjsound.so",
-    "created_at": "2026-10-28T10:47:11Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40674880204"
   }
 ]
