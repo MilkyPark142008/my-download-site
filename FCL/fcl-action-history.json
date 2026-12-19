@@ -1,5 +1,85 @@
 [
   {
+    "id": 50434401849,
+    "sha": "599cf8df6e7e23f029e9d038fded0d25765aca42",
+    "short_sha": "599cf8d",
+    "message": "fix: 修复版本列表贴顶时顶部新增条目不可见",
+    "created_at": "2026-12-19T02:54:09Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50434401849"
+  },
+  {
+    "id": 50434401960,
+    "sha": "599cf8df6e7e23f029e9d038fded0d25765aca42",
+    "short_sha": "599cf8d",
+    "message": "fix: 修复版本列表贴顶时顶部新增条目不可见",
+    "created_at": "2026-12-19T02:54:09Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50434401960"
+  },
+  {
+    "id": 50432739589,
+    "sha": "dd959f671b93c19586e9f4509a7c19d8c34225e4",
+    "short_sha": "dd959f6",
+    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复（#2058） (#2096)\n\n* fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。\n\n* fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
+    "created_at": "2026-12-19T02:37:34Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432739589"
+  },
+  {
+    "id": 50432739661,
+    "sha": "dd959f671b93c19586e9f4509a7c19d8c34225e4",
+    "short_sha": "dd959f6",
+    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复（#2058） (#2096)\n\n* fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。\n\n* fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
+    "created_at": "2026-12-19T02:37:34Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432739661"
+  },
+  {
+    "id": 50432300653,
+    "sha": "e26183f362da90e8090630816bcad90fa47a0315",
+    "short_sha": "e26183f",
+    "message": "fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
+    "created_at": "2026-12-19T02:33:02Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432300653"
+  },
+  {
+    "id": 50432300605,
+    "sha": "e26183f362da90e8090630816bcad90fa47a0315",
+    "short_sha": "e26183f",
+    "message": "fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
+    "created_at": "2026-12-19T02:33:02Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432300605"
+  },
+  {
+    "id": 50432295364,
+    "sha": "e26183f362da90e8090630816bcad90fa47a0315",
+    "short_sha": "e26183f",
+    "message": "fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
+    "created_at": "2026-12-19T02:33:02Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432295364"
+  },
+  {
+    "id": 50432295356,
+    "sha": "e26183f362da90e8090630816bcad90fa47a0315",
+    "short_sha": "e26183f",
+    "message": "fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
+    "created_at": "2026-12-19T02:33:02Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432295356"
+  },
+  {
+    "id": 50430730411,
+    "sha": "34bf3e43cdc3af9350b546e8fe29d3064ecafcb7",
+    "short_sha": "34bf3e4",
+    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖 (#2107)",
+    "created_at": "2026-12-19T02:18:02Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50430730411"
+  },
+  {
+    "id": 50430730398,
+    "sha": "34bf3e43cdc3af9350b546e8fe29d3064ecafcb7",
+    "short_sha": "34bf3e4",
+    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖 (#2107)",
+    "created_at": "2026-12-19T02:18:02Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50430730398"
+  },
+  {
     "id": 49982533179,
     "sha": "7cea99f7562eb2cb5feba3bdcd52e0d0c85acbab",
     "short_sha": "7cea99f",
@@ -256,147 +336,67 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49065302293"
   },
   {
-    "id": 48936504199,
-    "sha": "42285664ae6597a60e805f7cc01d8dd61e867676",
-    "short_sha": "4228566",
-    "message": "feat: 将 native 致命错误转发到游戏日志\n\n- 新增 crash log hook，把 abort、__assert2、android_set_abort_message 的消息转发到 stderr（已重定向到游戏日志）\n\n- SIGABRT 时输出信号、pid/tid 与 /proc/self/maps 中的 so/linker 映射，便于定位 native abort\n\n- 修复 logger 线程在日志管道 EOF 时空转\n\n- 初始化 sigaction 结构体，避免未初始化的 sa_mask/sa_flags 被注册\n\n- 修正 exit hook 的日志输出与函数指针转换",
-    "created_at": "2026-12-12T05:29:42Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48936504199"
+    "id": 41082818872,
+    "sha": "5e4d584cc205655be77415820945bb7b712929c6",
+    "short_sha": "5e4d584",
+    "message": "fix: 键盘开关状态随输入法真实显隐自动同步，修复经输入法内按键收起后再次呼出需点两次\n\n- API 30+ 按系统 insets 真值判断键盘可见性；旧版本用可视区域高度估算（与 JVMActivity 平推同源同阈，adjustResize 下必然收缩）\n- 布局回调轮询同步：键盘真实出现过之后又消失且有焦点时，认定输入法自行收起，走统一清理（清空、隐藏、焦点与指针捕获还给游戏视图）\n- imeSeenVisible 闩锁防呼出动画期间误判，呼出请求时重置",
+    "created_at": "2026-10-30T15:38:16Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41082818872"
   },
   {
-    "id": 48936496129,
-    "sha": "42285664ae6597a60e805f7cc01d8dd61e867676",
-    "short_sha": "4228566",
-    "message": "feat: 将 native 致命错误转发到游戏日志\n\n- 新增 crash log hook，把 abort、__assert2、android_set_abort_message 的消息转发到 stderr（已重定向到游戏日志）\n\n- SIGABRT 时输出信号、pid/tid 与 /proc/self/maps 中的 so/linker 映射，便于定位 native abort\n\n- 修复 logger 线程在日志管道 EOF 时空转\n\n- 初始化 sigaction 结构体，避免未初始化的 sa_mask/sa_flags 被注册\n\n- 修正 exit hook 的日志输出与函数指针转换",
-    "created_at": "2026-12-12T05:29:42Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48936496129"
+    "id": 41082818889,
+    "sha": "5e4d584cc205655be77415820945bb7b712929c6",
+    "short_sha": "5e4d584",
+    "message": "fix: 键盘开关状态随输入法真实显隐自动同步，修复经输入法内按键收起后再次呼出需点两次\n\n- API 30+ 按系统 insets 真值判断键盘可见性；旧版本用可视区域高度估算（与 JVMActivity 平推同源同阈，adjustResize 下必然收缩）\n- 布局回调轮询同步：键盘真实出现过之后又消失且有焦点时，认定输入法自行收起，走统一清理（清空、隐藏、焦点与指针捕获还给游戏视图）\n- imeSeenVisible 闩锁防呼出动画期间误判，呼出请求时重置",
+    "created_at": "2026-10-30T15:38:16Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41082818889"
   },
   {
-    "id": 48930638154,
-    "sha": "600e70f223a364defd016b9467ac0fbb2531b78f",
-    "short_sha": "600e70f",
-    "message": "feat: 触摸点击判定参数可配置",
-    "created_at": "2026-12-12T04:22:50Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48930638154"
+    "id": 41073341163,
+    "sha": "20b79c9acbfb558fe7c763e2bf9d32c8760be1a0",
+    "short_sha": "20b79c9",
+    "message": "fix: 绑定控件组显隐对话框在小屏横屏下按钮被挤出屏幕、亮色模式下拉文字看不清（#1982）\n\n- 列表区由固定 320dp 改为 0dp + layout_weight，内容少时收紧、超出屏幕时由 LinearLayout 收缩列表区，确认/取消按钮始终可见\n- 允许返回键关闭对话框，避免被困\n- 条目 FCLSpinner 关闭 auto_text_tint，与同类 FCLDialog 一致继承默认文字色，修复亮色模式下文字与白底对比不足",
+    "created_at": "2026-10-30T14:36:48Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41073341163"
   },
   {
-    "id": 48930638271,
-    "sha": "600e70f223a364defd016b9467ac0fbb2531b78f",
-    "short_sha": "600e70f",
-    "message": "feat: 触摸点击判定参数可配置",
-    "created_at": "2026-12-12T04:22:50Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48930638271"
+    "id": 41072205125,
+    "sha": "d0488a25a383f095d017e1ad4a5add2a68f932f7",
+    "short_sha": "d0488a2",
+    "message": "refactor: 放大镜迁移至 Kotlin，修复平移死区与可见性细节\n\n- 按项目惯例将 InputMagnifierView 迁移为 Kotlin\n- 修复低分辨率帧下取样区域被钉死在整帧适配的死区：zoom=1 为整帧概览，\n  任何放大立即裁切且可平移（区域 = 视口 × fitScale ÷ zoom，等比不拉伸）\n- 平移加 0.5 阻尼，小窗口内更易定位\n- 放大镜画面回读按 33ms 节流，打开时强制捕获\n- 描边改走 foreground 绘制（background 描边会被 viewport 画面盖住），\n  白色 3dp 圆角边框提示当前为放大画面\n- 手动打开放大镜时重置 dismissedForInput，避免输入法动画抖动将其自动收回\n- 移除搜索图标被运行时覆盖的 tint",
+    "created_at": "2026-10-30T14:29:41Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41072205125"
   },
   {
-    "id": 48930623086,
-    "sha": "600e70f223a364defd016b9467ac0fbb2531b78f",
-    "short_sha": "600e70f",
-    "message": "feat: 触摸点击判定参数可配置",
-    "created_at": "2026-12-12T04:22:50Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48930623086"
+    "id": 41072205126,
+    "sha": "d0488a25a383f095d017e1ad4a5add2a68f932f7",
+    "short_sha": "d0488a2",
+    "message": "refactor: 放大镜迁移至 Kotlin，修复平移死区与可见性细节\n\n- 按项目惯例将 InputMagnifierView 迁移为 Kotlin\n- 修复低分辨率帧下取样区域被钉死在整帧适配的死区：zoom=1 为整帧概览，\n  任何放大立即裁切且可平移（区域 = 视口 × fitScale ÷ zoom，等比不拉伸）\n- 平移加 0.5 阻尼，小窗口内更易定位\n- 放大镜画面回读按 33ms 节流，打开时强制捕获\n- 描边改走 foreground 绘制（background 描边会被 viewport 画面盖住），\n  白色 3dp 圆角边框提示当前为放大画面\n- 手动打开放大镜时重置 dismissedForInput，避免输入法动画抖动将其自动收回\n- 移除搜索图标被运行时覆盖的 tint",
+    "created_at": "2026-10-30T14:29:41Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41072205126"
   },
   {
-    "id": 48930623201,
-    "sha": "600e70f223a364defd016b9467ac0fbb2531b78f",
-    "short_sha": "600e70f",
-    "message": "feat: 触摸点击判定参数可配置",
-    "created_at": "2026-12-12T04:22:50Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48930623201"
+    "id": 41049276141,
+    "sha": "0b0e1ac8ae53ef65767c8f7e781fcb2ce0302611",
+    "short_sha": "0b0e1ac",
+    "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
+    "created_at": "2026-10-30T11:33:35Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049276141"
   },
   {
-    "id": 48928493819,
-    "sha": "81da2f65a018e2223bcc57491894a1e14218d8f6",
-    "short_sha": "81da2f6",
-    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。",
-    "created_at": "2026-12-12T04:02:21Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48928493819"
+    "id": 41049275858,
+    "sha": "0b0e1ac8ae53ef65767c8f7e781fcb2ce0302611",
+    "short_sha": "0b0e1ac",
+    "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
+    "created_at": "2026-10-30T11:33:35Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049275858"
   },
   {
-    "id": 48928493834,
-    "sha": "81da2f65a018e2223bcc57491894a1e14218d8f6",
-    "short_sha": "81da2f6",
-    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。",
-    "created_at": "2026-12-12T04:02:21Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48928493834"
-  },
-  {
-    "id": 48928478838,
-    "sha": "81da2f65a018e2223bcc57491894a1e14218d8f6",
-    "short_sha": "81da2f6",
-    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。",
-    "created_at": "2026-12-12T04:02:21Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48928478838"
-  },
-  {
-    "id": 48928478856,
-    "sha": "81da2f65a018e2223bcc57491894a1e14218d8f6",
-    "short_sha": "81da2f6",
-    "message": "fix: 加固首页皮肤预览的 EGL 重建与帧循环恢复 (#2058)\n\n熄屏/切后台后皮肤消失：MainUI.onPause 用 GONE 隐藏会销毁 SurfaceTexture 与 EGL 上下文，恢复链路上渲染线程初始化失败、eglSwapBuffers 失败均一停了之，onResume 又受 isShowing() 限制。改为后台只停帧不隐藏；SkinViewer 增加 surface 状态记忆与 ensureRendering() 自愈入口（onResume/attach/窗口可见性/尺寸变化均可触发），initEGL 失败可重试、swap 失败标记后重建；修掉 releaseRenderThread 误杀新线程的竞态；onSurfaceChanged 跳过 0 尺寸避免 NaN 投影矩阵。",
-    "created_at": "2026-12-12T04:02:21Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48928478856"
-  },
-  {
-    "id": 48921699849,
-    "sha": "8b506f361d1e56dfbaec09f854d80ed5e04b3790",
-    "short_sha": "8b506f3",
-    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-12T02:51:26Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48921699849"
-  },
-  {
-    "id": 48921695757,
-    "sha": "8b506f361d1e56dfbaec09f854d80ed5e04b3790",
-    "short_sha": "8b506f3",
-    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-12T02:51:26Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48921695757"
-  },
-  {
-    "id": 48917210566,
-    "sha": "15980ea82e5f5283aa2c2a4b9215eadbff0524ef",
-    "short_sha": "15980ea",
-    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-12T02:06:57Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917210566"
-  },
-  {
-    "id": 48917206744,
-    "sha": "15980ea82e5f5283aa2c2a4b9215eadbff0524ef",
-    "short_sha": "15980ea",
-    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-12T02:06:57Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917206744"
-  },
-  {
-    "id": 48917145907,
-    "sha": "76e1a54ee8f843daa83599e9b56c0c285489528c",
-    "short_sha": "76e1a54",
-    "message": "fix: 内置 MioLibPatcher 回退 msgpack 的 Android 判定，修复 MTR 4.0.5 崩溃 (#2094)\n\n更新内置 MioLibPatcher.jar：新增 MessageBuffer 补丁，把 msgpack 的 isAndroid 判定改为 false，回退 Unsafe 实现，避免 MTR 等打包缺失 MessageBufferU 的模组在 java.runtime.name 含 Android 时初始化失败；同步更新 .sha1。",
-    "created_at": "2026-12-12T02:06:39Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917145907"
-  },
-  {
-    "id": 48917140404,
-    "sha": "76e1a54ee8f843daa83599e9b56c0c285489528c",
-    "short_sha": "76e1a54",
-    "message": "fix: 内置 MioLibPatcher 回退 msgpack 的 Android 判定，修复 MTR 4.0.5 崩溃 (#2094)\n\n更新内置 MioLibPatcher.jar：新增 MessageBuffer 补丁，把 msgpack 的 isAndroid 判定改为 false，回退 Unsafe 实现，避免 MTR 等打包缺失 MessageBufferU 的模组在 java.runtime.name 含 Android 时初始化失败；同步更新 .sha1。",
-    "created_at": "2026-12-12T02:06:39Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917140404"
-  },
-  {
-    "id": 48917014047,
-    "sha": "5b503c050b011566ab5d5f9357300365dfcd3874",
-    "short_sha": "5b503c0",
-    "message": "Update version_map.json",
-    "created_at": "2026-12-12T02:05:29Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48917014047"
-  },
-  {
-    "id": 48915916179,
-    "sha": "6ebc89accf798a0abdc164a015ab9a45cca33658",
-    "short_sha": "6ebc89a",
-    "message": "chore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nchore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate <hosted@weblate.org>\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.3% (564 of 1643 strings)\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-12T01:55:03Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/48915916179"
+    "id": 41040704640,
+    "sha": "d7af735a3077e62b7b0bb91c1ba35a7d6676381a",
+    "short_sha": "d7af735",
+    "message": "feat: 输入法遮挡画面时提供放大镜窗口",
+    "created_at": "2026-10-30T10:25:19Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41040704640"
   }
 ]
