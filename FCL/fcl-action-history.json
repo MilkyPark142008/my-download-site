@@ -1,11 +1,19 @@
 [
   {
-    "id": 50434401849,
-    "sha": "599cf8df6e7e23f029e9d038fded0d25765aca42",
-    "short_sha": "599cf8d",
-    "message": "fix: 修复版本列表贴顶时顶部新增条目不可见",
-    "created_at": "2026-12-19T02:54:09Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50434401849"
+    "id": 50458711897,
+    "sha": "ef519f6d0bebf6aaba51c71bd58fce0cb29dc238",
+    "short_sha": "ef519f6",
+    "message": "fix: 修复游戏内日志窗显示后自动消失",
+    "created_at": "2026-12-19T06:58:47Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50458711897"
+  },
+  {
+    "id": 50458711892,
+    "sha": "ef519f6d0bebf6aaba51c71bd58fce0cb29dc238",
+    "short_sha": "ef519f6",
+    "message": "fix: 修复游戏内日志窗显示后自动消失",
+    "created_at": "2026-12-19T06:58:47Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50458711892"
   },
   {
     "id": 50434401960,
@@ -14,6 +22,14 @@
     "message": "fix: 修复版本列表贴顶时顶部新增条目不可见",
     "created_at": "2026-12-19T02:54:09Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50434401960"
+  },
+  {
+    "id": 50434401849,
+    "sha": "599cf8df6e7e23f029e9d038fded0d25765aca42",
+    "short_sha": "599cf8d",
+    "message": "fix: 修复版本列表贴顶时顶部新增条目不可见",
+    "created_at": "2026-12-19T02:54:09Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50434401849"
   },
   {
     "id": 50432739589,
@@ -32,14 +48,6 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432739661"
   },
   {
-    "id": 50432300653,
-    "sha": "e26183f362da90e8090630816bcad90fa47a0315",
-    "short_sha": "e26183f",
-    "message": "fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
-    "created_at": "2026-12-19T02:33:02Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432300653"
-  },
-  {
     "id": 50432300605,
     "sha": "e26183f362da90e8090630816bcad90fa47a0315",
     "short_sha": "e26183f",
@@ -48,12 +56,12 @@
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432300605"
   },
   {
-    "id": 50432295364,
+    "id": 50432300653,
     "sha": "e26183f362da90e8090630816bcad90fa47a0315",
     "short_sha": "e26183f",
     "message": "fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
     "created_at": "2026-12-19T02:33:02Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432295364"
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432300653"
   },
   {
     "id": 50432295356,
@@ -62,6 +70,14 @@
     "message": "fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
     "created_at": "2026-12-19T02:33:02Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432295356"
+  },
+  {
+    "id": 50432295364,
+    "sha": "e26183f362da90e8090630816bcad90fa47a0315",
+    "short_sha": "e26183f",
+    "message": "fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
+    "created_at": "2026-12-19T02:33:02Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432295364"
   },
   {
     "id": 50430730411,
@@ -382,21 +398,5 @@
     "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
     "created_at": "2026-10-30T11:33:35Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049276141"
-  },
-  {
-    "id": 41049275858,
-    "sha": "0b0e1ac8ae53ef65767c8f7e781fcb2ce0302611",
-    "short_sha": "0b0e1ac",
-    "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
-    "created_at": "2026-10-30T11:33:35Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049275858"
-  },
-  {
-    "id": 41040704640,
-    "sha": "d7af735a3077e62b7b0bb91c1ba35a7d6676381a",
-    "short_sha": "d7af735",
-    "message": "feat: 输入法遮挡画面时提供放大镜窗口",
-    "created_at": "2026-10-30T10:25:19Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41040704640"
   }
 ]
