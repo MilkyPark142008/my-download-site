@@ -1,5 +1,29 @@
 [
   {
+    "id": 50671072337,
+    "sha": "2a9876810a373d8f0e8ecb4afcfc7e164f51a870",
+    "short_sha": "2a98768",
+    "message": "fix: 点击命中改低分辨率命中图，消除连续点击掉帧",
+    "created_at": "2026-12-20T19:41:12Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50671072337"
+  },
+  {
+    "id": 50669184093,
+    "sha": "00d6d583942353333379cdf657c2dc0dc786379c",
+    "short_sha": "00d6d58",
+    "message": "refactor: 渲染核心重写为纯 JVM 实现\n\n- 新增 com.movtery.petlib.engine 纯 Kotlin 引擎：glTF 解析、皮肤处理、姿态引擎、\n  软件光栅化（条带并行+确定性输出）与 GLES3 后端抽象缝\n- GPU 路径改为 Kotlin 直调 GLES30（PetGlRenderer），三个控制器改调引擎，\n  删除 PetLibNative JNI 桥\n- 移除 rust/ 与 cargo-ndk 构建链，构建与 CI 不再需要 Rust 工具链；\n  内置 GLB 迁至模块 resources，MIT 溯源保留至 PetLib/LICENSE\n- Rust 守门测试移植为 JVM 单元测试（113 通过 / 2 依赖 Blender 产物跳过）\n- 清理 JNI 遗留符号与无调用方代码；对外 API 签名不变，启动器零改动",
+    "created_at": "2026-12-20T19:23:24Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50669184093"
+  },
+  {
+    "id": 50649327074,
+    "sha": "ed29bf60cdf8361bd838ee0ca8d0ec7f70ac189b",
+    "short_sha": "ed29bf6",
+    "message": "Merge pull request #2465 from ZalithLauncher/feat/account-wardrobe\n\nfeat: 重做衣橱功能，加入皮肤库与披风库管理",
+    "created_at": "2026-12-20T16:18:43Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50649327074"
+  },
+  {
     "id": 50494766584,
     "sha": "455008b42691d41df598ca62fad0b505155a7d31",
     "short_sha": "455008b",
@@ -374,29 +398,5 @@
     "message": "feat: JSound 替换为原生 libjsound.so",
     "created_at": "2026-10-28T10:47:11Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40674880204"
-  },
-  {
-    "id": 40656035215,
-    "sha": "5e5c1a0700026bb07226a35bfd01326c1c1cfb75",
-    "short_sha": "5e5c1a0",
-    "message": "Merge pull request #2142 from ZalithLauncher/fix/lwjgl-window-monitor\n\nfix: LWJGL 未拦截非法窗口尺寸设置",
-    "created_at": "2026-10-28T08:20:04Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40656035215"
-  },
-  {
-    "id": 40655976300,
-    "sha": "210589b9b28836781704a7fa461dfeba254e0163",
-    "short_sha": "210589b",
-    "message": "Merge pull request #2141 from ZalithLauncher/fix/surface-clearframerate\n\nfix: Surface.clearFrameRate 守卫提升到 API 34，修复 Android 13 进游戏闪退",
-    "created_at": "2026-10-28T08:19:35Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40655976300"
-  },
-  {
-    "id": 40655922794,
-    "sha": "6367245db5ba4caaa898b688e7327d30a60d2d45",
-    "short_sha": "6367245",
-    "message": "fix: LWJGL 未拦截非法窗口尺寸设置",
-    "created_at": "2026-10-28T08:19:00Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40655922794"
   }
 ]
