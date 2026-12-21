@@ -1,5 +1,37 @@
 [
   {
+    "id": 50902802048,
+    "sha": "45fbac80b158802a249428f0585b9b3a8cdc27c4",
+    "short_sha": "45fbac8",
+    "message": "fix: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失",
+    "created_at": "2026-12-21T21:25:05Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50902802048"
+  },
+  {
+    "id": 50830602790,
+    "sha": "684bd7d341142c8f67d981cfbb7ee3f4119d21f2",
+    "short_sha": "684bd7d",
+    "message": "fix: 更新 libterracotta.so，修复退出房间卡死\n\n来源：MovTery/Terracotta@b626f33",
+    "created_at": "2026-12-21T15:09:40Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50830602790"
+  },
+  {
+    "id": 50830578974,
+    "sha": "3eadf0feb7c445c30893d06c9e8be268983d5d40",
+    "short_sha": "3eadf0f",
+    "message": "Merge pull request #2475 from ZalithLauncher/fix/terracotta-vpn-establish\n\nfix: 联机 VPN 隧道建立失败时退出服务，不再崩溃启动器",
+    "created_at": "2026-12-21T15:10:14Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50830578974"
+  },
+  {
+    "id": 50815825687,
+    "sha": "17057709879c1553034187ecff34b20cc7d70bc2",
+    "short_sha": "1705770",
+    "message": "fix: 更新 libterracotta.so 至自维护 fork 构建\n\n来源：MovTery/Terracotta@a57f15f",
+    "created_at": "2026-12-21T13:53:22Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50815825687"
+  },
+  {
     "id": 50789617829,
     "sha": "fbc69a119f402ebb7a745f7056edd275a63f1b80",
     "short_sha": "fbc69a1",
@@ -366,37 +398,5 @@
     "message": "Merge pull request #2147 from ZalithLauncher/feat/builtin-renderers-config\n\nfeat: 内置 MobileGlues 与 SimpleFPEWrapper 渲染器，新增渲染器配置体系并兼容 V2 插件",
     "created_at": "2026-10-28T16:04:10Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40722297531"
-  },
-  {
-    "id": 40721915040,
-    "sha": "737252b21825cc1b0880cab485211f32102f89a1",
-    "short_sha": "737252b",
-    "message": "feat: 内置 MobileGlues 与 SimpleFPEWrapper 渲染器，新增渲染器配置体系并兼容 V2 插件",
-    "created_at": "2026-10-28T16:00:28Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40721915040"
-  },
-  {
-    "id": 40686817054,
-    "sha": "013b1b49824f8d18ce5c11c437a66b001014c511",
-    "short_sha": "013b1b4",
-    "message": "Merge pull request #2146 from ZalithLauncher/refactor/jna\n\nrefactor: 重构 JNA 解压任务 & 仅包含 5.13.0 - 5.19.1",
-    "created_at": "2026-10-28T12:19:06Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40686817054"
-  },
-  {
-    "id": 40686765119,
-    "sha": "a4e1bb9762c16725ca85218626540e2612ce8f4a",
-    "short_sha": "a4e1bb9",
-    "message": "refactor: 重构 JNA 解压任务 & 仅包含 5.13.0 - 5.19.1",
-    "created_at": "2026-10-28T12:18:35Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40686765119"
-  },
-  {
-    "id": 40683603818,
-    "sha": "61b25d828945c5bdb3216c5269139586f4c1220d",
-    "short_sha": "61b25d8",
-    "message": "Merge pull request #2145 from ZalithLauncher/fix/virgl-osmesa-framebuffer\n\nfix: VirGL 颜色缓冲改用真实分配的可写内存",
-    "created_at": "2026-10-28T11:54:45Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40683603818"
   }
 ]
