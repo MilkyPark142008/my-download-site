@@ -1,28 +1,28 @@
 {"run": {
-  "id": 50580234773,
+  "id": 50794671629,
   "name": "Check Codes",
-  "node_id": "WFR_kwLOIQeFGs8AAAALxtEiFQ",
-  "head_branch": "fix/log-window-recyclerview",
-  "head_sha": "ab16c601e629a62f42faa946bd9f540fb2e42b8c",
+  "node_id": "WFR_kwLOIQeFGs8AAAAL05kuDQ",
+  "head_branch": "feat/mod-list-search-display-name",
+  "head_sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
   "path": ".github/workflows/check-codes.yml",
-  "display_title": "fix: 使用 RecyclerView 重写游戏内日志窗口",
-  "run_number": 582,
+  "display_title": "feat: 模组列表搜索支持显示名、翻译名与远端标题",
+  "run_number": 593,
   "event": "pull_request",
   "status": "completed",
   "conclusion": "success",
   "workflow_id": 351611475,
-  "check_suite_id": 136680281428,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAf0seVVA",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50580234773",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50580234773",
+  "check_suite_id": 137240270773,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAf9ChXtQ",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794671629",
   "pull_requests": [
     {
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/2115",
-      "id": 5931910583,
-      "number": 2115,
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/2121",
+      "id": 5951259963,
+      "number": 2121,
       "head": {
-        "ref": "fix/log-window-recyclerview",
-        "sha": "ab16c601e629a62f42faa946bd9f540fb2e42b8c",
+        "ref": "feat/mod-list-search-display-name",
+        "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -31,7 +31,7 @@
       },
       "base": {
         "ref": "main",
-        "sha": "599cf8df6e7e23f029e9d038fded0d25765aca42",
+        "sha": "d2e6fea90f3928bbaacdfca04b16b222c0118ee3",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -40,8 +40,8 @@
       }
     }
   ],
-  "created_at": "2026-12-20T04:20:33Z",
-  "updated_at": "2026-12-20T04:21:57Z",
+  "created_at": "2026-12-21T11:53:03Z",
+  "updated_at": "2026-12-21T11:54:18Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -65,7 +65,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-12-20T04:20:33Z",
+  "run_started_at": "2026-12-21T11:53:03Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -87,19 +87,19 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50580234773/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50580234773/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/136680281428",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50580234773/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50580234773/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50580234773/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/137240270773",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/rerun",
   "previous_attempt_url": null,
   "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/351611475",
   "head_commit": {
-    "id": "ab16c601e629a62f42faa946bd9f540fb2e42b8c",
-    "tree_id": "d82363db54543b69cfe46de3b3f34175c1ce2870",
-    "message": "fix: 使用 RecyclerView 重写游戏内日志窗口",
-    "timestamp": "2026-12-20T04:01:49Z",
+    "id": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
+    "tree_id": "78230bda1c308698bb8e1060d4493a39e6736651",
+    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
+    "timestamp": "2026-12-21T11:52:28Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"

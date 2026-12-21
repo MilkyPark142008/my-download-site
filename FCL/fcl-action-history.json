@@ -1,5 +1,181 @@
 [
   {
+    "id": 50794671629,
+    "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
+    "short_sha": "cfd21b8",
+    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
+    "created_at": "2026-12-21T11:52:28Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794671629"
+  },
+  {
+    "id": 50794671530,
+    "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
+    "short_sha": "cfd21b8",
+    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
+    "created_at": "2026-12-21T11:52:28Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794671530"
+  },
+  {
+    "id": 50794598004,
+    "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
+    "short_sha": "cfd21b8",
+    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
+    "created_at": "2026-12-21T11:52:28Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794598004"
+  },
+  {
+    "id": 50794597876,
+    "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
+    "short_sha": "cfd21b8",
+    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
+    "created_at": "2026-12-21T11:52:28Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794597876"
+  },
+  {
+    "id": 50790814133,
+    "sha": "d46f55531f5fd49145a0ea47165f2a1263420362",
+    "short_sha": "d46f555",
+    "message": "optimize: 同步 HMCL #7528，支持 Last-Modified 条件请求\n\n- 仅有 Last-Modified 时也建立缓存，过期后用 If-Modified-Since 验证并在 304 时复用\n- 仅有 max-age 时在有效期内直接使用本地缓存，过期后重新请求并更新缓存\n- 兼容 Cache-Control 的 no-cache/no-store 与多值合并，继续优先使用 ETag\n- 缓存条目持久化过期时间，更新条目时保留相同哈希对应的缓存文件",
+    "created_at": "2026-12-21T11:28:27Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50790814133"
+  },
+  {
+    "id": 50790813208,
+    "sha": "d46f55531f5fd49145a0ea47165f2a1263420362",
+    "short_sha": "d46f555",
+    "message": "optimize: 同步 HMCL #7528，支持 Last-Modified 条件请求\n\n- 仅有 Last-Modified 时也建立缓存，过期后用 If-Modified-Since 验证并在 304 时复用\n- 仅有 max-age 时在有效期内直接使用本地缓存，过期后重新请求并更新缓存\n- 兼容 Cache-Control 的 no-cache/no-store 与多值合并，继续优先使用 ETag\n- 缓存条目持久化过期时间，更新条目时保留相同哈希对应的缓存文件",
+    "created_at": "2026-12-21T11:28:27Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50790813208"
+  },
+  {
+    "id": 50790797751,
+    "sha": "d46f55531f5fd49145a0ea47165f2a1263420362",
+    "short_sha": "d46f555",
+    "message": "optimize: 同步 HMCL #7528，支持 Last-Modified 条件请求\n\n- 仅有 Last-Modified 时也建立缓存，过期后用 If-Modified-Since 验证并在 304 时复用\n- 仅有 max-age 时在有效期内直接使用本地缓存，过期后重新请求并更新缓存\n- 兼容 Cache-Control 的 no-cache/no-store 与多值合并，继续优先使用 ETag\n- 缓存条目持久化过期时间，更新条目时保留相同哈希对应的缓存文件",
+    "created_at": "2026-12-21T11:28:27Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50790797751"
+  },
+  {
+    "id": 50790797596,
+    "sha": "d46f55531f5fd49145a0ea47165f2a1263420362",
+    "short_sha": "d46f555",
+    "message": "optimize: 同步 HMCL #7528，支持 Last-Modified 条件请求\n\n- 仅有 Last-Modified 时也建立缓存，过期后用 If-Modified-Since 验证并在 304 时复用\n- 仅有 max-age 时在有效期内直接使用本地缓存，过期后重新请求并更新缓存\n- 兼容 Cache-Control 的 no-cache/no-store 与多值合并，继续优先使用 ETag\n- 缓存条目持久化过期时间，更新条目时保留相同哈希对应的缓存文件",
+    "created_at": "2026-12-21T11:28:27Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50790797596"
+  },
+  {
+    "id": 50789878561,
+    "sha": "c46269dc0f9655068ca69dbd1bf00e09251158d5",
+    "short_sha": "c46269d",
+    "message": "optimize: 同步 HMCL #7470 与 #7476，减少模组更新检查流量\n\n- HttpRequest 文本响应默认请求 gzip\n- Modrinth 版本列表按游戏版本过滤，结果继续走本地缓存\n- CurseForge 更新检查批量匹配指纹、复用文件列表并按游戏版本与加载器过滤",
+    "created_at": "2026-12-21T11:22:23Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50789878561"
+  },
+  {
+    "id": 50789878552,
+    "sha": "c46269dc0f9655068ca69dbd1bf00e09251158d5",
+    "short_sha": "c46269d",
+    "message": "optimize: 同步 HMCL #7470 与 #7476，减少模组更新检查流量\n\n- HttpRequest 文本响应默认请求 gzip\n- Modrinth 版本列表按游戏版本过滤，结果继续走本地缓存\n- CurseForge 更新检查批量匹配指纹、复用文件列表并按游戏版本与加载器过滤",
+    "created_at": "2026-12-21T11:22:23Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50789878552"
+  },
+  {
+    "id": 50789858644,
+    "sha": "c46269dc0f9655068ca69dbd1bf00e09251158d5",
+    "short_sha": "c46269d",
+    "message": "optimize: 同步 HMCL #7470 与 #7476，减少模组更新检查流量\n\n- HttpRequest 文本响应默认请求 gzip\n- Modrinth 版本列表按游戏版本过滤，结果继续走本地缓存\n- CurseForge 更新检查批量匹配指纹、复用文件列表并按游戏版本与加载器过滤",
+    "created_at": "2026-12-21T11:22:23Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50789858644"
+  },
+  {
+    "id": 50789858289,
+    "sha": "c46269dc0f9655068ca69dbd1bf00e09251158d5",
+    "short_sha": "c46269d",
+    "message": "optimize: 同步 HMCL #7470 与 #7476，减少模组更新检查流量\n\n- HttpRequest 文本响应默认请求 gzip\n- Modrinth 版本列表按游戏版本过滤，结果继续走本地缓存\n- CurseForge 更新检查批量匹配指纹、复用文件列表并按游戏版本与加载器过滤",
+    "created_at": "2026-12-21T11:22:23Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50789858289"
+  },
+  {
+    "id": 50777647892,
+    "sha": "d2e6fea90f3928bbaacdfca04b16b222c0118ee3",
+    "short_sha": "d2e6fea",
+    "message": "fix: 使用 RecyclerView 重写游戏内日志窗口，优化日志输出性能 (#2115)\n\n* fix: 使用 RecyclerView 重写游戏内日志窗口\n\n* fix: 修复日志窗尾行跟随与祖先隐藏判断\n\n* fix: 日志行改用 TextView 并由 LogWindow 统一处理 autoTint",
+    "created_at": "2026-12-21T10:11:51Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50777647892"
+  },
+  {
+    "id": 50777647955,
+    "sha": "d2e6fea90f3928bbaacdfca04b16b222c0118ee3",
+    "short_sha": "d2e6fea",
+    "message": "fix: 使用 RecyclerView 重写游戏内日志窗口，优化日志输出性能 (#2115)\n\n* fix: 使用 RecyclerView 重写游戏内日志窗口\n\n* fix: 修复日志窗尾行跟随与祖先隐藏判断\n\n* fix: 日志行改用 TextView 并由 LogWindow 统一处理 autoTint",
+    "created_at": "2026-12-21T10:11:51Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50777647955"
+  },
+  {
+    "id": 50777434242,
+    "sha": "649e1620d4e6a65e2e154dd5b085d67e0de9d9a9",
+    "short_sha": "649e162",
+    "message": "fix: 日志行改用 TextView 并由 LogWindow 统一处理 autoTint",
+    "created_at": "2026-12-21T10:10:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50777434242"
+  },
+  {
+    "id": 50777434384,
+    "sha": "649e1620d4e6a65e2e154dd5b085d67e0de9d9a9",
+    "short_sha": "649e162",
+    "message": "fix: 日志行改用 TextView 并由 LogWindow 统一处理 autoTint",
+    "created_at": "2026-12-21T10:10:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50777434384"
+  },
+  {
+    "id": 50777423713,
+    "sha": "649e1620d4e6a65e2e154dd5b085d67e0de9d9a9",
+    "short_sha": "649e162",
+    "message": "fix: 日志行改用 TextView 并由 LogWindow 统一处理 autoTint",
+    "created_at": "2026-12-21T10:10:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50777423713"
+  },
+  {
+    "id": 50777423569,
+    "sha": "649e1620d4e6a65e2e154dd5b085d67e0de9d9a9",
+    "short_sha": "649e162",
+    "message": "fix: 日志行改用 TextView 并由 LogWindow 统一处理 autoTint",
+    "created_at": "2026-12-21T10:10:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50777423569"
+  },
+  {
+    "id": 50776930940,
+    "sha": "526238612eb45f195670c1999270522ed4c74afd",
+    "short_sha": "5262386",
+    "message": "fix: 修复日志窗尾行跟随与祖先隐藏判断",
+    "created_at": "2026-12-21T10:07:40Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50776930940"
+  },
+  {
+    "id": 50776931022,
+    "sha": "526238612eb45f195670c1999270522ed4c74afd",
+    "short_sha": "5262386",
+    "message": "fix: 修复日志窗尾行跟随与祖先隐藏判断",
+    "created_at": "2026-12-21T10:07:40Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50776931022"
+  },
+  {
+    "id": 50776921699,
+    "sha": "526238612eb45f195670c1999270522ed4c74afd",
+    "short_sha": "5262386",
+    "message": "fix: 修复日志窗尾行跟随与祖先隐藏判断",
+    "created_at": "2026-12-21T10:07:40Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50776921699"
+  },
+  {
+    "id": 50776921760,
+    "sha": "526238612eb45f195670c1999270522ed4c74afd",
+    "short_sha": "5262386",
+    "message": "fix: 修复日志窗尾行跟随与祖先隐藏判断",
+    "created_at": "2026-12-21T10:07:40Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50776921760"
+  },
+  {
     "id": 50580234773,
     "sha": "ab16c601e629a62f42faa946bd9f540fb2e42b8c",
     "short_sha": "ab16c60",
@@ -222,181 +398,5 @@
     "message": "fix: 修复模组列表选中行未勾选复选框与背景同色不可见 (#2108)\n\n* fix: 修复模组列表选中行未勾选复选框与背景同色不可见\n\n* fix: 修复模组列表选中行背景在暗色主题下取色错误\n\n---------\n\nCo-authored-by: ShirosakiMio <852468399@qq.com>",
     "created_at": "2026-12-16T04:23:16Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49717824834"
-  },
-  {
-    "id": 49717787045,
-    "sha": "66d43253cbe56b9805f7560acb80dd34336f13ff",
-    "short_sha": "66d4325",
-    "message": "fix: 修复模组列表选中行背景在暗色主题下取色错误",
-    "created_at": "2026-12-16T04:22:01Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49717787045"
-  },
-  {
-    "id": 49717787167,
-    "sha": "66d43253cbe56b9805f7560acb80dd34336f13ff",
-    "short_sha": "66d4325",
-    "message": "fix: 修复模组列表选中行背景在暗色主题下取色错误",
-    "created_at": "2026-12-16T04:22:01Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49717787167"
-  },
-  {
-    "id": 49716982278,
-    "sha": "5e941e5343a82e6fc5e610443fda9549ffa3bb0a",
-    "short_sha": "5e941e5",
-    "message": "fix: 崩溃页改用流式索引与虚拟化列表展示日志，修复长日志黑屏闪退 (#2109)",
-    "created_at": "2026-12-16T04:17:05Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49716982278"
-  },
-  {
-    "id": 49716982311,
-    "sha": "5e941e5343a82e6fc5e610443fda9549ffa3bb0a",
-    "short_sha": "5e941e5",
-    "message": "fix: 崩溃页改用流式索引与虚拟化列表展示日志，修复长日志黑屏闪退 (#2109)",
-    "created_at": "2026-12-16T04:17:05Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49716982311"
-  },
-  {
-    "id": 49442112273,
-    "sha": "9ec459d31140b5edb0b32124f6beacaa23fc26f1",
-    "short_sha": "9ec459d",
-    "message": "feat: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失 (#2063) (#2090)",
-    "created_at": "2026-12-15T01:53:25Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49442112273"
-  },
-  {
-    "id": 49441397787,
-    "sha": "edb7f961eab1ce55c6a6064c8e33ffe8d1ceaae7",
-    "short_sha": "edb7f96",
-    "message": "fix: 更新内置 MioLibPatcher，修复 oshi 7.x 初始化失败 (#2102) (#2103)\n\n游戏侧 classloader（Fabric Knot）不暴露 agent jar 里的类，LinuxLibcFunctions 的 clinit 注入仍引用补丁 jar 内的 OshiLibcFunctionsStub，执行时抛 NoClassDefFoundError，oshi 初始化失败并连带 AsyncParticles 触发崩溃。同步 MioLibPatcher 41e1512：桩方法改为 transform 时注入目标类自身，删除 OshiLibcFunctionsStub；同时更新内置 jar 与 sha1。",
-    "created_at": "2026-12-15T01:48:23Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49441397787"
-  },
-  {
-    "id": 49441371760,
-    "sha": "bdc1d25cd1a515ab3b53e0934eda18e69379611e",
-    "short_sha": "bdc1d25",
-    "message": "fix: 更新内置 MioLibPatcher，修复 oshi 7.x 初始化失败 (#2102)\n\n游戏侧 classloader（Fabric Knot）不暴露 agent jar 里的类，LinuxLibcFunctions 的 clinit 注入仍引用补丁 jar 内的 OshiLibcFunctionsStub，执行时抛 NoClassDefFoundError，oshi 初始化失败并连带 AsyncParticles 触发崩溃。同步 MioLibPatcher 41e1512：桩方法改为 transform 时注入目标类自身，删除 OshiLibcFunctionsStub；同时更新内置 jar 与 sha1。",
-    "created_at": "2026-12-15T01:47:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49441371760"
-  },
-  {
-    "id": 49441365139,
-    "sha": "bdc1d25cd1a515ab3b53e0934eda18e69379611e",
-    "short_sha": "bdc1d25",
-    "message": "fix: 更新内置 MioLibPatcher，修复 oshi 7.x 初始化失败 (#2102)\n\n游戏侧 classloader（Fabric Knot）不暴露 agent jar 里的类，LinuxLibcFunctions 的 clinit 注入仍引用补丁 jar 内的 OshiLibcFunctionsStub，执行时抛 NoClassDefFoundError，oshi 初始化失败并连带 AsyncParticles 触发崩溃。同步 MioLibPatcher 41e1512：桩方法改为 transform 时注入目标类自身，删除 OshiLibcFunctionsStub；同时更新内置 jar 与 sha1。",
-    "created_at": "2026-12-15T01:47:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49441365139"
-  },
-  {
-    "id": 49440963410,
-    "sha": "930a8eef4f6ed5eca8e2b0058f3e02e8f7718754",
-    "short_sha": "930a8ee",
-    "message": "Merge pull request #2095 from FCL-Team/fix/miolibpatcher-messagebuffer\n\nfix: 内置 MioLibPatcher 回退 msgpack 的 Android 判定，修复 MTR 4.0.5 崩溃 (#2094)",
-    "created_at": "2026-12-15T01:45:17Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49440963410"
-  },
-  {
-    "id": 49440891299,
-    "sha": "5d555f25bc67bb945ad5972c70dce7faef7e998b",
-    "short_sha": "5d555f2",
-    "message": "Merge pull request #2092 from FCL-Team/weblate-foldcraftlauncher-fcl\n\nchore(l10n): update translations",
-    "created_at": "2026-12-15T01:44:49Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49440891299"
-  },
-  {
-    "id": 49279601642,
-    "sha": "62c3f9bc284169c27ec378630b30566ca3d805af",
-    "short_sha": "62c3f9b",
-    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖",
-    "created_at": "2026-12-14T11:50:22Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49279601642"
-  },
-  {
-    "id": 49279601779,
-    "sha": "62c3f9bc284169c27ec378630b30566ca3d805af",
-    "short_sha": "62c3f9b",
-    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖",
-    "created_at": "2026-12-14T11:50:22Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49279601779"
-  },
-  {
-    "id": 49279576316,
-    "sha": "62c3f9bc284169c27ec378630b30566ca3d805af",
-    "short_sha": "62c3f9b",
-    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖",
-    "created_at": "2026-12-14T11:50:22Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49279576316"
-  },
-  {
-    "id": 49279576317,
-    "sha": "62c3f9bc284169c27ec378630b30566ca3d805af",
-    "short_sha": "62c3f9b",
-    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖",
-    "created_at": "2026-12-14T11:50:22Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49279576317"
-  },
-  {
-    "id": 41082818872,
-    "sha": "5e4d584cc205655be77415820945bb7b712929c6",
-    "short_sha": "5e4d584",
-    "message": "fix: 键盘开关状态随输入法真实显隐自动同步，修复经输入法内按键收起后再次呼出需点两次\n\n- API 30+ 按系统 insets 真值判断键盘可见性；旧版本用可视区域高度估算（与 JVMActivity 平推同源同阈，adjustResize 下必然收缩）\n- 布局回调轮询同步：键盘真实出现过之后又消失且有焦点时，认定输入法自行收起，走统一清理（清空、隐藏、焦点与指针捕获还给游戏视图）\n- imeSeenVisible 闩锁防呼出动画期间误判，呼出请求时重置",
-    "created_at": "2026-10-30T15:38:16Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41082818872"
-  },
-  {
-    "id": 41082818889,
-    "sha": "5e4d584cc205655be77415820945bb7b712929c6",
-    "short_sha": "5e4d584",
-    "message": "fix: 键盘开关状态随输入法真实显隐自动同步，修复经输入法内按键收起后再次呼出需点两次\n\n- API 30+ 按系统 insets 真值判断键盘可见性；旧版本用可视区域高度估算（与 JVMActivity 平推同源同阈，adjustResize 下必然收缩）\n- 布局回调轮询同步：键盘真实出现过之后又消失且有焦点时，认定输入法自行收起，走统一清理（清空、隐藏、焦点与指针捕获还给游戏视图）\n- imeSeenVisible 闩锁防呼出动画期间误判，呼出请求时重置",
-    "created_at": "2026-10-30T15:38:16Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41082818889"
-  },
-  {
-    "id": 41073341163,
-    "sha": "20b79c9acbfb558fe7c763e2bf9d32c8760be1a0",
-    "short_sha": "20b79c9",
-    "message": "fix: 绑定控件组显隐对话框在小屏横屏下按钮被挤出屏幕、亮色模式下拉文字看不清（#1982）\n\n- 列表区由固定 320dp 改为 0dp + layout_weight，内容少时收紧、超出屏幕时由 LinearLayout 收缩列表区，确认/取消按钮始终可见\n- 允许返回键关闭对话框，避免被困\n- 条目 FCLSpinner 关闭 auto_text_tint，与同类 FCLDialog 一致继承默认文字色，修复亮色模式下文字与白底对比不足",
-    "created_at": "2026-10-30T14:36:48Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41073341163"
-  },
-  {
-    "id": 41072205125,
-    "sha": "d0488a25a383f095d017e1ad4a5add2a68f932f7",
-    "short_sha": "d0488a2",
-    "message": "refactor: 放大镜迁移至 Kotlin，修复平移死区与可见性细节\n\n- 按项目惯例将 InputMagnifierView 迁移为 Kotlin\n- 修复低分辨率帧下取样区域被钉死在整帧适配的死区：zoom=1 为整帧概览，\n  任何放大立即裁切且可平移（区域 = 视口 × fitScale ÷ zoom，等比不拉伸）\n- 平移加 0.5 阻尼，小窗口内更易定位\n- 放大镜画面回读按 33ms 节流，打开时强制捕获\n- 描边改走 foreground 绘制（background 描边会被 viewport 画面盖住），\n  白色 3dp 圆角边框提示当前为放大画面\n- 手动打开放大镜时重置 dismissedForInput，避免输入法动画抖动将其自动收回\n- 移除搜索图标被运行时覆盖的 tint",
-    "created_at": "2026-10-30T14:29:41Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41072205125"
-  },
-  {
-    "id": 41072205126,
-    "sha": "d0488a25a383f095d017e1ad4a5add2a68f932f7",
-    "short_sha": "d0488a2",
-    "message": "refactor: 放大镜迁移至 Kotlin，修复平移死区与可见性细节\n\n- 按项目惯例将 InputMagnifierView 迁移为 Kotlin\n- 修复低分辨率帧下取样区域被钉死在整帧适配的死区：zoom=1 为整帧概览，\n  任何放大立即裁切且可平移（区域 = 视口 × fitScale ÷ zoom，等比不拉伸）\n- 平移加 0.5 阻尼，小窗口内更易定位\n- 放大镜画面回读按 33ms 节流，打开时强制捕获\n- 描边改走 foreground 绘制（background 描边会被 viewport 画面盖住），\n  白色 3dp 圆角边框提示当前为放大画面\n- 手动打开放大镜时重置 dismissedForInput，避免输入法动画抖动将其自动收回\n- 移除搜索图标被运行时覆盖的 tint",
-    "created_at": "2026-10-30T14:29:41Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41072205126"
-  },
-  {
-    "id": 41049276141,
-    "sha": "0b0e1ac8ae53ef65767c8f7e781fcb2ce0302611",
-    "short_sha": "0b0e1ac",
-    "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
-    "created_at": "2026-10-30T11:33:35Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049276141"
-  },
-  {
-    "id": 41049275858,
-    "sha": "0b0e1ac8ae53ef65767c8f7e781fcb2ce0302611",
-    "short_sha": "0b0e1ac",
-    "message": "fix: 游戏自定义分辨率过小时，放大镜画面被拉伸",
-    "created_at": "2026-10-30T11:33:35Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41049275858"
-  },
-  {
-    "id": 41040704640,
-    "sha": "d7af735a3077e62b7b0bb91c1ba35a7d6676381a",
-    "short_sha": "d7af735",
-    "message": "feat: 输入法遮挡画面时提供放大镜窗口",
-    "created_at": "2026-10-30T10:25:19Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/41040704640"
   }
 ]
