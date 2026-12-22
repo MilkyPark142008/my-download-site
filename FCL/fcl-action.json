@@ -1,28 +1,28 @@
 {"run": {
-  "id": 50794671629,
-  "name": "Check Codes",
-  "node_id": "WFR_kwLOIQeFGs8AAAAL05kuDQ",
-  "head_branch": "feat/mod-list-search-display-name",
-  "head_sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
-  "path": ".github/workflows/check-codes.yml",
-  "display_title": "feat: 模组列表搜索支持显示名、翻译名与远端标题",
-  "run_number": 593,
-  "event": "pull_request",
+  "id": 50956451961,
+  "name": "Sync version map",
+  "node_id": "WFR_kwLOIQeFGs8AAAAL3T3AeQ",
+  "head_branch": "main",
+  "head_sha": "51e3838ab305b463dadb2085f63622428740a922",
+  "path": ".github/workflows/sync-version-map.yml",
+  "display_title": "Update version_map.json",
+  "run_number": 17,
+  "event": "push",
   "status": "completed",
   "conclusion": "success",
-  "workflow_id": 351611475,
-  "check_suite_id": 137240270773,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAf9ChXtQ",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794671629",
+  "workflow_id": 383183163,
+  "check_suite_id": 137670940587,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAgDdPXqw",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50956451961",
   "pull_requests": [
     {
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/2121",
-      "id": 5951259963,
-      "number": 2121,
+      "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher/pulls/364",
+      "id": 4452442002,
+      "number": 364,
       "head": {
-        "ref": "feat/mod-list-search-display-name",
-        "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
+        "ref": "main",
+        "sha": "51e3838ab305b463dadb2085f63622428740a922",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -31,17 +31,63 @@
       },
       "base": {
         "ref": "main",
-        "sha": "d2e6fea90f3928bbaacdfca04b16b222c0118ee3",
+        "sha": "97dc0f6c4a5f5fada8b86aa68e1e9d4b189d1b25",
+        "repo": {
+          "id": 1026321990,
+          "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher/pulls/37",
+      "id": 4452270030,
+      "number": 37,
+      "head": {
+        "ref": "main",
+        "sha": "51e3838ab305b463dadb2085f63622428740a922",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
           "name": "FoldCraftLauncher"
         }
+      },
+      "base": {
+        "ref": "main",
+        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
+        "repo": {
+          "id": 1335592322,
+          "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher/pulls/400",
+      "id": 4451484148,
+      "number": 400,
+      "head": {
+        "ref": "main",
+        "sha": "51e3838ab305b463dadb2085f63622428740a922",
+        "repo": {
+          "id": 554140954,
+          "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      },
+      "base": {
+        "ref": "main",
+        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
+        "repo": {
+          "id": 835628097,
+          "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
       }
     }
   ],
-  "created_at": "2026-12-21T11:53:03Z",
-  "updated_at": "2026-12-21T11:54:18Z",
+  "created_at": "2026-12-22T02:42:43Z",
+  "updated_at": "2026-12-22T02:43:16Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -65,7 +111,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-12-21T11:53:03Z",
+  "run_started_at": "2026-12-22T02:42:43Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -87,19 +133,19 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/137240270773",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50794671629/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/137670940587",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/rerun",
   "previous_attempt_url": null,
-  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/351611475",
+  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/383183163",
   "head_commit": {
-    "id": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
-    "tree_id": "78230bda1c308698bb8e1060d4493a39e6736651",
-    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
-    "timestamp": "2026-12-21T11:52:28Z",
+    "id": "51e3838ab305b463dadb2085f63622428740a922",
+    "tree_id": "f43f89494b35086b6b21036caab7b06d30fd8b09",
+    "message": "Update version_map.json",
+    "timestamp": "2026-12-22T02:42:37Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"
