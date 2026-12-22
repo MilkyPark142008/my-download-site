@@ -1,5 +1,29 @@
 [
   {
+    "id": 51191098776,
+    "sha": "41fa68ea62e9ac913a3a6ba0bc6c81c0bb62aa83",
+    "short_sha": "41fa68e",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-22T22:51:37Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51191098776"
+  },
+  {
+    "id": 51191032777,
+    "sha": "41fa68ea62e9ac913a3a6ba0bc6c81c0bb62aa83",
+    "short_sha": "41fa68e",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-22T22:51:37Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51191032777"
+  },
+  {
+    "id": 51191032718,
+    "sha": "41fa68ea62e9ac913a3a6ba0bc6c81c0bb62aa83",
+    "short_sha": "41fa68e",
+    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 34.4% (566 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2026-12-22T22:51:37Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51191032718"
+  },
+  {
     "id": 50978238016,
     "sha": "9ff63e5ab39233c461098c5b21f743ea8e22ca1c",
     "short_sha": "9ff63e5",
@@ -374,29 +398,5 @@
     "message": "fix: 完善皮肤预览 EGL 重建与渲染线程状态管理\n\n- EGL 重建放在渲染线程内完成，swap 失败立即重建，尺寸变化也触发恢复\n\n- EGL 与帧循环状态移入 RenderWorker，避免重建/销毁时共享字段互相干扰\n\n- 恢复路径不再同步停止渲染线程，避免阻塞 UI 线程\n\n- MainUI.onResume 用 isAttachedToWindow 排除非当前页",
     "created_at": "2026-12-19T02:33:02Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50432295364"
-  },
-  {
-    "id": 50430730411,
-    "sha": "34bf3e43cdc3af9350b546e8fe29d3064ecafcb7",
-    "short_sha": "34bf3e4",
-    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖 (#2107)",
-    "created_at": "2026-12-19T02:18:02Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50430730411"
-  },
-  {
-    "id": 50430730398,
-    "sha": "34bf3e43cdc3af9350b546e8fe29d3064ecafcb7",
-    "short_sha": "34bf3e4",
-    "message": "fix: 修复下载详情页请求失败时错误状态被加载状态覆盖 (#2107)",
-    "created_at": "2026-12-19T02:18:02Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50430730398"
-  },
-  {
-    "id": 49982533179,
-    "sha": "7cea99f7562eb2cb5feba3bdcd52e0d0c85acbab",
-    "short_sha": "7cea99f",
-    "message": "Update version_map.json",
-    "created_at": "2026-12-17T05:17:54Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/49982533179"
   }
 ]
