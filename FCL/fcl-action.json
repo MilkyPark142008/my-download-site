@@ -1,28 +1,28 @@
 {"run": {
-  "id": 50956451961,
-  "name": "Sync version map",
-  "node_id": "WFR_kwLOIQeFGs8AAAAL3T3AeQ",
-  "head_branch": "main",
-  "head_sha": "51e3838ab305b463dadb2085f63622428740a922",
-  "path": ".github/workflows/sync-version-map.yml",
-  "display_title": "Update version_map.json",
-  "run_number": 17,
-  "event": "push",
+  "id": 50978238016,
+  "name": "Check Codes",
+  "node_id": "WFR_kwLOIQeFGs8AAAAL3oouQA",
+  "head_branch": "fix/2122-download-page-pagination",
+  "head_sha": "9ff63e5ab39233c461098c5b21f743ea8e22ca1c",
+  "path": ".github/workflows/check-codes.yml",
+  "display_title": "fix: 修复下载页切换后分页状态与结果错乱 (#2122)",
+  "run_number": 598,
+  "event": "pull_request",
   "status": "completed",
   "conclusion": "success",
-  "workflow_id": 383183163,
-  "check_suite_id": 137670940587,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAgDdPXqw",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50956451961",
+  "workflow_id": 351611475,
+  "check_suite_id": 137728785935,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAgEUZ-Dw",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50978238016",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50978238016",
   "pull_requests": [
     {
-      "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher/pulls/364",
-      "id": 4452442002,
-      "number": 364,
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/2124",
+      "id": 5967935590,
+      "number": 2124,
       "head": {
-        "ref": "main",
-        "sha": "51e3838ab305b463dadb2085f63622428740a922",
+        "ref": "fix/2122-download-page-pagination",
+        "sha": "9ff63e5ab39233c461098c5b21f743ea8e22ca1c",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -31,63 +31,17 @@
       },
       "base": {
         "ref": "main",
-        "sha": "97dc0f6c4a5f5fada8b86aa68e1e9d4b189d1b25",
-        "repo": {
-          "id": 1026321990,
-          "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher",
-          "name": "FoldCraftLauncher"
-        }
-      }
-    },
-    {
-      "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher/pulls/37",
-      "id": 4452270030,
-      "number": 37,
-      "head": {
-        "ref": "main",
-        "sha": "51e3838ab305b463dadb2085f63622428740a922",
+        "sha": "8756404718b34241f496241bc701540615974995",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
-          "name": "FoldCraftLauncher"
-        }
-      },
-      "base": {
-        "ref": "main",
-        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
-        "repo": {
-          "id": 1335592322,
-          "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher",
-          "name": "FoldCraftLauncher"
-        }
-      }
-    },
-    {
-      "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher/pulls/400",
-      "id": 4451484148,
-      "number": 400,
-      "head": {
-        "ref": "main",
-        "sha": "51e3838ab305b463dadb2085f63622428740a922",
-        "repo": {
-          "id": 554140954,
-          "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
-          "name": "FoldCraftLauncher"
-        }
-      },
-      "base": {
-        "ref": "main",
-        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
-        "repo": {
-          "id": 835628097,
-          "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher",
           "name": "FoldCraftLauncher"
         }
       }
     }
   ],
-  "created_at": "2026-12-22T02:42:43Z",
-  "updated_at": "2026-12-22T02:43:16Z",
+  "created_at": "2026-12-22T05:08:45Z",
+  "updated_at": "2026-12-22T05:10:15Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -111,7 +65,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-12-22T02:42:43Z",
+  "run_started_at": "2026-12-22T05:08:45Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -133,19 +87,19 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/137670940587",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50956451961/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50978238016/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50978238016/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/137728785935",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50978238016/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50978238016/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/50978238016/rerun",
   "previous_attempt_url": null,
-  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/383183163",
+  "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/351611475",
   "head_commit": {
-    "id": "51e3838ab305b463dadb2085f63622428740a922",
-    "tree_id": "f43f89494b35086b6b21036caab7b06d30fd8b09",
-    "message": "Update version_map.json",
-    "timestamp": "2026-12-22T02:42:37Z",
+    "id": "9ff63e5ab39233c461098c5b21f743ea8e22ca1c",
+    "tree_id": "9418a22ae3cfcc60194165647ef5dd5fd8e4a698",
+    "message": "fix: 修复下载页切换后分页状态与结果错乱 (#2122)",
+    "timestamp": "2026-12-22T05:08:30Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"
