@@ -1,5 +1,21 @@
 [
   {
+    "id": 51456073523,
+    "sha": "88676851187f97aa1880b2cbde0cfa2b73d29fac",
+    "short_sha": "8867685",
+    "message": "Merge pull request #2484 from zzy89216-gif/fix/path-traversal\n\nfix: prevent path traversal in modpack and JRE extraction",
+    "created_at": "2026-12-23T22:43:41Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51456073523"
+  },
+  {
+    "id": 51416549069,
+    "sha": "41ab87857f99d71123e4f7d89b3c4c4eaaaae1aa",
+    "short_sha": "41ab878",
+    "message": "feat: 版本识别与版本名检查实时避让正在安装的目标版本\n\n- 任务流执行器进入终态回调前先注销注册，任务收尾主动发起的版本刷新可正常识别新版本\n- VersionsManager 刷新时跳过当前任务流正在安装的目标版本（路径与名称协同判断）\n- 重命名、复制、安装、修改版本等名称合法性检查实时避让正在安装的目标版本名称",
+    "created_at": "2026-12-23T19:15:55Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51416549069"
+  },
+  {
     "id": 50904606584,
     "sha": "8b4ce4466a736f1afb8d5d3b0d28434a0df23f1f",
     "short_sha": "8b4ce44",
@@ -198,22 +214,6 @@
     "message": "上传 AGENTS.md",
     "created_at": "2026-12-18T07:07:22Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50245506219"
-  },
-  {
-    "id": 49972112560,
-    "sha": "1b7ba74cbbf0993dc444ab5640d95ac1de82bb3f",
-    "short_sha": "1b7ba74",
-    "message": "Fix Freedreno framebuffer alignment",
-    "created_at": "2026-12-17T03:56:32Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/49972112560"
-  },
-  {
-    "id": 49750880770,
-    "sha": "d089f8aeaed0498554f9736502eb3bbd1d6764b6",
-    "short_sha": "d089f8a",
-    "message": "Upgrade Mesa and Turnip to 26.3.2 with EGL Gallium bridges\n\nPackage the four-ABI Mesa AAR with Zink, VirGL and Freedreno. Normalize renderer and plugin driver selection, preserve UUIDs and legacy OSMesa support, and integrate EGL/vtest presentation with GLFW and SDL.\n\nValidated four-ABI native builds, both LWJGL builds, six renderer environment tests, and the signed arm64 debug APK.",
-    "created_at": "2026-12-16T08:11:14Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/49750880770"
   },
   {
     "id": 41060394940,
