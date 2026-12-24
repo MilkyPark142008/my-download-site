@@ -1,5 +1,29 @@
 [
   {
+    "id": 51605474617,
+    "sha": "54846d000bd4c512f1818a26744e9d53e2a55873",
+    "short_sha": "54846d0",
+    "message": "feat: 下载引擎慢速源检测、末源受限重连与宽松断点续传\n\n- 单连接滑窗速率监控（5s 窗口）：主判据 ETA > max(64, 2×并发上限)×文件大小÷带宽峰值，\n  兜底绝对时长墙 max(文件大小÷100KiB/s, 90s) 不封顶\n- 带宽水平代理：DownloadStats 新增带 TTL 的滑动窗口峰值（WindowedPeak，75s 过期）\n- 有备用源时判慢即换源（不消耗重试次数）；最后一源判慢则受限重连\n  （至多 2 次、消耗重试次数，耗尽后撤防保底）\n- 宽松断点续传：sha1 已知的文件免 If-Range、206 只看字节区间自洽，\n  由落盘哈希校验最终兜底",
+    "created_at": "2026-12-24T14:32:19Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51605474617"
+  },
+  {
+    "id": 51553301156,
+    "sha": "be191e5d7c318ce0d8bb99ece44e6d91d7dadd79",
+    "short_sha": "be191e5",
+    "message": "合并拉取请求 #2488\n\nfix: 陀螺仪按 dT 积分转角并修正采样率单位",
+    "created_at": "2026-12-24T09:14:23Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51553301156"
+  },
+  {
+    "id": 51553048180,
+    "sha": "e3209b0c2a387f3581f2b061321c42477b9e7f13",
+    "short_sha": "e3209b0",
+    "message": "fix: 陀螺仪增量补齐量纲换算，时间戳哨兵改用标志位",
+    "created_at": "2026-12-24T09:09:00Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51553048180"
+  },
+  {
     "id": 51456073523,
     "sha": "88676851187f97aa1880b2cbde0cfa2b73d29fac",
     "short_sha": "8867685",
@@ -374,29 +398,5 @@
     "message": "feat: 输入时提供游戏画面放大镜",
     "created_at": "2026-10-29T09:47:33Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40852591406"
-  },
-  {
-    "id": 40833460630,
-    "sha": "115cd7536299f3f482da5e6ffd0d439d363a24f7",
-    "short_sha": "115cd75",
-    "message": "oops: 忘给调试代码去掉了，我是🐖",
-    "created_at": "2026-10-29T07:07:46Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40833460630"
-  },
-  {
-    "id": 40831209157,
-    "sha": "1c69578edf071da0390d29af76e7bd4707d3a52a",
-    "short_sha": "1c69578",
-    "message": "Merge pull request #2148 from ZalithLauncher/feat/splash-welcome\n\nfeat: 首次打开启动器时进入欢迎页面",
-    "created_at": "2026-10-29T06:46:02Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40831209157"
-  },
-  {
-    "id": 40831038856,
-    "sha": "ed2dbd0651d54f1b9196b3c264151ccb9fc67ae5",
-    "short_sha": "ed2dbd0",
-    "message": "Merge pull request #2115 from ZalithLauncher/fix/tls-compromised-ca-keys\n\nfix: 封锁已泄露的 eMudhra CA 公钥，加固进程级 TLS 校验",
-    "created_at": "2026-10-29T06:44:26Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40831038856"
   }
 ]
