@@ -127,8 +127,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvet
             <div class="setting-item">
                 <label>下载源</label>
                 <select id="mirrorSelect">
-                    <option value="https://ghfast.top/">Ghfast 镜像（推荐）</option>
                     <option value="https://gh-proxy.com/">Gh-Proxy 镜像</option>
+                    
                     <option value="https://ghproxy.net/">Ghproxy 镜像</option>
                     <option value="">空</option>
                     <option value="">空</option>
@@ -184,8 +184,8 @@ function renderDownloadCards(e,t){if(!e||0===e.length)return'<div class="no-asse
         function toggleMenu(){const e=document.getElementById('sideMenu'),t=document.getElementById('menuToggle');e&&e.classList.toggle('active'),t&&t.classList.toggle('active')}
 
         async function pingAll(){
-            const m=['https://ghfast.top/','https://gh-proxy.com/','https://ghproxy.net/','https://gitproxy.click/','https://github.moeyy.xyz/','https://gh.llkk.cc/','https://gh.con.sh/',''];
-            const n=['Ghfast','Gh-Proxy','Ghproxy','GitProxy','moeyy','7ED','Wget','直连'];
+            const m=['https://gh-proxy.com/','https://ghproxy.net/',''];
+            const n=['Gh-Proxy','Ghproxy','直连'];
             const b=document.getElementById('pingBtn'),d=document.getElementById('pingResults');
             b.disabled=true;b.textContent='测速中...';d.innerHTML='';
             for(let i=0;i<m.length;i++){
