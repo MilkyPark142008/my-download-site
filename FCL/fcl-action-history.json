@@ -1,5 +1,125 @@
 [
   {
+    "id": 51901983367,
+    "sha": "b39b64cbad0b07b91aad204378d80b35c1014edc",
+    "short_sha": "b39b64c",
+    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题 (#2121)\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
+    "created_at": "2026-12-26T05:18:22Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51901983367"
+  },
+  {
+    "id": 51901983181,
+    "sha": "b39b64cbad0b07b91aad204378d80b35c1014edc",
+    "short_sha": "b39b64c",
+    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题 (#2121)\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
+    "created_at": "2026-12-26T05:18:22Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51901983181"
+  },
+  {
+    "id": 51900260219,
+    "sha": "6936c5c9ba88450ab2a24cd89affb76705a59c22",
+    "short_sha": "6936c5c",
+    "message": "fix: 刷新搜索后台加载后的缓存行\n\n远端信息在条目离开屏幕后加载完成时，同步更新已绑定行并通过 notifyItemChanged 让 RecyclerView 复用缓存中的行重新绑定，避免显示名停留在本地名称。",
+    "created_at": "2026-12-26T05:02:00Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51900260219"
+  },
+  {
+    "id": 51900260228,
+    "sha": "6936c5c9ba88450ab2a24cd89affb76705a59c22",
+    "short_sha": "6936c5c",
+    "message": "fix: 刷新搜索后台加载后的缓存行\n\n远端信息在条目离开屏幕后加载完成时，同步更新已绑定行并通过 notifyItemChanged 让 RecyclerView 复用缓存中的行重新绑定，避免显示名停留在本地名称。",
+    "created_at": "2026-12-26T05:02:00Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51900260228"
+  },
+  {
+    "id": 51900255074,
+    "sha": "6936c5c9ba88450ab2a24cd89affb76705a59c22",
+    "short_sha": "6936c5c",
+    "message": "fix: 刷新搜索后台加载后的缓存行\n\n远端信息在条目离开屏幕后加载完成时，同步更新已绑定行并通过 notifyItemChanged 让 RecyclerView 复用缓存中的行重新绑定，避免显示名停留在本地名称。",
+    "created_at": "2026-12-26T05:02:00Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51900255074"
+  },
+  {
+    "id": 51900255079,
+    "sha": "6936c5c9ba88450ab2a24cd89affb76705a59c22",
+    "short_sha": "6936c5c",
+    "message": "fix: 刷新搜索后台加载后的缓存行\n\n远端信息在条目离开屏幕后加载完成时，同步更新已绑定行并通过 notifyItemChanged 让 RecyclerView 复用缓存中的行重新绑定，避免显示名停留在本地名称。",
+    "created_at": "2026-12-26T05:02:00Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51900255079"
+  },
+  {
+    "id": 51900064365,
+    "sha": "31b762092e30662a5ca35aa97e81ea1e8fbd7551",
+    "short_sha": "31b7620",
+    "message": "fix: 修复模组列表远端标题搜索与正则匹配\n\n- 搜索时在后台解析未加载的远端信息，命中当前查询后增量补入结果\n- 远端查询结果统一在 UI 线程写回，取消时保留 CancellationException\n- 搜索名称显式包含远端标题，修复带中文前缀时锚定正则失配\n- 搜索变化或页面离开时取消后台查询，重新附着后恢复",
+    "created_at": "2026-12-26T05:00:18Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51900064365"
+  },
+  {
+    "id": 51900064384,
+    "sha": "31b762092e30662a5ca35aa97e81ea1e8fbd7551",
+    "short_sha": "31b7620",
+    "message": "fix: 修复模组列表远端标题搜索与正则匹配\n\n- 搜索时在后台解析未加载的远端信息，命中当前查询后增量补入结果\n- 远端查询结果统一在 UI 线程写回，取消时保留 CancellationException\n- 搜索名称显式包含远端标题，修复带中文前缀时锚定正则失配\n- 搜索变化或页面离开时取消后台查询，重新附着后恢复",
+    "created_at": "2026-12-26T05:00:18Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51900064384"
+  },
+  {
+    "id": 51900059546,
+    "sha": "31b762092e30662a5ca35aa97e81ea1e8fbd7551",
+    "short_sha": "31b7620",
+    "message": "fix: 修复模组列表远端标题搜索与正则匹配\n\n- 搜索时在后台解析未加载的远端信息，命中当前查询后增量补入结果\n- 远端查询结果统一在 UI 线程写回，取消时保留 CancellationException\n- 搜索名称显式包含远端标题，修复带中文前缀时锚定正则失配\n- 搜索变化或页面离开时取消后台查询，重新附着后恢复",
+    "created_at": "2026-12-26T05:00:18Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51900059546"
+  },
+  {
+    "id": 51900059554,
+    "sha": "31b762092e30662a5ca35aa97e81ea1e8fbd7551",
+    "short_sha": "31b7620",
+    "message": "fix: 修复模组列表远端标题搜索与正则匹配\n\n- 搜索时在后台解析未加载的远端信息，命中当前查询后增量补入结果\n- 远端查询结果统一在 UI 线程写回，取消时保留 CancellationException\n- 搜索名称显式包含远端标题，修复带中文前缀时锚定正则失配\n- 搜索变化或页面离开时取消后台查询，重新附着后恢复",
+    "created_at": "2026-12-26T05:00:18Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51900059554"
+  },
+  {
+    "id": 51898883169,
+    "sha": "264f42d6a71b3a012e32e7559c9e57c76a41ba52",
+    "short_sha": "264f42d",
+    "message": "fix: 修正触摸点击判定的手势起点、取消与越界处理",
+    "created_at": "2026-12-26T04:48:35Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51898883169"
+  },
+  {
+    "id": 51898883172,
+    "sha": "264f42d6a71b3a012e32e7559c9e57c76a41ba52",
+    "short_sha": "264f42d",
+    "message": "fix: 修正触摸点击判定的手势起点、取消与越界处理",
+    "created_at": "2026-12-26T04:48:35Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51898883172"
+  },
+  {
+    "id": 51898878812,
+    "sha": "264f42d6a71b3a012e32e7559c9e57c76a41ba52",
+    "short_sha": "264f42d",
+    "message": "fix: 修正触摸点击判定的手势起点、取消与越界处理",
+    "created_at": "2026-12-26T04:48:35Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51898878812"
+  },
+  {
+    "id": 51898878774,
+    "sha": "264f42d6a71b3a012e32e7559c9e57c76a41ba52",
+    "short_sha": "264f42d",
+    "message": "fix: 修正触摸点击判定的手势起点、取消与越界处理",
+    "created_at": "2026-12-26T04:48:35Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51898878774"
+  },
+  {
+    "id": 51897238699,
+    "sha": "3053f784dc6ca06a04412b37bcd89d896d6fad6a",
+    "short_sha": "3053f78",
+    "message": "Merge pull request #2125 from FCL-Team/weblate-foldcraftlauncher-fcl\n\nchore(l10n): update translations",
+    "created_at": "2026-12-26T04:32:45Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51897238699"
+  },
+  {
     "id": 51313134359,
     "sha": "9f5d81d98fbd223355c4856a2e9a7bcfd652d80d",
     "short_sha": "9f5d81d",
@@ -278,125 +398,5 @@
     "message": "1.3.5.4",
     "created_at": "2026-12-22T02:29:41Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50954484255"
-  },
-  {
-    "id": 50954484317,
-    "sha": "aecdab46a51c437103f156d77ea2faf3718874f3",
-    "short_sha": "aecdab4",
-    "message": "1.3.5.4",
-    "created_at": "2026-12-22T02:29:41Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50954484317"
-  },
-  {
-    "id": 50954044501,
-    "sha": "bd9db941c9a2c315d1b63a19f1111c9cca4f5f60",
-    "short_sha": "bd9db94",
-    "message": "更新内置游戏版本数据",
-    "created_at": "2026-12-22T02:27:01Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50954044501"
-  },
-  {
-    "id": 50794671629,
-    "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
-    "short_sha": "cfd21b8",
-    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
-    "created_at": "2026-12-21T11:52:28Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794671629"
-  },
-  {
-    "id": 50794671530,
-    "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
-    "short_sha": "cfd21b8",
-    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
-    "created_at": "2026-12-21T11:52:28Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794671530"
-  },
-  {
-    "id": 50794598004,
-    "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
-    "short_sha": "cfd21b8",
-    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
-    "created_at": "2026-12-21T11:52:28Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794598004"
-  },
-  {
-    "id": 50794597876,
-    "sha": "cfd21b8f6ffd7c70a176341f8057ffd433b058d1",
-    "short_sha": "cfd21b8",
-    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
-    "created_at": "2026-12-21T11:52:28Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50794597876"
-  },
-  {
-    "id": 50790814133,
-    "sha": "d46f55531f5fd49145a0ea47165f2a1263420362",
-    "short_sha": "d46f555",
-    "message": "optimize: 同步 HMCL #7528，支持 Last-Modified 条件请求\n\n- 仅有 Last-Modified 时也建立缓存，过期后用 If-Modified-Since 验证并在 304 时复用\n- 仅有 max-age 时在有效期内直接使用本地缓存，过期后重新请求并更新缓存\n- 兼容 Cache-Control 的 no-cache/no-store 与多值合并，继续优先使用 ETag\n- 缓存条目持久化过期时间，更新条目时保留相同哈希对应的缓存文件",
-    "created_at": "2026-12-21T11:28:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50790814133"
-  },
-  {
-    "id": 50790813208,
-    "sha": "d46f55531f5fd49145a0ea47165f2a1263420362",
-    "short_sha": "d46f555",
-    "message": "optimize: 同步 HMCL #7528，支持 Last-Modified 条件请求\n\n- 仅有 Last-Modified 时也建立缓存，过期后用 If-Modified-Since 验证并在 304 时复用\n- 仅有 max-age 时在有效期内直接使用本地缓存，过期后重新请求并更新缓存\n- 兼容 Cache-Control 的 no-cache/no-store 与多值合并，继续优先使用 ETag\n- 缓存条目持久化过期时间，更新条目时保留相同哈希对应的缓存文件",
-    "created_at": "2026-12-21T11:28:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50790813208"
-  },
-  {
-    "id": 50790797751,
-    "sha": "d46f55531f5fd49145a0ea47165f2a1263420362",
-    "short_sha": "d46f555",
-    "message": "optimize: 同步 HMCL #7528，支持 Last-Modified 条件请求\n\n- 仅有 Last-Modified 时也建立缓存，过期后用 If-Modified-Since 验证并在 304 时复用\n- 仅有 max-age 时在有效期内直接使用本地缓存，过期后重新请求并更新缓存\n- 兼容 Cache-Control 的 no-cache/no-store 与多值合并，继续优先使用 ETag\n- 缓存条目持久化过期时间，更新条目时保留相同哈希对应的缓存文件",
-    "created_at": "2026-12-21T11:28:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50790797751"
-  },
-  {
-    "id": 50790797596,
-    "sha": "d46f55531f5fd49145a0ea47165f2a1263420362",
-    "short_sha": "d46f555",
-    "message": "optimize: 同步 HMCL #7528，支持 Last-Modified 条件请求\n\n- 仅有 Last-Modified 时也建立缓存，过期后用 If-Modified-Since 验证并在 304 时复用\n- 仅有 max-age 时在有效期内直接使用本地缓存，过期后重新请求并更新缓存\n- 兼容 Cache-Control 的 no-cache/no-store 与多值合并，继续优先使用 ETag\n- 缓存条目持久化过期时间，更新条目时保留相同哈希对应的缓存文件",
-    "created_at": "2026-12-21T11:28:27Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50790797596"
-  },
-  {
-    "id": 50789878561,
-    "sha": "c46269dc0f9655068ca69dbd1bf00e09251158d5",
-    "short_sha": "c46269d",
-    "message": "optimize: 同步 HMCL #7470 与 #7476，减少模组更新检查流量\n\n- HttpRequest 文本响应默认请求 gzip\n- Modrinth 版本列表按游戏版本过滤，结果继续走本地缓存\n- CurseForge 更新检查批量匹配指纹、复用文件列表并按游戏版本与加载器过滤",
-    "created_at": "2026-12-21T11:22:23Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50789878561"
-  },
-  {
-    "id": 50789878552,
-    "sha": "c46269dc0f9655068ca69dbd1bf00e09251158d5",
-    "short_sha": "c46269d",
-    "message": "optimize: 同步 HMCL #7470 与 #7476，减少模组更新检查流量\n\n- HttpRequest 文本响应默认请求 gzip\n- Modrinth 版本列表按游戏版本过滤，结果继续走本地缓存\n- CurseForge 更新检查批量匹配指纹、复用文件列表并按游戏版本与加载器过滤",
-    "created_at": "2026-12-21T11:22:23Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50789878552"
-  },
-  {
-    "id": 50789858644,
-    "sha": "c46269dc0f9655068ca69dbd1bf00e09251158d5",
-    "short_sha": "c46269d",
-    "message": "optimize: 同步 HMCL #7470 与 #7476，减少模组更新检查流量\n\n- HttpRequest 文本响应默认请求 gzip\n- Modrinth 版本列表按游戏版本过滤，结果继续走本地缓存\n- CurseForge 更新检查批量匹配指纹、复用文件列表并按游戏版本与加载器过滤",
-    "created_at": "2026-12-21T11:22:23Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50789858644"
-  },
-  {
-    "id": 50789858289,
-    "sha": "c46269dc0f9655068ca69dbd1bf00e09251158d5",
-    "short_sha": "c46269d",
-    "message": "optimize: 同步 HMCL #7470 与 #7476，减少模组更新检查流量\n\n- HttpRequest 文本响应默认请求 gzip\n- Modrinth 版本列表按游戏版本过滤，结果继续走本地缓存\n- CurseForge 更新检查批量匹配指纹、复用文件列表并按游戏版本与加载器过滤",
-    "created_at": "2026-12-21T11:22:23Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50789858289"
-  },
-  {
-    "id": 50777647892,
-    "sha": "d2e6fea90f3928bbaacdfca04b16b222c0118ee3",
-    "short_sha": "d2e6fea",
-    "message": "fix: 使用 RecyclerView 重写游戏内日志窗口，优化日志输出性能 (#2115)\n\n* fix: 使用 RecyclerView 重写游戏内日志窗口\n\n* fix: 修复日志窗尾行跟随与祖先隐藏判断\n\n* fix: 日志行改用 TextView 并由 LogWindow 统一处理 autoTint",
-    "created_at": "2026-12-21T10:11:51Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/50777647892"
   }
 ]

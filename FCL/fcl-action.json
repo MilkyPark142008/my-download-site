@@ -1,28 +1,28 @@
 {"run": {
-  "id": 51313134359,
+  "id": 51901983367,
   "name": "Check Codes",
-  "node_id": "WFR_kwLOIQeFGs8AAAAL8oBLFw",
-  "head_branch": "feat/2053-touch-click-settings",
-  "head_sha": "9f5d81d98fbd223355c4856a2e9a7bcfd652d80d",
+  "node_id": "WFR_kwLOIQeFGs8AAAAMFZlqhw",
+  "head_branch": "main",
+  "head_sha": "b39b64cbad0b07b91aad204378d80b35c1014edc",
   "path": ".github/workflows/check-codes.yml",
-  "display_title": "feat: 触摸点击判定参数可配置",
-  "run_number": 606,
-  "event": "pull_request",
+  "display_title": "feat: 模组列表搜索支持显示名、翻译名与远端标题 (#2121)",
+  "run_number": 613,
+  "event": "push",
   "status": "completed",
   "conclusion": "success",
   "workflow_id": 351611475,
-  "check_suite_id": 138641092575,
-  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAgR6cv3w",
-  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51313134359",
-  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51313134359",
+  "check_suite_id": 140294442782,
+  "check_suite_node_id": "CS_kwDOIQeFGs8AAAAgqjNPHg",
+  "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51901983367",
+  "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/51901983367",
   "pull_requests": [
     {
-      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/pulls/2097",
-      "id": 5787757440,
-      "number": 2097,
+      "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher/pulls/364",
+      "id": 4452442002,
+      "number": 364,
       "head": {
-        "ref": "feat/2053-touch-click-settings",
-        "sha": "9f5d81d98fbd223355c4856a2e9a7bcfd652d80d",
+        "ref": "main",
+        "sha": "b39b64cbad0b07b91aad204378d80b35c1014edc",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
@@ -31,17 +31,63 @@
       },
       "base": {
         "ref": "main",
-        "sha": "c3080bb0f4df0207ef95754a6e850d160759d513",
+        "sha": "97dc0f6c4a5f5fada8b86aa68e1e9d4b189d1b25",
+        "repo": {
+          "id": 1026321990,
+          "url": "https://api.github.com/repos/A-Archives-and-Forks/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher/pulls/37",
+      "id": 4452270030,
+      "number": 37,
+      "head": {
+        "ref": "main",
+        "sha": "b39b64cbad0b07b91aad204378d80b35c1014edc",
         "repo": {
           "id": 554140954,
           "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
           "name": "FoldCraftLauncher"
         }
+      },
+      "base": {
+        "ref": "main",
+        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
+        "repo": {
+          "id": 1335592322,
+          "url": "https://api.github.com/repos/CiiLu/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher/pulls/400",
+      "id": 4451484148,
+      "number": 400,
+      "head": {
+        "ref": "main",
+        "sha": "b39b64cbad0b07b91aad204378d80b35c1014edc",
+        "repo": {
+          "id": 554140954,
+          "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
+      },
+      "base": {
+        "ref": "main",
+        "sha": "750a474268fcaf1b05bb9f2d3b9f13bdb988a886",
+        "repo": {
+          "id": 835628097,
+          "url": "https://api.github.com/repos/zhinghu/FoldCraftLauncher",
+          "name": "FoldCraftLauncher"
+        }
       }
     }
   ],
-  "created_at": "2026-12-23T10:47:10Z",
-  "updated_at": "2026-12-23T10:48:33Z",
+  "created_at": "2026-12-26T05:18:25Z",
+  "updated_at": "2026-12-26T05:19:54Z",
   "actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -65,7 +111,7 @@
   },
   "run_attempt": 1,
   "referenced_workflows": [],
-  "run_started_at": "2026-12-23T10:47:10Z",
+  "run_started_at": "2026-12-26T05:18:25Z",
   "triggering_actor": {
     "login": "ShirosakiMio",
     "id": 19233890,
@@ -87,26 +133,26 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51313134359/jobs",
-  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51313134359/logs",
-  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/138641092575",
-  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51313134359/artifacts",
-  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51313134359/cancel",
-  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51313134359/rerun",
+  "jobs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51901983367/jobs",
+  "logs_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51901983367/logs",
+  "check_suite_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/check-suites/140294442782",
+  "artifacts_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51901983367/artifacts",
+  "cancel_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51901983367/cancel",
+  "rerun_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/runs/51901983367/rerun",
   "previous_attempt_url": null,
   "workflow_url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/actions/workflows/351611475",
   "head_commit": {
-    "id": "9f5d81d98fbd223355c4856a2e9a7bcfd652d80d",
-    "tree_id": "8c27a1a16697e805484e6e6fd1869e0c1d1e110f",
-    "message": "fix: 修正触摸点击判定坐标与参数边界问题",
-    "timestamp": "2026-12-23T10:45:17Z",
+    "id": "b39b64cbad0b07b91aad204378d80b35c1014edc",
+    "tree_id": "42596360362b73db5a8d5ab054d2bb13e909d976",
+    "message": "feat: 模组列表搜索支持显示名、翻译名与远端标题 (#2121)\n\n- 搜索匹配文件名、本地名称、当前显示名、远端标题及本地化项目名\n- 远端信息加载后，按当前搜索条件增量补入命中的条目\n- 统一显示名生成逻辑，列表与搜索共用 ModInfoObject.getDisplayName()",
+    "timestamp": "2026-12-26T05:18:22Z",
     "author": {
       "name": "ShirosakiMio",
       "email": "852468399@qq.com"
     },
     "committer": {
-      "name": "ShirosakiMio",
-      "email": "852468399@qq.com"
+      "name": "GitHub",
+      "email": "noreply@github.com"
     }
   },
   "repository": {
