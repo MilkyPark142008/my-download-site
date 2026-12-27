@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 168391097,
         "digest": "sha256:8c6b438ea2a3319adaf673d639adfb779dfb15d694d940814cd1c6b099d323a2",
-        "download_count": 35139,
+        "download_count": 35213,
         "created_at": "2026-07-31T02:59:21Z",
         "updated_at": "2026-07-31T03:03:42Z",
         "browser_download_url": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst-Debug.apk"
@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 156535672,
         "digest": "sha256:6b5579e93f50a62f4d96279683bb447325e5a4de9015deae787eee56c248211f",
-        "download_count": 137895,
+        "download_count": 138137,
         "created_at": "2026-07-31T02:59:28Z",
         "updated_at": "2026-07-31T03:03:42Z",
         "browser_download_url": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk"
@@ -128,25 +128,72 @@
   },
   "action": {
     "run": {
-      "id": 50518177839,
+      "id": 52065585973,
       "name": "Android CI",
-      "node_id": "WFR_kwLOOrUn6c8AAAALwx44Lw",
-      "head_branch": "feat/mobilegl",
-      "head_sha": "af2092adc4baa2a1aa732068f242b06379cd5e47",
+      "node_id": "WFR_kwLOOrUn6c8AAAAMH1nLNQ",
+      "head_branch": "v3_openjdk",
+      "head_sha": "b0c24f8b7646aeda6dba23bdbb1c71d778ef904f",
       "path": ".github/workflows/android.yml",
-      "display_title": "fix(MobileGL): Update Espryte ANGLE env var",
-      "run_number": 1038,
+      "display_title": "Merge pull request #424 from Marlanoh/v3_openjdk",
+      "run_number": 1041,
       "event": "push",
       "status": "completed",
       "conclusion": "success",
       "workflow_id": 162757109,
-      "check_suite_id": 136518272615,
-      "check_suite_node_id": "CS_kwDOOrUn6c8AAAAfyR-GZw",
-      "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/50518177839",
-      "html_url": "https://github.com/AngelAuraMC/Amethyst-Android/actions/runs/50518177839",
-      "pull_requests": [],
-      "created_at": "2026-12-19T17:35:47Z",
-      "updated_at": "2026-12-19T18:05:53Z",
+      "check_suite_id": 140763419378,
+      "check_suite_node_id": "CS_kwDOOrUn6c8AAAAgxidS8g",
+      "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/52065585973",
+      "html_url": "https://github.com/AngelAuraMC/Amethyst-Android/actions/runs/52065585973",
+      "pull_requests": [
+        {
+          "url": "https://api.github.com/repos/CopperLauncher/Copper-AAMC/pulls/133",
+          "id": 4461331187,
+          "number": 133,
+          "head": {
+            "ref": "v3_openjdk",
+            "sha": "b0c24f8b7646aeda6dba23bdbb1c71d778ef904f",
+            "repo": {
+              "id": 984950761,
+              "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android",
+              "name": "Amethyst-Android"
+            }
+          },
+          "base": {
+            "ref": "v3_openjdk",
+            "sha": "a87ac8325c6b7a89a44752d44cceebc00b1f602e",
+            "repo": {
+              "id": 1157827415,
+              "url": "https://api.github.com/repos/CopperLauncher/Copper-AAMC",
+              "name": "Copper-AAMC"
+            }
+          }
+        },
+        {
+          "url": "https://api.github.com/repos/Lapis-ORG/Lapis-Android/pulls/2",
+          "id": 3992538538,
+          "number": 2,
+          "head": {
+            "ref": "v3_openjdk",
+            "sha": "b0c24f8b7646aeda6dba23bdbb1c71d778ef904f",
+            "repo": {
+              "id": 984950761,
+              "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android",
+              "name": "Amethyst-Android"
+            }
+          },
+          "base": {
+            "ref": "v3_openjdk",
+            "sha": "d1df879a316be61b5c2ef7c867d898b0fb83abba",
+            "repo": {
+              "id": 1230029877,
+              "url": "https://api.github.com/repos/Lapis-ORG/Lapis-Android",
+              "name": "Lapis-Android"
+            }
+          }
+        }
+      ],
+      "created_at": "2026-12-27T05:55:42Z",
+      "updated_at": "2026-12-27T05:59:12Z",
       "actor": {
         "login": "alexytomi",
         "id": 60690056,
@@ -170,7 +217,7 @@
       },
       "run_attempt": 1,
       "referenced_workflows": [],
-      "run_started_at": "2026-12-19T17:35:47Z",
+      "run_started_at": "2026-12-27T05:55:42Z",
       "triggering_actor": {
         "login": "alexytomi",
         "id": 60690056,
@@ -192,22 +239,22 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "jobs_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/50518177839/jobs",
-      "logs_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/50518177839/logs",
-      "check_suite_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/check-suites/136518272615",
-      "artifacts_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/50518177839/artifacts",
-      "cancel_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/50518177839/cancel",
-      "rerun_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/50518177839/rerun",
+      "jobs_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/52065585973/jobs",
+      "logs_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/52065585973/logs",
+      "check_suite_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/check-suites/140763419378",
+      "artifacts_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/52065585973/artifacts",
+      "cancel_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/52065585973/cancel",
+      "rerun_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/runs/52065585973/rerun",
       "previous_attempt_url": null,
       "workflow_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/workflows/162757109",
       "head_commit": {
-        "id": "af2092adc4baa2a1aa732068f242b06379cd5e47",
-        "tree_id": "5a411e8f42c48520d4abe1624d9e4eec603958e5",
-        "message": "fix(MobileGL): Update Espryte ANGLE env var",
-        "timestamp": "2026-12-19T17:35:44Z",
+        "id": "b0c24f8b7646aeda6dba23bdbb1c71d778ef904f",
+        "tree_id": "ffea0267bd1522e9917ecaffcb767f5dabf4db56",
+        "message": "Merge pull request #424 from Marlanoh/v3_openjdk\n\nFix SDL3 physical keyboard text input, IME focus retention, and stuck mouse buttons",
+        "timestamp": "2026-12-27T05:55:38Z",
         "author": {
-          "name": "Mikhail G.",
-          "email": "furiorg@gmail.com"
+          "name": "tomikun",
+          "email": "60690056+alexytomi@users.noreply.github.com"
         },
         "committer": {
           "name": "GitHub",
@@ -353,43 +400,43 @@
     },
     "artifacts": [
       {
-        "id": 17323540511,
-        "node_id": "MDg6QXJ0aWZhY3QxNzMyMzU0MDUxMQ==",
+        "id": 17958880043,
+        "node_id": "MDg6QXJ0aWZhY3QxNzk1ODg4MDA0Mw==",
         "name": "app-release",
-        "size_in_bytes": 161338068,
-        "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17323540511",
-        "archive_download_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17323540511/zip",
+        "size_in_bytes": 154759517,
+        "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17958880043",
+        "archive_download_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17958880043/zip",
         "expired": false,
-        "digest": "sha256:033f613accd242eb18c1d1b56b0f0880f9e6a5c135d5231b20b2f5f319ead6c4",
-        "created_at": "2026-12-19T18:05:49Z",
-        "updated_at": "2026-12-19T18:05:49Z",
-        "expires_at": "2027-03-19T17:35:48Z",
+        "digest": "sha256:1fbad25362828ec8664f4c1f79b52eb490ddf1f4280c80581e0bff2ac9e2fd7e",
+        "created_at": "2026-12-27T05:58:57Z",
+        "updated_at": "2026-12-27T05:58:57Z",
+        "expires_at": "2027-03-27T05:55:42Z",
         "workflow_run": {
-          "id": 50518177839,
+          "id": 52065585973,
           "repository_id": 984950761,
           "head_repository_id": 984950761,
-          "head_branch": "feat/mobilegl",
-          "head_sha": "af2092adc4baa2a1aa732068f242b06379cd5e47"
+          "head_branch": "v3_openjdk",
+          "head_sha": "b0c24f8b7646aeda6dba23bdbb1c71d778ef904f"
         }
       },
       {
-        "id": 17322867936,
-        "node_id": "MDg6QXJ0aWZhY3QxNzMyMjg2NzkzNg==",
+        "id": 17958102251,
+        "node_id": "MDg6QXJ0aWZhY3QxNzk1ODEwMjI1MQ==",
         "name": "app-debug (recommended)",
-        "size_in_bytes": 174285071,
-        "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17322867936",
-        "archive_download_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17322867936/zip",
+        "size_in_bytes": 166336966,
+        "url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17958102251",
+        "archive_download_url": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/actions/artifacts/17958102251/zip",
         "expired": false,
-        "digest": "sha256:8cb55707f1ce96224a3b648ba565939dfd186b59aced14eba6c12066d8a5a66c",
-        "created_at": "2026-12-19T18:05:43Z",
-        "updated_at": "2026-12-19T18:05:43Z",
-        "expires_at": "2027-03-19T17:35:48Z",
+        "digest": "sha256:a6ad18a9919e356f88bc5b7552680f6493977c84184e81c99ba017b2e743190a",
+        "created_at": "2026-12-27T05:58:53Z",
+        "updated_at": "2026-12-27T05:58:53Z",
+        "expires_at": "2027-03-27T05:55:42Z",
         "workflow_run": {
-          "id": 50518177839,
+          "id": 52065585973,
           "repository_id": 984950761,
           "head_repository_id": 984950761,
-          "head_branch": "feat/mobilegl",
-          "head_sha": "af2092adc4baa2a1aa732068f242b06379cd5e47"
+          "head_branch": "v3_openjdk",
+          "head_sha": "b0c24f8b7646aeda6dba23bdbb1c71d778ef904f"
         }
       }
     ]
