@@ -232,22 +232,6 @@
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50671072337"
   },
   {
-    "id": 50669184093,
-    "sha": "00d6d583942353333379cdf657c2dc0dc786379c",
-    "short_sha": "00d6d58",
-    "message": "refactor: 渲染核心重写为纯 JVM 实现\n\n- 新增 com.movtery.petlib.engine 纯 Kotlin 引擎：glTF 解析、皮肤处理、姿态引擎、\n  软件光栅化（条带并行+确定性输出）与 GLES3 后端抽象缝\n- GPU 路径改为 Kotlin 直调 GLES30（PetGlRenderer），三个控制器改调引擎，\n  删除 PetLibNative JNI 桥\n- 移除 rust/ 与 cargo-ndk 构建链，构建与 CI 不再需要 Rust 工具链；\n  内置 GLB 迁至模块 resources，MIT 溯源保留至 PetLib/LICENSE\n- Rust 守门测试移植为 JVM 单元测试（113 通过 / 2 依赖 Blender 产物跳过）\n- 清理 JNI 遗留符号与无调用方代码；对外 API 签名不变，启动器零改动",
-    "created_at": "2026-12-20T19:23:24Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50669184093"
-  },
-  {
-    "id": 50649327074,
-    "sha": "ed29bf60cdf8361bd838ee0ca8d0ec7f70ac189b",
-    "short_sha": "ed29bf6",
-    "message": "Merge pull request #2465 from ZalithLauncher/feat/account-wardrobe\n\nfeat: 重做衣橱功能，加入皮肤库与披风库管理",
-    "created_at": "2026-12-20T16:18:43Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50649327074"
-  },
-  {
     "id": 41060394940,
     "sha": "ad23dc41da36e3338a75d86898d1016a83e0d100",
     "short_sha": "ad23dc4",
@@ -398,5 +382,21 @@
     "message": "fix: 放大镜唤起下拉菜单导致输入法被关闭",
     "created_at": "2026-10-29T13:10:35Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40879556783"
+  },
+  {
+    "id": 40852591406,
+    "sha": "f58df00748d0fd25ab13814baf00b6dc78275494",
+    "short_sha": "f58df00",
+    "message": "feat: 输入时提供游戏画面放大镜",
+    "created_at": "2026-10-29T09:47:33Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40852591406"
+  },
+  {
+    "id": 40833460630,
+    "sha": "115cd7536299f3f482da5e6ffd0d439d363a24f7",
+    "short_sha": "115cd75",
+    "message": "oops: 忘给调试代码去掉了，我是🐖",
+    "created_at": "2026-10-29T07:07:46Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40833460630"
   }
 ]
