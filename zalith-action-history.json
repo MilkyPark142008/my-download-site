@@ -1,5 +1,29 @@
 [
   {
+    "id": 52328865789,
+    "sha": "3eca0420355c4e27cf1a310335510a4538481a29",
+    "short_sha": "3eca042",
+    "message": "fix: 修复实体鼠标跨 GUI 的按键与光标同步",
+    "created_at": "2026-12-28T15:42:49Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/52328865789"
+  },
+  {
+    "id": 52270115561,
+    "sha": "1bae333d0722ae0cf0dd2157c29767a7fda0974c",
+    "short_sha": "1bae333",
+    "message": "[Do not use!] Translated using Weblate (Arabic)\n\nCurrently translated at 44.0% (726 of 1649 strings)\n\nTranslation: ZalithLauncher2/Main\nTranslate-URL: https://hosted.weblate.org/projects/zalithlauncher2/main/ar/",
+    "created_at": "2026-12-28T09:51:57Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/52270115561"
+  },
+  {
+    "id": 52262798106,
+    "sha": "38c3e644389bd7f6659ec62c0234910e9d63f768",
+    "short_sha": "38c3e64",
+    "message": "Merge pull request #2456 from youfeng11/fix/physical-mouse-side-buttons\n\nrefactor: 重构游戏内实体鼠标输入处理，支持侧键绑定与右键兼容模式",
+    "created_at": "2026-12-28T09:07:10Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/52262798106"
+  },
+  {
     "id": 52214058997,
     "sha": "fc5a2e50f9dad86047ab491f4beb54e3ec72bbd4",
     "short_sha": "fc5a2e5",
@@ -166,54 +190,6 @@
     "message": "fix: 更新内置 JRE 25 至 25.0.6，修复 JLI Holder 方法缺失",
     "created_at": "2026-12-21T21:25:05Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50902802048"
-  },
-  {
-    "id": 50830602790,
-    "sha": "684bd7d341142c8f67d981cfbb7ee3f4119d21f2",
-    "short_sha": "684bd7d",
-    "message": "fix: 更新 libterracotta.so，修复退出房间卡死\n\n来源：MovTery/Terracotta@b626f33",
-    "created_at": "2026-12-21T15:09:40Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50830602790"
-  },
-  {
-    "id": 50830578974,
-    "sha": "3eadf0feb7c445c30893d06c9e8be268983d5d40",
-    "short_sha": "3eadf0f",
-    "message": "Merge pull request #2475 from ZalithLauncher/fix/terracotta-vpn-establish\n\nfix: 联机 VPN 隧道建立失败时退出服务，不再崩溃启动器",
-    "created_at": "2026-12-21T15:10:14Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50830578974"
-  },
-  {
-    "id": 50815825687,
-    "sha": "17057709879c1553034187ecff34b20cc7d70bc2",
-    "short_sha": "1705770",
-    "message": "fix: 更新 libterracotta.so 至自维护 fork 构建\n\n来源：MovTery/Terracotta@a57f15f",
-    "created_at": "2026-12-21T13:53:22Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50815825687"
-  },
-  {
-    "id": 50789617829,
-    "sha": "fbc69a119f402ebb7a745f7056edd275a63f1b80",
-    "short_sha": "fbc69a1",
-    "message": "fix: 联机 VPN 隧道建立失败时退出服务，不再崩溃启动器",
-    "created_at": "2026-12-21T11:22:14Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50789617829"
-  },
-  {
-    "id": 50771094103,
-    "sha": "9b30582b93badf8064d6e3958960c45b5c7c9e2b",
-    "short_sha": "9b30582",
-    "message": "Merge pull request #2474 from ZalithLauncher/refactor/petlib-jvm\n\nrefactor: 玩家模型重写为纯 JVM 实现，修正大量问题",
-    "created_at": "2026-12-21T09:33:45Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50771094103"
-  },
-  {
-    "id": 50770830017,
-    "sha": "560a0eea6279d47eea370a51510d7dedf85f270e",
-    "short_sha": "560a0ee",
-    "message": "refactor: 材质语义一等化 & 渲染趟一等抽象 & 姿态分配消除",
-    "created_at": "2026-12-21T09:32:04Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/50770830017"
   },
   {
     "id": 41060394940,
@@ -398,5 +374,29 @@
     "message": "Merge pull request #2115 from ZalithLauncher/fix/tls-compromised-ca-keys\n\nfix: 封锁已泄露的 eMudhra CA 公钥，加固进程级 TLS 校验",
     "created_at": "2026-10-29T06:44:26Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40831038856"
+  },
+  {
+    "id": 40830965444,
+    "sha": "c8880ea99b87238d7f7fc7684d861f240e315ebe",
+    "short_sha": "c8880ea",
+    "message": "feat: 规范化屏幕动画 & 补充用户须知内容",
+    "created_at": "2026-10-29T06:43:35Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40830965444"
+  },
+  {
+    "id": 40785315628,
+    "sha": "a1498805286f699bc65dd0e4de1d2bd743c21fa4",
+    "short_sha": "a149880",
+    "message": "feat: 首次打开启动器时进入欢迎页面",
+    "created_at": "2026-10-28T23:09:18Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40785315628"
+  },
+  {
+    "id": 40722784373,
+    "sha": "a6b6fb6a63ce22c4e4fa91cc29a4d64286cd0924",
+    "short_sha": "a6b6fb6",
+    "message": "update: MioLibPatcher.jar",
+    "created_at": "2026-10-28T16:06:52Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40722784373"
   }
 ]
