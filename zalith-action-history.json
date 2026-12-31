@@ -248,14 +248,6 @@
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51456073523"
   },
   {
-    "id": 51416549069,
-    "sha": "41ab87857f99d71123e4f7d89b3c4c4eaaaae1aa",
-    "short_sha": "41ab878",
-    "message": "feat: 版本识别与版本名检查实时避让正在安装的目标版本\n\n- 任务流执行器进入终态回调前先注销注册，任务收尾主动发起的版本刷新可正常识别新版本\n- VersionsManager 刷新时跳过当前任务流正在安装的目标版本（路径与名称协同判断）\n- 重命名、复制、安装、修改版本等名称合法性检查实时避让正在安装的目标版本名称",
-    "created_at": "2026-12-23T19:15:55Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51416549069"
-  },
-  {
     "id": 41060394940,
     "sha": "ad23dc41da36e3338a75d86898d1016a83e0d100",
     "short_sha": "ad23dc4",
@@ -398,5 +390,13 @@
     "message": "fix: 放大镜在不合适的情况下弹出 & 物理键盘可能无法输入",
     "created_at": "2026-10-29T13:32:58Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40882963020"
+  },
+  {
+    "id": 40879556783,
+    "sha": "6ac021f9dc2ac19a20f25a0b04132c5418306263",
+    "short_sha": "6ac021f",
+    "message": "fix: 放大镜唤起下拉菜单导致输入法被关闭",
+    "created_at": "2026-10-29T13:10:35Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40879556783"
   }
 ]
