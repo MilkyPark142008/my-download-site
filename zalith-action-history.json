@@ -1,5 +1,29 @@
 [
   {
+    "id": 53028635907,
+    "sha": "6d3523d704ae41d1ed7e187a392aa10942501fe8",
+    "short_sha": "6d3523d",
+    "message": "[Do not use!] Translated using Weblate (Spanish)\n\nCurrently translated at 99.8% (1647 of 1649 strings)\n\nTranslation: ZalithLauncher2/Main\nTranslate-URL: https://hosted.weblate.org/projects/zalithlauncher2/main/es/",
+    "created_at": "2026-12-31T19:52:18Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/53028635907"
+  },
+  {
+    "id": 53016710579,
+    "sha": "cc8a0168b7da31cfef0433baec64cd99388f274f",
+    "short_sha": "cc8a016",
+    "message": "Merge pull request #2520 from feice11/fix/modpack-import-version-name\n\nfix: 修复导入本地整合包时因版本名称尚未初始化而必定失败的问题",
+    "created_at": "2026-12-31T18:25:41Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/53016710579"
+  },
+  {
+    "id": 53015925425,
+    "sha": "1bba719f61aa8de8a5cf2736aa399e355bd7bfca",
+    "short_sha": "1bba719",
+    "message": "fix: 更新内置 JRE 17/21/25\n\n- 修复 tinyiconv iconv_open 空指针解引用：任何 -javaagent\n  参数都会导致 SIGSEGV（#2506）。version 加 -2 后缀触发\n  已安装用户重新解包\n- jre-21 随 NDK r21→r27b 迁移一并重建（顺带修复大型整合包\n  SymbolTable 必崩问题，FCL #1889），体积变化属预期\n- jre-25 源码固定至 jdk-25.0.6+7 GA，并带入上游多个构建修复\n- 产物来源：Android-OpenJDK-Build CI run #15/#16/#17\n  （4acbab7 / de452fd / 11f46a6）",
+    "created_at": "2026-12-31T18:12:21Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/53015925425"
+  },
+  {
     "id": 52753916056,
     "sha": "3043917707a7b861581b89d1ea345656edb985a2",
     "short_sha": "3043917",
@@ -224,22 +248,6 @@
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51605474617"
   },
   {
-    "id": 51553301156,
-    "sha": "be191e5d7c318ce0d8bb99ece44e6d91d7dadd79",
-    "short_sha": "be191e5",
-    "message": "合并拉取请求 #2488\n\nfix: 陀螺仪按 dT 积分转角并修正采样率单位",
-    "created_at": "2026-12-24T09:14:23Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51553301156"
-  },
-  {
-    "id": 51553048180,
-    "sha": "e3209b0c2a387f3581f2b061321c42477b9e7f13",
-    "short_sha": "e3209b0",
-    "message": "fix: 陀螺仪增量补齐量纲换算，时间戳哨兵改用标志位",
-    "created_at": "2026-12-24T09:09:00Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51553048180"
-  },
-  {
     "id": 41060394940,
     "sha": "ad23dc41da36e3338a75d86898d1016a83e0d100",
     "short_sha": "ad23dc4",
@@ -390,13 +398,5 @@
     "message": "fix: 放大镜唤起下拉菜单导致输入法被关闭",
     "created_at": "2026-10-29T13:10:35Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40879556783"
-  },
-  {
-    "id": 40852591406,
-    "sha": "f58df00748d0fd25ab13814baf00b6dc78275494",
-    "short_sha": "f58df00",
-    "message": "feat: 输入时提供游戏画面放大镜",
-    "created_at": "2026-10-29T09:47:33Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40852591406"
   }
 ]
