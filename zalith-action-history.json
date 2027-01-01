@@ -1,5 +1,21 @@
 [
   {
+    "id": 53128690636,
+    "sha": "92f96b765baa28ca250fcc75bebbadf377cb5d14",
+    "short_sha": "92f96b7",
+    "message": "Merge pull request #2521 from ZalithLauncher/fix/bundled-jre-2506\n\nfix: 更新内置 JRE 17/21/25",
+    "created_at": "2027-01-01T10:57:22Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/53128690636"
+  },
+  {
+    "id": 53128566447,
+    "sha": "73669c56d449f6db27dc49a360e70aaef0ed9d1f",
+    "short_sha": "73669c5",
+    "message": "fix: 更新内置 JRE 17/21/25\n\n- 修复 tinyiconv iconv_open 空指针解引用：任何 -javaagent\n  参数都会导致 SIGSEGV（#2506）。version 加 -2 后缀触发\n  已安装用户重新解包\n- jre-21 构建链随 NDK r21→r27b 迁移（对齐上游\n  Build_JRE_21.0.13.1），jre-25 源码固定至 jdk-25.0.6+7 GA\n  并带入上游多个构建修复\n- 产物来源：Android-OpenJDK-Build CI run #15/#16/#17\n  （4acbab7 / de452fd / 11f46a6）\n\n已知问题（上游未解，本次不涉及）：大型整合包在部分设备上\n仍可能于 SymbolTable/ConcurrentHashTable 处 SIGSEGV\n（FCL #1889，21/25 全系受影响，上游 JDK-8333356 状态\nCannot Reproduce）。受影响用户可暂以 jre17 规避\n（1.20.1 及以下可用；1.21+ 需 21 无此替代）。",
+    "created_at": "2027-01-01T10:50:59Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/53128566447"
+  },
+  {
     "id": 53028635907,
     "sha": "6d3523d704ae41d1ed7e187a392aa10942501fe8",
     "short_sha": "6d3523d",
@@ -240,14 +256,6 @@
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51761517231"
   },
   {
-    "id": 51605474617,
-    "sha": "54846d000bd4c512f1818a26744e9d53e2a55873",
-    "short_sha": "54846d0",
-    "message": "feat: 下载引擎慢速源检测、末源受限重连与宽松断点续传\n\n- 单连接滑窗速率监控（5s 窗口）：主判据 ETA > max(64, 2×并发上限)×文件大小÷带宽峰值，\n  兜底绝对时长墙 max(文件大小÷100KiB/s, 90s) 不封顶\n- 带宽水平代理：DownloadStats 新增带 TTL 的滑动窗口峰值（WindowedPeak，75s 过期）\n- 有备用源时判慢即换源（不消耗重试次数）；最后一源判慢则受限重连\n  （至多 2 次、消耗重试次数，耗尽后撤防保底）\n- 宽松断点续传：sha1 已知的文件免 If-Range、206 只看字节区间自洽，\n  由落盘哈希校验最终兜底",
-    "created_at": "2026-12-24T14:32:19Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51605474617"
-  },
-  {
     "id": 41060394940,
     "sha": "ad23dc41da36e3338a75d86898d1016a83e0d100",
     "short_sha": "ad23dc4",
@@ -390,13 +398,5 @@
     "message": "fix: 放大镜在不合适的情况下弹出 & 物理键盘可能无法输入",
     "created_at": "2026-10-29T13:32:58Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40882963020"
-  },
-  {
-    "id": 40879556783,
-    "sha": "6ac021f9dc2ac19a20f25a0b04132c5418306263",
-    "short_sha": "6ac021f",
-    "message": "fix: 放大镜唤起下拉菜单导致输入法被关闭",
-    "created_at": "2026-10-29T13:10:35Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40879556783"
   }
 ]
