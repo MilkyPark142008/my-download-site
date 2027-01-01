@@ -1,5 +1,21 @@
 [
   {
+    "id": 53167503007,
+    "sha": "e39050547a5045d06a60da98e7296729746ac0fe",
+    "short_sha": "e390505",
+    "message": "fix: 为 LWJGL 的 ARBVertexShader 补充 glVertexAttribPointerARB 重载\n\n构建阶段用 ASM 给 ARBVertexShader 补上 ShortBuffer 和 FloatBuffer 两个重载，\n转调 GL20.glVertexAttribPointer，再顺带更新 3.3.3/3.4.1 的合并包和版本号。",
+    "created_at": "2027-01-01T16:40:32Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/53167503007"
+  },
+  {
+    "id": 53167048809,
+    "sha": "48f1643221cad9b52685338422dacbccff212c24",
+    "short_sha": "48f1643",
+    "message": "fix: 为 LWJGL 的 ARBVertexShader 补上旧版 glVertexAttribPointerARB 重载\n\n构建阶段用 ASM 给 ARBVertexShader 补上 ShortBuffer 和 FloatBuffer 两个重载，\n转调 GL20.glVertexAttribPointer，再顺带更新 3.3.3/3.4.1 的合并包和版本号。",
+    "created_at": "2027-01-01T16:36:05Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/53167048809"
+  },
+  {
     "id": 53076880055,
     "sha": "bb8f1257caeb74909a6e9f832572ec6ee360c2a1",
     "short_sha": "bb8f125",
@@ -382,21 +398,5 @@
     "message": "fix: 保留 Quilt/Cleanroom 兼容前置并清理依赖解析",
     "created_at": "2026-12-29T04:28:36Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/52448980024"
-  },
-  {
-    "id": 52084191463,
-    "sha": "6e2fefdd657a3c3e94ab90e7c15f70fa562de574",
-    "short_sha": "6e2fefd",
-    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 36.0% (593 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-27T08:52:07Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/52084191463"
-  },
-  {
-    "id": 52084088426,
-    "sha": "6e2fefdd657a3c3e94ab90e7c15f70fa562de574",
-    "short_sha": "6e2fefd",
-    "message": "chore(l10n): update Indonesian translation\n\nCo-authored-by: Hosted Weblate user 168407 <oktoslime@users.noreply.hosted.weblate.org>\nLanguage: Indonesian\nProgress: 36.0% (593 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/id/\nTranslation: FoldCraftLauncher/FCL",
-    "created_at": "2026-12-27T08:52:07Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/52084088426"
   }
 ]
