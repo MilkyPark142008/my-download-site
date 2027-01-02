@@ -1,5 +1,37 @@
 [
   {
+    "id": 53300506576,
+    "sha": "59c6554fb4773d99ab446b46c9ded64755fc3125",
+    "short_sha": "59c6554",
+    "message": "refactor: 主页卡片网格改用 mochi 的可编辑网格\n\n- 引入 mochi-compose 与 mochi-material3，以 MochiEditableGrid 替换自研网格，移除 CardGrid 模块\n- 长按即可拖动排序，松手后进入调整态，支持调宽、删除与打开服务器卡片设置\n- 卡片高度改为固定，服务器描述与版本描述直接显示在宽卡片中\n- 布局改为按顺序和列数保存，自动迁移旧版网格的布局数据\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+    "created_at": "2027-01-02T12:57:14Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/53300506576"
+  },
+  {
+    "id": 53284341928,
+    "sha": "5b4a087cdc0e52bd4058e8a068d83633142add71",
+    "short_sha": "5b4a087",
+    "message": "合并拉取请求 #2529\n\nfeat: 支持将手柄死区缩放设为 0%",
+    "created_at": "2027-01-02T10:24:56Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/53284341928"
+  },
+  {
+    "id": 53284297397,
+    "sha": "015849e195d373db679971c319db09df417d40a0",
+    "short_sha": "015849e",
+    "message": "feat: 支持将手柄死区缩放设为 0%",
+    "created_at": "2027-01-02T10:24:00Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/53284297397"
+  },
+  {
+    "id": 53281301228,
+    "sha": "04d6b96d82e4a7a927bda4415e057bd1a9733edf",
+    "short_sha": "04d6b96",
+    "message": "feat: 支持从主页添加版本和服务器卡片",
+    "created_at": "2027-01-02T09:55:10Z",
+    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/53281301228"
+  },
+  {
     "id": 53212197522,
     "sha": "4501ee12b0c365307ec2386d45597c22f9076577",
     "short_sha": "4501ee1",
@@ -248,14 +280,6 @@
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51939216843"
   },
   {
-    "id": 51844625037,
-    "sha": "7593be43d79af093cc85976ef628c84b9b13ab2c",
-    "short_sha": "7593be4",
-    "message": "[Do not use!] Translated using Weblate (Arabic)\n\nCurrently translated at 39.3% (649 of 1649 strings)\n\nTranslation: ZalithLauncher2/Main\nTranslate-URL: https://hosted.weblate.org/projects/zalithlauncher2/main/ar/",
-    "created_at": "2026-12-25T20:37:02Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/51844625037"
-  },
-  {
     "id": 41060394940,
     "sha": "ad23dc41da36e3338a75d86898d1016a83e0d100",
     "short_sha": "ad23dc4",
@@ -374,29 +398,5 @@
     "message": "chore(i18n): 清理未使用的字符串",
     "created_at": "2026-10-30T02:19:23Z",
     "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40991026686"
-  },
-  {
-    "id": 40989523570,
-    "sha": "76642a047d489cb4a9454745f7171ba77c0963be",
-    "short_sha": "76642a0",
-    "message": "feat: 更新用户协议与隐私政策",
-    "created_at": "2026-10-30T02:04:11Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40989523570"
-  },
-  {
-    "id": 40883043780,
-    "sha": "dc6a2cb5fe45d0bf159f36c64a27aa383d44cfed",
-    "short_sha": "dc6a2cb",
-    "message": "Merge pull request #2149 from ZalithLauncher/feat/input-magnifier\n\nfeat: 切出输入法时，提供游戏画面放大镜功能",
-    "created_at": "2026-10-29T13:33:34Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40883043780"
-  },
-  {
-    "id": 40882963020,
-    "sha": "6d8ef144544377e75dac549b64440f3784fcb72b",
-    "short_sha": "6d8ef14",
-    "message": "fix: 放大镜在不合适的情况下弹出 & 物理键盘可能无法输入",
-    "created_at": "2026-10-29T13:32:58Z",
-    "html_url": "https://github.com/ZalithLauncher/ZalithLauncher2/actions/runs/40882963020"
   }
 ]
