@@ -1,5 +1,45 @@
 [
   {
+    "id": 53253289926,
+    "sha": "71de8f0d82e9ec330d46fc2b51287e388ed021da",
+    "short_sha": "71de8f0",
+    "message": "chore(l10n): update Russian translation\n\nCo-authored-by: wAyx64 <wayx64bit@users.noreply.hosted.weblate.org>\nLanguage: Russian\nProgress: 64.8% (1065 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/ru/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2027-01-02T05:18:24Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/53253289926"
+  },
+  {
+    "id": 53253285821,
+    "sha": "71de8f0d82e9ec330d46fc2b51287e388ed021da",
+    "short_sha": "71de8f0",
+    "message": "chore(l10n): update Russian translation\n\nCo-authored-by: wAyx64 <wayx64bit@users.noreply.hosted.weblate.org>\nLanguage: Russian\nProgress: 64.8% (1065 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/ru/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2027-01-02T05:18:24Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/53253285821"
+  },
+  {
+    "id": 53253285825,
+    "sha": "71de8f0d82e9ec330d46fc2b51287e388ed021da",
+    "short_sha": "71de8f0",
+    "message": "chore(l10n): update Russian translation\n\nCo-authored-by: wAyx64 <wayx64bit@users.noreply.hosted.weblate.org>\nLanguage: Russian\nProgress: 64.8% (1065 of 1643 strings)\nTranslate-URL: https://hosted.weblate.org/projects/foldcraftlauncher/fcl/ru/\nTranslation: FoldCraftLauncher/FCL",
+    "created_at": "2027-01-02T05:18:24Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/53253285825"
+  },
+  {
+    "id": 53253117295,
+    "sha": "59509f4f9ccbf6b21531f9dd91c1d8e789be912a",
+    "short_sha": "59509f4",
+    "message": "fix: 修复波斯语、阿拉伯语等系统语言下 CurseForge 文件下载失败 (#2151)",
+    "created_at": "2027-01-02T05:17:07Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/53253117295"
+  },
+  {
+    "id": 53253117431,
+    "sha": "59509f4f9ccbf6b21531f9dd91c1d8e789be912a",
+    "short_sha": "59509f4",
+    "message": "fix: 修复波斯语、阿拉伯语等系统语言下 CurseForge 文件下载失败 (#2151)",
+    "created_at": "2027-01-02T05:17:07Z",
+    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/53253117431"
+  },
+  {
     "id": 53167503007,
     "sha": "e39050547a5045d06a60da98e7296729746ac0fe",
     "short_sha": "e390505",
@@ -358,45 +398,5 @@
     "message": "fix: 修复模组更新检查的 Android 空值兜底与 gzip 编码判断",
     "created_at": "2026-12-29T04:59:37Z",
     "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/52452987556"
-  },
-  {
-    "id": 52449980563,
-    "sha": "f4a8e87ff0db8666f9eccc5173400c64312c1290",
-    "short_sha": "f4a8e87",
-    "message": "fix: 一键下载前置按目标实例加载器选文件 (#2129) (#2132)\n\n* fix: 一键下载前置按目标实例加载器选文件 (#2129)\n\n通用包同时标注多个加载器时，此前按主文件标注的全部加载器选前置，Fabric 实例会下到 Kotlin for Forge、NeoForge 版 YetAnotherConfigLib。改为按目标实例实际安装的加载器选文件：只为其他加载器提供文件的前置静默跳过，明确标注其他加载器的文件不再兜底下载，无标注文件仍可入选。\n\n* fix: 保留 Quilt/Cleanroom 兼容前置并清理依赖解析\n\n---------\n\nCo-authored-by: zzy89216-gif <zzy89216-gif@users.noreply.github.com>\nCo-authored-by: ShirosakiMio <852468399@qq.com>",
-    "created_at": "2026-12-29T04:36:24Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/52449980563"
-  },
-  {
-    "id": 52449980604,
-    "sha": "f4a8e87ff0db8666f9eccc5173400c64312c1290",
-    "short_sha": "f4a8e87",
-    "message": "fix: 一键下载前置按目标实例加载器选文件 (#2129) (#2132)\n\n* fix: 一键下载前置按目标实例加载器选文件 (#2129)\n\n通用包同时标注多个加载器时，此前按主文件标注的全部加载器选前置，Fabric 实例会下到 Kotlin for Forge、NeoForge 版 YetAnotherConfigLib。改为按目标实例实际安装的加载器选文件：只为其他加载器提供文件的前置静默跳过，明确标注其他加载器的文件不再兜底下载，无标注文件仍可入选。\n\n* fix: 保留 Quilt/Cleanroom 兼容前置并清理依赖解析\n\n---------\n\nCo-authored-by: zzy89216-gif <zzy89216-gif@users.noreply.github.com>\nCo-authored-by: ShirosakiMio <852468399@qq.com>",
-    "created_at": "2026-12-29T04:36:24Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/52449980604"
-  },
-  {
-    "id": 52449129919,
-    "sha": "e6ba7225a6f0591be902275134048b83dd29762b",
-    "short_sha": "e6ba722",
-    "message": "Merge pull request #2130 from FCL-Team/weblate-foldcraftlauncher-fcl\n\nchore(l10n): update translations",
-    "created_at": "2026-12-29T04:29:55Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/52449129919"
-  },
-  {
-    "id": 52448979938,
-    "sha": "578d898d73af752bceb43fe466880864680c5e6c",
-    "short_sha": "578d898",
-    "message": "fix: 保留 Quilt/Cleanroom 兼容前置并清理依赖解析",
-    "created_at": "2026-12-29T04:28:36Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/52448979938"
-  },
-  {
-    "id": 52448980024,
-    "sha": "578d898d73af752bceb43fe466880864680c5e6c",
-    "short_sha": "578d898",
-    "message": "fix: 保留 Quilt/Cleanroom 兼容前置并清理依赖解析",
-    "created_at": "2026-12-29T04:28:36Z",
-    "html_url": "https://github.com/FCL-Team/FoldCraftLauncher/actions/runs/52448980024"
   }
 ]
